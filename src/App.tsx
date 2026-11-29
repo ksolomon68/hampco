@@ -129,7 +129,7 @@ const DEFAULT_EVENTS = [
     endDate: "2026-01-31",
     time: "TBA",
     location: "Jefferson Elementary School, Monroe, LA",
-    description: "HAMPCO's 14th Annual Academic Heritage Quiz Bowl â€” celebrating academic excellence and cultural heritage for District 34 students. Participants compete in knowledge challenges across multiple disciplines.",
+    description: "HAMPCO's 14th Annual Academic Heritage Quiz Bowl — celebrating academic excellence and cultural heritage for District 34 students. Participants compete in knowledge challenges across multiple disciplines.",
     category: "Education & Skills"
   },
   {
@@ -139,87 +139,87 @@ const DEFAULT_EVENTS = [
     endDate: "2026-04-04",
     time: "All Day",
     location: "Monroe, LA",
-    description: "Wanda's Abounding Grace presents the Walk Around the Block for Autism â€” a 5K fun run and community festival hosted in partnership with HAMPCO, Inc. Join us in raising awareness and support for the autism community.",
+    description: "Wanda's Abounding Grace presents the Walk Around the Block for Autism — a 5K fun run and community festival hosted in partnership with HAMPCO, Inc. Join us in raising awareness and support for the autism community.",
     category: "Health & Nutrition"
   },
   { 
     id: "fl_w1", 
-    title: "Financial Literacy â€“ Registration & Orientation / Week 1", 
+    title: "Financial Literacy – Registration & Orientation / Week 1", 
     date: "2026-06-16", 
     endDate: "2026-06-16", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Orientation & Topics: Money Matters â€“ Budgeting, Money Matter â€“ budgeting Review (Bio Part 2). All classes held at HAMPCO, INC. Call 318 361-2050 and ask for Irma or Mary.", 
+    description: "Orientation & Topics: Money Matters – Budgeting, Money Matter – budgeting Review (Bio Part 2). All classes held at HAMPCO, INC. Call 318 361-2050 and ask for Irma or Mary.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w2", 
-    title: "Financial Literacy â€“ Week 2: Financial Goals Review", 
+    title: "Financial Literacy – Week 2: Financial Goals Review", 
     date: "2026-06-23", 
     endDate: "2026-06-23", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Financial Goals Review â€“ Scams â€“ Prevent Financial Exploitation. All classes held at HAMPCO, INC. Call 318 361-2050 and ask for Irma or Mary.", 
+    description: "Topics: Financial Goals Review – Scams – Prevent Financial Exploitation. All classes held at HAMPCO, INC. Call 318 361-2050 and ask for Irma or Mary.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w3", 
-    title: "Financial Literacy â€“ Week 3: Owning Your Own Home", 
+    title: "Financial Literacy – Week 3: Owning Your Own Home", 
     date: "2026-06-30", 
     endDate: "2026-06-30", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Owning your own HOME â€“ Grants, Escrow, Taxes & Insurance. Guest speakers: Brenda & Ellen Hill & Ginger McGrew. All classes held at HAMPCO, INC.", 
+    description: "Topics: Owning your own HOME – Grants, Escrow, Taxes & Insurance. Guest speakers: Brenda & Ellen Hill & Ginger McGrew. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w4", 
-    title: "Financial Literacy â€“ Week 4: Pay Yourself First", 
+    title: "Financial Literacy – Week 4: Pay Yourself First", 
     date: "2026-07-07", 
     endDate: "2026-07-07", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Pay Yourself First â€“ How & when to save â€“ Investments. Guest speaker: Blake. All classes held at HAMPCO, INC.", 
+    description: "Topics: Pay Yourself First – How & when to save – Investments. Guest speaker: Blake. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w5", 
-    title: "Financial Literacy â€“ Week 5: Understanding Credit & Personal Statements", 
+    title: "Financial Literacy – Week 5: Understanding Credit & Personal Statements", 
     date: "2026-07-14", 
     endDate: "2026-07-14", 
     time: "5:30 PM", 
     location: "HAMPCO, INC. (Oliver Rd), 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Understanding your Credit Report â€“ Preparing A Personal Financial Statement. Guest speakers: Bankers in Retail, Commercial & Business Banking of First Horizon â€“ One on One with Students. All classes held at HAMPCO, INC.", 
+    description: "Topics: Understanding your Credit Report – Preparing A Personal Financial Statement. Guest speakers: Bankers in Retail, Commercial & Business Banking of First Horizon – One on One with Students. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w6", 
-    title: "Financial Literacy â€“ Week 6: Bank On It", 
+    title: "Financial Literacy – Week 6: Bank On It", 
     date: "2026-07-21", 
     endDate: "2026-07-21", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Bank On It â€“ How to Handle A checking Account. All classes held at HAMPCO, INC.", 
+    description: "Topics: Bank On It – How to Handle A checking Account. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w7", 
-    title: "Financial Literacy â€“ Week 7: Legal Terms & Matters in Banking", 
+    title: "Financial Literacy – Week 7: Legal Terms & Matters in Banking", 
     date: "2026-07-28", 
     endDate: "2026-07-28", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Understanding Legal Terms/Matters in Banking â€“ Questions on POA, POD on accounts, Disability-SSI, Wills, Estates, inherited real estate, adjudicated real estate, etc. Guest speakers: Brenda & Guest Attorney. All classes held at HAMPCO, INC.", 
+    description: "Topics: Understanding Legal Terms/Matters in Banking – Questions on POA, POD on accounts, Disability-SSI, Wills, Estates, inherited real estate, adjudicated real estate, etc. Guest speakers: Brenda & Guest Attorney. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w8", 
-    title: "Financial Literacy â€“ Week 8: Review", 
+    title: "Financial Literacy – Week 8: Review", 
     date: "2026-08-04", 
     endDate: "2026-08-04", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Review â€“ Pick up invites & gowns. All classes held at HAMPCO, INC.", 
+    description: "Topics: Review – Pick up invites & gowns. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   {
@@ -960,7 +960,7 @@ export default function App() {
               Notice
             </span>
             <span className="truncate text-neutral-300 font-medium">
-              {popup.enabled ? `${popup.title}: ${popup.message.substring(0, 95)}...` : "Official Portal of HAMPCO, Inc. â€¢ Helping Assist Multi-Purpose Community Organizations"}
+              {popup.enabled ? `${popup.title}: ${popup.message.substring(0, 95)}...` : "Official Portal of HAMPCO, Inc. • Helping Assist Multi-Purpose Community Organizations"}
             </span>
           </div>
           <div className="flex items-center space-x-4 ml-4 shrink-0 text-[11px]">
@@ -968,7 +968,7 @@ export default function App() {
               <Phone className="w-3 h-3 mr-1.5 text-red-400" />
               (318) 361-2050
             </span>
-            <span className="hidden sm:inline text-neutral-700">â€¢</span>
+            <span className="hidden sm:inline text-neutral-700">•</span>
             {popup.enabled ? (
               <button 
                 onClick={() => setShowPopup(true)} 
@@ -1146,8 +1146,8 @@ export default function App() {
             <div className="hero-fade-1 inline-flex items-center space-x-2.5 bg-white/[0.06] border border-white/10 backdrop-blur-md px-4 py-2 rounded-full text-red-400 text-xs font-bold tracking-wide">
               <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
               <span className="text-white font-semibold">501(c)(3) Non-Profit</span>
-              <span className="text-neutral-500">â€¢</span>
-              <span className="text-red-400 font-extrabold uppercase tracking-wider text-[11px]">Est. 1992 â€¢ Monroe, Louisiana</span>
+              <span className="text-neutral-500">&bull;</span>
+              <span className="text-red-400 font-extrabold uppercase tracking-wider text-[11px]">Est. 1992 &bull; Monroe, Louisiana</span>
             </div>
 
             {/* Main Headline */}
@@ -1243,7 +1243,7 @@ export default function App() {
                     Building Stronger Communities
                   </h3>
                   <p className="text-xs text-neutral-300 leading-relaxed font-normal">
-                    HAMPCO channels vital resources directly to the grassroots level â€” offering scholarship funds, adolescent etiquette circles, youth art classes, and generational financial independence.
+                    HAMPCO channels vital resources directly to the grassroots level — offering scholarship funds, adolescent etiquette circles, youth art classes, and generational financial independence.
                   </p>
                 </div>
 
@@ -1268,7 +1268,7 @@ export default function App() {
                         <Calendar className="w-3 h-3 text-red-400" />
                         <span>
                           {parseLocalDate(featuredEvent.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-                          {featuredEvent.time && featuredEvent.time !== "TBA" ? ` â€¢ ${featuredEvent.time}` : ""}
+                          {featuredEvent.time && featuredEvent.time !== "TBA" ? ` • ${featuredEvent.time}` : ""}
                         </span>
                       </p>
                     </div>
@@ -1400,20 +1400,20 @@ export default function App() {
                   <div>
                     <p className="text-red-500 font-bold uppercase tracking-widest text-[10px] mb-1.5">Board of Directors</p>
                     <ul className="space-y-1 text-neutral-300">
-                      <li><strong>Willie Hunter, Jr.</strong> â€“ President</li>
-                      <li><strong>Larry Wilson</strong> â€“ Vice President</li>
-                      <li><strong>Stacy Newbill</strong> â€“ Secretary</li>
-                      <li><strong>Gary Hicks</strong> â€“ Treasurer</li>
-                      <li><strong>Constance Collins</strong> â€“ Board Member</li>
-                      <li><strong>Mona H. Gibbs</strong> â€“ Board Member</li>
+                      <li><strong>Willie Hunter, Jr.</strong> – President</li>
+                      <li><strong>Larry Wilson</strong> – Vice President</li>
+                      <li><strong>Stacy Newbill</strong> – Secretary</li>
+                      <li><strong>Gary Hicks</strong> – Treasurer</li>
+                      <li><strong>Constance Collins</strong> – Board Member</li>
+                      <li><strong>Mona H. Gibbs</strong> – Board Member</li>
                     </ul>
                   </div>
                   <div className="mt-4 sm:mt-0">
                     <p className="text-red-500 font-bold uppercase tracking-widest text-[10px] mb-1.5">Administrative Staff</p>
                     <ul className="space-y-1 text-neutral-300">
-                      <li><strong>Carrie Simon</strong> â€“ Executive Director</li>
-                      <li><strong>Irma Allen</strong> â€“ Assistant Executive Director</li>
-                      <li><strong>Brenda Johnson</strong> â€“ Financial Consultant</li>
+                      <li><strong>Carrie Simon</strong> – Executive Director</li>
+                      <li><strong>Irma Allen</strong> – Assistant Executive Director</li>
+                      <li><strong>Brenda Johnson</strong> – Financial Consultant</li>
                     </ul>
                     <p className="text-red-500 font-bold uppercase tracking-widest text-[10px] mt-3 mb-1">Key Community Partners</p>
                     <p className="text-neutral-300 text-[11px]">S.C.O.R.E. Senior Center & BK Mentoring Boxing Academy</p>
@@ -1585,7 +1585,7 @@ export default function App() {
                 <div className="absolute bottom-5 left-5 right-5 bg-neutral-950/90 backdrop-blur-md p-4 rounded-2xl border border-white/10 flex items-center justify-between">
                   <div>
                     <span className="text-[10px] uppercase font-bold text-red-400 tracking-wider">Annual Allocation</span>
-                    <h4 className="text-2xl font-black text-white font-display">10 Ã— $1,500</h4>
+                    <h4 className="text-2xl font-black text-white font-display">10 × $1,500</h4>
                   </div>
                   <div className="text-right">
                     <span className="text-[10px] uppercase font-bold text-neutral-400 tracking-wider">Total Fund</span>
@@ -1634,7 +1634,7 @@ export default function App() {
                 <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row justify-between sm:items-center gap-4">
                   <div className="text-xs text-neutral-400">
                     <span className="block font-medium text-neutral-300">Physical Office Submission:</span>
-                    <span>1116 Jackson St, Monroe â€¢ {siteContent.officeDays}, {siteContent.officeHours}</span>
+                    <span>1116 Jackson St, Monroe • {siteContent.officeDays}, {siteContent.officeHours}</span>
                   </div>
                   <button 
                     onClick={() => scrollToSection("contact")}
@@ -1672,7 +1672,7 @@ export default function App() {
             {[
               { name: "Academic Heritage Quiz Bowl", desc: "Annual academic competition for District 34 schools celebrating heritage and scholarship excellence.", category: "Education" },
               { name: "NELA Sickle Cell Anemia Foundation", desc: "Northeast Louisiana chapter supporting sickle cell disease awareness and patient resources.", category: "Health" },
-              { name: "Wanda's Abounding Grace", desc: "Walk Around the Block for Autism â€” 5K fun run and community festival held each spring.", category: "Community" },
+              { name: "Wanda's Abounding Grace", desc: "Walk Around the Block for Autism — 5K fun run and community festival held each spring.", category: "Community" },
               { name: "Town of Richwood Juneteenth Celebration", desc: "Annual Juneteenth event honoring freedom and Black culture across the region.", category: "Culture" },
               { name: "Renaissance Movement Committee", desc: "Hosts the annual Black History Parade honoring legacy and achievements of the Black community.", category: "Culture" },
               { name: "United Minds of Joint Action Association", desc: "Juneteenth coalition bringing together community organizations for shared celebration and action.", category: "Community" },
@@ -2504,7 +2504,7 @@ export default function App() {
                               required
                               value={newEvent.title}
                               onChange={(e) => setNewEvent(prev => ({ ...prev, title: e.target.value }))}
-                              placeholder="e.g. Financial Literacy â€“ Week 1"
+                              placeholder="e.g. Financial Literacy – Week 1"
                               className="w-full px-3 py-2 rounded-xl bg-neutral-900 border border-neutral-800 text-white focus:outline-none focus:border-red-500 font-semibold"
                             />
                           </div>
@@ -2944,7 +2944,7 @@ export default function App() {
                                 className="w-full px-2 py-1.5 rounded-lg bg-neutral-800 border border-neutral-700 text-white text-xs file:mr-2 file:py-1 file:px-2 file:rounded file:border-0 file:text-xs file:font-bold file:bg-red-600 file:text-white cursor-pointer"
                               />
                               {newGallery.coverImage && (
-                                <p className="text-emerald-400 text-[10px] mt-1">âœ“ Cover image attached</p>
+                                <p className="text-emerald-400 text-[10px] mt-1">✓ Cover image attached</p>
                               )}
                             </div>
                           </div>
@@ -3010,7 +3010,7 @@ export default function App() {
                         <div>
                           <div className="flex items-center space-x-2">
                             <span className="text-red-500 font-black text-xs uppercase tracking-wider">Active Album</span>
-                            <span className="text-neutral-600">Â·</span>
+                            <span className="text-neutral-600">·</span>
                             <span className="text-neutral-400 text-xs">{currentAdminGallery.images?.length || 0} photos uploaded</span>
                           </div>
                           <h4 className="text-lg font-bold text-white mt-0.5">{currentAdminGallery.title}</h4>
@@ -3069,7 +3069,7 @@ export default function App() {
                                   className="w-full px-2.5 py-2 rounded-lg bg-neutral-800 border border-neutral-700 text-white text-xs file:mr-2 file:py-1 file:px-2 file:rounded file:border-0 file:text-xs file:font-bold file:bg-red-600 file:text-white cursor-pointer"
                                 />
                                 {uploadingImage && <p className="text-amber-400 text-[10px] mt-1">Uploading image to server...</p>}
-                                {newImage.url && !uploadingImage && <p className="text-emerald-400 text-[10px] mt-1">âœ“ Ready to attach</p>}
+                                {newImage.url && !uploadingImage && <p className="text-emerald-400 text-[10px] mt-1">✓ Ready to attach</p>}
                               </div>
                               <div>
                                 <label className="block text-neutral-300 font-bold mb-1">Caption / Description *</label>
