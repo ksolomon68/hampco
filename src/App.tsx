@@ -129,7 +129,7 @@ const DEFAULT_EVENTS = [
     endDate: "2026-01-31",
     time: "TBA",
     location: "Jefferson Elementary School, Monroe, LA",
-    description: "HAMPCO's 14th Annual Academic Heritage Quiz Bowl — celebrating academic excellence and cultural heritage for District 34 students. Participants compete in knowledge challenges across multiple disciplines.",
+    description: "HAMPCO's 14th Annual Academic Heritage Quiz Bowl â€” celebrating academic excellence and cultural heritage for District 34 students. Participants compete in knowledge challenges across multiple disciplines.",
     category: "Education & Skills"
   },
   {
@@ -139,87 +139,87 @@ const DEFAULT_EVENTS = [
     endDate: "2026-04-04",
     time: "All Day",
     location: "Monroe, LA",
-    description: "Wanda's Abounding Grace presents the Walk Around the Block for Autism — a 5K fun run and community festival hosted in partnership with HAMPCO, Inc. Join us in raising awareness and support for the autism community.",
+    description: "Wanda's Abounding Grace presents the Walk Around the Block for Autism â€” a 5K fun run and community festival hosted in partnership with HAMPCO, Inc. Join us in raising awareness and support for the autism community.",
     category: "Health & Nutrition"
   },
   { 
     id: "fl_w1", 
-    title: "Financial Literacy – Registration & Orientation / Week 1", 
+    title: "Financial Literacy â€“ Registration & Orientation / Week 1", 
     date: "2026-06-16", 
     endDate: "2026-06-16", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Orientation & Topics: Money Matters – Budgeting, Money Matter – budgeting Review (Bio Part 2). All classes held at HAMPCO, INC. Call 318 361-2050 and ask for Irma or Mary.", 
+    description: "Orientation & Topics: Money Matters â€“ Budgeting, Money Matter â€“ budgeting Review (Bio Part 2). All classes held at HAMPCO, INC. Call 318 361-2050 and ask for Irma or Mary.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w2", 
-    title: "Financial Literacy – Week 2: Financial Goals Review", 
+    title: "Financial Literacy â€“ Week 2: Financial Goals Review", 
     date: "2026-06-23", 
     endDate: "2026-06-23", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Financial Goals Review – Scams – Prevent Financial Exploitation. All classes held at HAMPCO, INC. Call 318 361-2050 and ask for Irma or Mary.", 
+    description: "Topics: Financial Goals Review â€“ Scams â€“ Prevent Financial Exploitation. All classes held at HAMPCO, INC. Call 318 361-2050 and ask for Irma or Mary.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w3", 
-    title: "Financial Literacy – Week 3: Owning Your Own Home", 
+    title: "Financial Literacy â€“ Week 3: Owning Your Own Home", 
     date: "2026-06-30", 
     endDate: "2026-06-30", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Owning your own HOME – Grants, Escrow, Taxes & Insurance. Guest speakers: Brenda & Ellen Hill & Ginger McGrew. All classes held at HAMPCO, INC.", 
+    description: "Topics: Owning your own HOME â€“ Grants, Escrow, Taxes & Insurance. Guest speakers: Brenda & Ellen Hill & Ginger McGrew. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w4", 
-    title: "Financial Literacy – Week 4: Pay Yourself First", 
+    title: "Financial Literacy â€“ Week 4: Pay Yourself First", 
     date: "2026-07-07", 
     endDate: "2026-07-07", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Pay Yourself First – How & when to save – Investments. Guest speaker: Blake. All classes held at HAMPCO, INC.", 
+    description: "Topics: Pay Yourself First â€“ How & when to save â€“ Investments. Guest speaker: Blake. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w5", 
-    title: "Financial Literacy – Week 5: Understanding Credit & Personal Statements", 
+    title: "Financial Literacy â€“ Week 5: Understanding Credit & Personal Statements", 
     date: "2026-07-14", 
     endDate: "2026-07-14", 
     time: "5:30 PM", 
     location: "HAMPCO, INC. (Oliver Rd), 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Understanding your Credit Report – Preparing A Personal Financial Statement. Guest speakers: Bankers in Retail, Commercial & Business Banking of First Horizon – One on One with Students. All classes held at HAMPCO, INC.", 
+    description: "Topics: Understanding your Credit Report â€“ Preparing A Personal Financial Statement. Guest speakers: Bankers in Retail, Commercial & Business Banking of First Horizon â€“ One on One with Students. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w6", 
-    title: "Financial Literacy – Week 6: Bank On It", 
+    title: "Financial Literacy â€“ Week 6: Bank On It", 
     date: "2026-07-21", 
     endDate: "2026-07-21", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Bank On It – How to Handle A checking Account. All classes held at HAMPCO, INC.", 
+    description: "Topics: Bank On It â€“ How to Handle A checking Account. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w7", 
-    title: "Financial Literacy – Week 7: Legal Terms & Matters in Banking", 
+    title: "Financial Literacy â€“ Week 7: Legal Terms & Matters in Banking", 
     date: "2026-07-28", 
     endDate: "2026-07-28", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Understanding Legal Terms/Matters in Banking – Questions on POA, POD on accounts, Disability-SSI, Wills, Estates, inherited real estate, adjudicated real estate, etc. Guest speakers: Brenda & Guest Attorney. All classes held at HAMPCO, INC.", 
+    description: "Topics: Understanding Legal Terms/Matters in Banking â€“ Questions on POA, POD on accounts, Disability-SSI, Wills, Estates, inherited real estate, adjudicated real estate, etc. Guest speakers: Brenda & Guest Attorney. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   { 
     id: "fl_w8", 
-    title: "Financial Literacy – Week 8: Review", 
+    title: "Financial Literacy â€“ Week 8: Review", 
     date: "2026-08-04", 
     endDate: "2026-08-04", 
     time: "5:30 PM", 
     location: "HAMPCO, INC., 1116 Jackson Street, Monroe, LA 71202", 
-    description: "Topics: Review – Pick up invites & gowns. All classes held at HAMPCO, INC.", 
+    description: "Topics: Review â€“ Pick up invites & gowns. All classes held at HAMPCO, INC.", 
     category: "Education & Skills" 
   },
   {
@@ -608,11 +608,11 @@ export default function App() {
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } }),
-      { threshold: 0.12 }
+      { threshold: 0.05 }
     );
-    document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => observer.observe(el));
+    document.querySelectorAll('.reveal:not(.visible), .reveal-left:not(.visible), .reveal-right:not(.visible), .reveal-scale:not(.visible)').forEach(el => observer.observe(el));
     return () => observer.disconnect();
-  }, []);
+  }, [events, galleries, publicEventFilter, publicCategoryFilter, selectedGalleryId]);
 
   // Scroll to section helper
   const scrollToSection = (id) => {
@@ -873,7 +873,7 @@ export default function App() {
     }
   };
 
-  // Helper to determine popup colors reflecting brand redesign
+  // Helper to determine popup colors reflecting brand redesign (Red & Black only)
   const getPopupColorClasses = (color) => {
     switch (color) {
       case 'red':
@@ -884,18 +884,14 @@ export default function App() {
           btn: 'bg-red-600 hover:bg-red-700 text-white',
           badge: 'bg-red-100 text-red-800'
         };
-      case 'blue':
-        return {
-          bg: 'bg-blue-700',
-          btn: 'bg-blue-700 hover:bg-blue-800 text-white',
-          badge: 'bg-blue-100 text-blue-800'
-        };
       case 'slate':
+      case 'charcoal':
         return {
-          bg: 'bg-slate-800',
-          btn: 'bg-slate-800 hover:bg-slate-900 text-white',
-          badge: 'bg-slate-100 text-slate-800'
+          bg: 'bg-neutral-800',
+          btn: 'bg-neutral-800 hover:bg-neutral-950 text-white',
+          badge: 'bg-neutral-100 text-neutral-800'
         };
+      case 'blue':
       case 'black':
       case 'amber':
       default:
@@ -953,26 +949,26 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-800 font-sans flex flex-col selection:bg-red-600 selection:text-white">
+    <div className="min-h-screen bg-neutral-50 text-neutral-900 font-sans flex flex-col selection:bg-red-600 selection:text-white">
       
       {/* --- TOP ANNOUNCEMENT BAR --- */}
-      <div className="bg-slate-950 text-slate-300 text-xs py-2 px-4 flex justify-between items-center z-40 border-b border-slate-850">
+      <div className="bg-neutral-950 text-neutral-300 text-xs py-2 px-4 flex justify-between items-center z-40 border-b border-neutral-800">
         <div className="max-w-7xl mx-auto w-full flex justify-between items-center">
           <div className="flex items-center space-x-3 overflow-hidden text-ellipsis whitespace-nowrap">
             <span className="inline-flex items-center gap-1.5 bg-red-600/90 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-sm">
               <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
               Notice
             </span>
-            <span className="truncate text-slate-300 font-medium">
-              {popup.enabled ? `${popup.title}: ${popup.message.substring(0, 95)}...` : "Official Portal of HAMPCO, Inc. • Helping Assist Multi-Purpose Community Organizations"}
+            <span className="truncate text-neutral-300 font-medium">
+              {popup.enabled ? `${popup.title}: ${popup.message.substring(0, 95)}...` : "Official Portal of HAMPCO, Inc. â€¢ Helping Assist Multi-Purpose Community Organizations"}
             </span>
           </div>
           <div className="flex items-center space-x-4 ml-4 shrink-0 text-[11px]">
-            <span className="hidden md:inline-flex items-center text-slate-400 font-medium">
+            <span className="hidden md:inline-flex items-center text-neutral-400 font-medium">
               <Phone className="w-3 h-3 mr-1.5 text-red-400" />
               (318) 361-2050
             </span>
-            <span className="hidden sm:inline text-slate-700">•</span>
+            <span className="hidden sm:inline text-neutral-700">â€¢</span>
             {popup.enabled ? (
               <button 
                 onClick={() => setShowPopup(true)} 
@@ -993,7 +989,7 @@ export default function App() {
       </div>
 
       {/* --- HEADER --- */}
-      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md shadow-[0_1px_3px_0_rgba(0,0,0,0.05),0_1px_2px_0_rgba(0,0,0,0.02)] border-b border-slate-200/80 transition-all">
+      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md shadow-[0_1px_3px_0_rgba(0,0,0,0.05),0_1px_2px_0_rgba(0,0,0,0.02)] border-b border-neutral-200/80 transition-all">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           
           {/* Logo Brand with enhanced styling */}
@@ -1011,14 +1007,14 @@ export default function App() {
               />
               {/* Fallback component rendering when logo image is missing/not loaded */}
               <div id="brand-fallback" style={{ display: 'none' }} className="items-center space-x-3">
-                <div className="w-11 h-11 bg-slate-950 rounded-xl flex items-center justify-center text-white border-b-4 border-red-600 shadow-md">
+                <div className="w-11 h-11 bg-neutral-950 rounded-xl flex items-center justify-center text-white border-b-4 border-red-600 shadow-md">
                   <span className="font-extrabold text-lg text-white">H</span>
                 </div>
                 <div>
-                  <h1 className="text-xl font-black text-slate-950 tracking-tight leading-none font-display">
+                  <h1 className="text-xl font-black text-neutral-950 tracking-tight leading-none font-display">
                     HAMPCO <span className="text-red-600">Inc.</span>
                   </h1>
-                  <p className="text-[10px] text-slate-500 uppercase tracking-widest font-bold mt-0.5">
+                  <p className="text-[10px] text-neutral-500 uppercase tracking-widest font-bold mt-0.5">
                     Building Stronger Communities
                   </p>
                 </div>
@@ -1027,7 +1023,7 @@ export default function App() {
           </div>
 
           {/* Desktop Nav - Modern Corporate Pill Design */}
-          <nav className="hidden lg:flex items-center space-x-1 bg-slate-100/70 p-1.5 rounded-full border border-slate-200/70">
+          <nav className="hidden lg:flex items-center space-x-1 bg-neutral-100/70 p-1.5 rounded-full border border-neutral-200/70">
             {[
               { id: "home", label: "Home" },
               { id: "about", label: "About" },
@@ -1042,8 +1038,8 @@ export default function App() {
                 onClick={() => scrollToSection(tab.id)}
                 className={`px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wide transition-all duration-200 ${
                   activeTab === tab.id 
-                    ? "bg-slate-950 text-white shadow-sm" 
-                    : "text-slate-600 hover:text-slate-950 hover:bg-white/80"
+                    ? "bg-neutral-950 text-white shadow-sm" 
+                    : "text-neutral-600 hover:text-neutral-950 hover:bg-white/80"
                 }`}
               >
                 {tab.label}
@@ -1064,7 +1060,7 @@ export default function App() {
           {/* Mobile Menu Icon */}
           <button 
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 rounded-xl text-slate-700 hover:text-slate-950 hover:bg-slate-100 transition-colors focus:outline-none"
+            className="lg:hidden p-2 rounded-xl text-neutral-700 hover:text-neutral-950 hover:bg-neutral-100 transition-colors focus:outline-none"
             aria-label="Toggle navigation menu"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -1073,7 +1069,7 @@ export default function App() {
 
         {/* Mobile Dropdown Nav */}
         {mobileMenuOpen && (
-          <div className="lg:hidden border-t border-slate-200 bg-white/98 backdrop-blur-lg shadow-xl px-5 py-6 space-y-2 absolute w-full left-0 animate-fadeIn">
+          <div className="lg:hidden border-t border-neutral-200 bg-white/98 backdrop-blur-lg shadow-xl px-5 py-6 space-y-2 absolute w-full left-0 animate-fadeIn">
             {[
               { id: "home", label: "Home" },
               { id: "about", label: "About HAMPCO" },
@@ -1088,14 +1084,14 @@ export default function App() {
                 onClick={() => scrollToSection(tab.id)}
                 className={`block w-full text-left px-4 py-3 rounded-xl text-sm font-bold transition-all ${
                   activeTab === tab.id 
-                    ? "bg-slate-950 text-white shadow-sm" 
-                    : "text-slate-700 hover:bg-slate-100"
+                    ? "bg-neutral-950 text-white shadow-sm" 
+                    : "text-neutral-700 hover:bg-neutral-100"
                 }`}
               >
                 {tab.label}
               </button>
             ))}
-            <div className="pt-4 border-t border-slate-200 flex flex-col space-y-2">
+            <div className="pt-4 border-t border-neutral-200 flex flex-col space-y-2">
               <button 
                 onClick={() => scrollToSection("scholarships")}
                 className="w-full text-center bg-red-600 hover:bg-red-700 text-white py-3 rounded-xl font-bold text-xs uppercase tracking-wider shadow-md shadow-red-600/20"
@@ -1108,14 +1104,14 @@ export default function App() {
       </header>
 
       {/* --- HERO SECTION --- */}
-      <section id="home" className="relative bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-white overflow-hidden py-20 sm:py-28">
+      <section id="home" className="relative bg-gradient-to-b from-black via-neutral-950 to-black text-white overflow-hidden py-20 sm:py-28">
         {/* Subtle mesh background grid */}
         <div className="absolute inset-0 opacity-[0.06] bg-[radial-gradient(#ef4444_1px,transparent_1px)] [background-size:24px_24px]"></div>
 
         {/* Ambient atmospheric lighting orbs */}
         <div className="animate-orb-a absolute right-0 top-1/4 w-[600px] h-[600px] bg-red-600 rounded-full blur-[140px] opacity-[0.16] translate-x-1/4 pointer-events-none"></div>
-        <div className="animate-orb-b absolute left-0 bottom-0 w-[500px] h-[500px] bg-blue-600 rounded-full blur-[130px] opacity-[0.10] -translate-x-1/4 pointer-events-none"></div>
-        <div className="animate-orb-c absolute left-1/2 top-0 w-[400px] h-[400px] bg-red-800 rounded-full blur-[120px] opacity-[0.12] -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+        <div className="animate-orb-b absolute left-0 bottom-0 w-[500px] h-[500px] bg-neutral-800 rounded-full blur-[130px] opacity-[0.18] -translate-x-1/4 pointer-events-none"></div>
+        <div className="animate-orb-c absolute left-1/2 top-0 w-[400px] h-[400px] bg-red-900 rounded-full blur-[120px] opacity-[0.12] -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
 
         {/* Decorative architectural circle rings */}
         <div className="animate-spin-slow absolute right-16 top-16 w-64 h-64 border border-white/[0.04] rounded-full pointer-events-none"></div>
@@ -1150,8 +1146,8 @@ export default function App() {
             <div className="hero-fade-1 inline-flex items-center space-x-2.5 bg-white/[0.06] border border-white/10 backdrop-blur-md px-4 py-2 rounded-full text-red-400 text-xs font-bold tracking-wide">
               <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
               <span className="text-white font-semibold">501(c)(3) Non-Profit</span>
-              <span className="text-slate-500">•</span>
-              <span className="text-red-400 font-extrabold uppercase tracking-wider text-[11px]">Est. 1992 • Monroe, Louisiana</span>
+              <span className="text-neutral-500">â€¢</span>
+              <span className="text-red-400 font-extrabold uppercase tracking-wider text-[11px]">Est. 1992 â€¢ Monroe, Louisiana</span>
             </div>
 
             {/* Main Headline */}
@@ -1171,7 +1167,7 @@ export default function App() {
             </h1>
 
             {/* Subtitle description */}
-            <p className="hero-fade-3 text-base sm:text-lg text-slate-300 max-w-2xl font-normal leading-relaxed">
+            <p className="hero-fade-3 text-base sm:text-lg text-neutral-300 max-w-2xl font-normal leading-relaxed">
               {siteContent.heroSubtitle}
             </p>
 
@@ -1196,19 +1192,19 @@ export default function App() {
             <div className="hero-fade-5 grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-white/10">
               <div className="bg-white/[0.03] border border-white/[0.08] rounded-xl p-3.5 backdrop-blur-sm hover:border-red-500/30 transition-colors">
                 <h4 className="text-2xl sm:text-3xl font-black text-white font-display">400K<span className="text-red-500">+</span></h4>
-                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-wider mt-0.5">Citizens Served</p>
+                <p className="text-[10px] text-neutral-400 uppercase font-bold tracking-wider mt-0.5">Citizens Served</p>
               </div>
               <div className="bg-white/[0.03] border border-white/[0.08] rounded-xl p-3.5 backdrop-blur-sm hover:border-red-500/30 transition-colors">
                 <h4 className="text-2xl sm:text-3xl font-black text-white font-display">30<span className="text-red-500">+</span></h4>
-                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-wider mt-0.5">Years Active</p>
+                <p className="text-[10px] text-neutral-400 uppercase font-bold tracking-wider mt-0.5">Years Active</p>
               </div>
               <div className="bg-white/[0.03] border border-white/[0.08] rounded-xl p-3.5 backdrop-blur-sm hover:border-red-500/30 transition-colors">
                 <h4 className="text-2xl sm:text-3xl font-black text-white font-display">35<span className="text-red-500">+</span></h4>
-                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-wider mt-0.5">Programs Run</p>
+                <p className="text-[10px] text-neutral-400 uppercase font-bold tracking-wider mt-0.5">Programs Run</p>
               </div>
               <div className="bg-white/[0.03] border border-white/[0.08] rounded-xl p-3.5 backdrop-blur-sm hover:border-red-500/30 transition-colors">
                 <h4 className="text-2xl sm:text-3xl font-black text-white font-display">60<span className="text-red-500">+</span></h4>
-                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-wider mt-0.5">Careers Built</p>
+                <p className="text-[10px] text-neutral-400 uppercase font-bold tracking-wider mt-0.5">Careers Built</p>
               </div>
             </div>
           </div>
@@ -1217,12 +1213,12 @@ export default function App() {
           <div className="hero-right lg:col-span-5 relative">
             <div className="relative mx-auto max-w-md lg:max-w-none">
               {/* Outer soft glow */}
-              <div className="absolute -inset-2 bg-gradient-to-tr from-red-600/30 via-slate-800/20 to-transparent rounded-3xl blur-xl"></div>
+              <div className="absolute -inset-2 bg-gradient-to-tr from-red-600/30 via-neutral-900/20 to-transparent rounded-3xl blur-xl"></div>
               
-              <div className="relative bg-slate-900/90 backdrop-blur-xl border border-white/10 rounded-3xl overflow-hidden p-6 shadow-2xl shadow-black/60 space-y-5">
+              <div className="relative bg-neutral-950/90 backdrop-blur-xl border border-white/10 rounded-3xl overflow-hidden p-6 shadow-2xl shadow-black/60 space-y-5">
                 
                 {/* Visual Header with Brand Symbol */}
-                <div className="relative h-44 rounded-2xl overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-red-950/40 flex items-center justify-center border border-white/5">
+                <div className="relative h-44 rounded-2xl overflow-hidden bg-gradient-to-br from-neutral-950 via-neutral-950 to-red-950/40 flex items-center justify-center border border-white/5">
                   <img 
                     src="hampco-icon.png" 
                     alt="HAMPCO heart and hands icon"
@@ -1231,7 +1227,7 @@ export default function App() {
                       (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=600";
                     }}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-transparent"></div>
                   <div className="absolute top-3 right-3 bg-white/[0.08] backdrop-blur-md border border-white/10 text-white text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
                     Community Focus
                   </div>
@@ -1246,14 +1242,14 @@ export default function App() {
                     <Heart className="animate-heartbeat w-5 h-5 text-red-500 mr-2 shrink-0 fill-red-500" />
                     Building Stronger Communities
                   </h3>
-                  <p className="text-xs text-slate-300 leading-relaxed font-normal">
-                    HAMPCO channels vital resources directly to the grassroots level — offering scholarship funds, adolescent etiquette circles, youth art classes, and generational financial independence.
+                  <p className="text-xs text-neutral-300 leading-relaxed font-normal">
+                    HAMPCO channels vital resources directly to the grassroots level â€” offering scholarship funds, adolescent etiquette circles, youth art classes, and generational financial independence.
                   </p>
                 </div>
 
                 {/* Featured Event Live Card */}
                 {featuredEvent ? (
-                  <div className="bg-slate-950/70 p-4 rounded-2xl border border-white/10 hover:border-red-500/40 transition-all space-y-3">
+                  <div className="bg-neutral-950/70 p-4 rounded-2xl border border-white/10 hover:border-red-500/40 transition-all space-y-3">
                     <div className="flex items-center justify-between">
                       <div className="flex items-center space-x-2">
                         <span className="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
@@ -1268,11 +1264,11 @@ export default function App() {
                       <h4 className="text-sm text-white font-bold leading-snug line-clamp-2">
                         {featuredEvent.title}
                       </h4>
-                      <p className="text-[11px] text-slate-400 mt-1 flex items-center gap-1.5">
+                      <p className="text-[11px] text-neutral-400 mt-1 flex items-center gap-1.5">
                         <Calendar className="w-3 h-3 text-red-400" />
                         <span>
                           {parseLocalDate(featuredEvent.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-                          {featuredEvent.time && featuredEvent.time !== "TBA" ? ` • ${featuredEvent.time}` : ""}
+                          {featuredEvent.time && featuredEvent.time !== "TBA" ? ` â€¢ ${featuredEvent.time}` : ""}
                         </span>
                       </p>
                     </div>
@@ -1286,11 +1282,11 @@ export default function App() {
                     </button>
                   </div>
                 ) : popup.enabled ? (
-                  <div className="bg-slate-950/70 p-4 rounded-2xl border border-white/10 hover:border-red-500/40 transition-all flex items-center justify-between">
+                  <div className="bg-neutral-950/70 p-4 rounded-2xl border border-white/10 hover:border-red-500/40 transition-all flex items-center justify-between">
                     <div className="flex items-center space-x-3">
                       <div className="w-2.5 h-2.5 rounded-full bg-red-500 animate-pulse"></div>
                       <div>
-                        <p className="text-[10px] text-slate-400 uppercase tracking-widest font-bold">Latest Alert</p>
+                        <p className="text-[10px] text-neutral-400 uppercase tracking-widest font-bold">Latest Alert</p>
                         <p className="text-xs text-white font-bold truncate max-w-[150px] sm:max-w-[200px]">
                           {popup.title}
                         </p>
@@ -1327,17 +1323,17 @@ export default function App() {
                 {siteContent.aboutTitle}
               </h3>
               
-              <p className="text-slate-600 leading-relaxed text-sm sm:text-base">
+              <p className="text-neutral-600 leading-relaxed text-sm sm:text-base">
                 {siteContent.aboutDesc1}
               </p>
               
-              <p className="text-slate-600 leading-relaxed text-sm sm:text-base">
+              <p className="text-neutral-600 leading-relaxed text-sm sm:text-base">
                 {siteContent.aboutDesc2}
               </p>
 
-              <div className="bg-slate-50 p-6 rounded-2xl border-l-4 border-red-600 space-y-3">
+              <div className="bg-neutral-50 p-6 rounded-2xl border-l-4 border-red-600 space-y-3">
                 <h4 className="text-neutral-900 font-extrabold text-base">District & State Coordination</h4>
-                <p className="text-xs text-slate-500 leading-relaxed">
+                <p className="text-xs text-neutral-500 leading-relaxed">
                   Initially focusing as an anti-poverty entity for the indigent, destitute, illiterate, and underemployed, HAMPCO now works side-by-side with local and state governments to champion long-term civic excellence.
                 </p>
               </div>
@@ -1346,42 +1342,42 @@ export default function App() {
             <div className="reveal-right lg:col-span-7 space-y-8">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
 
-                <div className="reveal-scale delay-100 bg-slate-50 p-6 rounded-2xl space-y-3 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                <div className="reveal-scale delay-100 bg-neutral-50 p-6 rounded-2xl space-y-3 border border-neutral-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
                   <div className="w-10 h-10 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold">
                     <Award className="w-5 h-5" />
                   </div>
-                  <h4 className="text-lg font-black text-slate-900">Education Focus</h4>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <h4 className="text-lg font-black text-neutral-950">Education Focus</h4>
+                  <p className="text-xs text-neutral-600 leading-relaxed">
                     Providing back-to-school supplies, cursive writing skill tutoring, homework assistance, and essential time-management skills for youth.
                   </p>
                 </div>
 
-                <div className="reveal-scale delay-200 bg-slate-50 p-6 rounded-2xl space-y-3 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
-                  <div className="w-10 h-10 rounded-lg bg-slate-100 text-neutral-900 flex items-center justify-center font-bold">
+                <div className="reveal-scale delay-200 bg-neutral-50 p-6 rounded-2xl space-y-3 border border-neutral-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                  <div className="w-10 h-10 rounded-lg bg-neutral-100 text-neutral-900 flex items-center justify-center font-bold">
                     <Users className="w-5 h-5" />
                   </div>
-                  <h4 className="text-lg font-black text-slate-900">Teen Mentorship</h4>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <h4 className="text-lg font-black text-neutral-950">Teen Mentorship</h4>
+                  <p className="text-xs text-neutral-600 leading-relaxed">
                     Addressing peer pressure, social etiquette, grooming, physical health, and self-esteem through direct, supportive interaction.
                   </p>
                 </div>
 
-                <div className="reveal-scale delay-200 bg-slate-50 p-6 rounded-2xl space-y-3 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                <div className="reveal-scale delay-200 bg-neutral-50 p-6 rounded-2xl space-y-3 border border-neutral-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
                   <div className="w-10 h-10 rounded-lg bg-red-50 text-red-600 flex items-center justify-center font-bold">
                     <BookOpen className="w-5 h-5" />
                   </div>
-                  <h4 className="text-lg font-black text-slate-900">Financial Literacy</h4>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <h4 className="text-lg font-black text-neutral-950">Financial Literacy</h4>
+                  <p className="text-xs text-neutral-600 leading-relaxed">
                     Instructing high school sophomores and parents on budgeting, checkbook balancing, and reducing systemic cycles of poverty.
                   </p>
                 </div>
 
-                <div className="reveal-scale delay-300 bg-slate-50 p-6 rounded-2xl space-y-3 border border-slate-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
-                  <div className="w-10 h-10 rounded-lg bg-slate-100 text-neutral-900 flex items-center justify-center font-bold">
+                <div className="reveal-scale delay-300 bg-neutral-50 p-6 rounded-2xl space-y-3 border border-neutral-100 hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+                  <div className="w-10 h-10 rounded-lg bg-neutral-100 text-neutral-900 flex items-center justify-center font-bold">
                     <Heart className="w-5 h-5" />
                   </div>
-                  <h4 className="text-lg font-black text-slate-900">Health Support</h4>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <h4 className="text-lg font-black text-neutral-950">Health Support</h4>
+                  <p className="text-xs text-neutral-600 leading-relaxed">
                     Sponsoring regional nutritional instruction, community wellness walks, and youth-focused clinical guidelines.
                   </p>
                 </div>
@@ -1393,7 +1389,7 @@ export default function App() {
                 <div className="flex flex-col md:flex-row justify-between md:items-center mb-6">
                   <div>
                     <h4 className="text-xl font-extrabold tracking-tight">Our Leadership & Counsel</h4>
-                    <p className="text-xs text-slate-400 italic">Building Stronger Communities since 1992</p>
+                    <p className="text-xs text-neutral-400 italic">Building Stronger Communities since 1992</p>
                   </div>
                   <div className="mt-2 md:mt-0 bg-red-600 text-white text-[11px] font-bold px-3 py-1 rounded uppercase tracking-wider">
                     Executive Board
@@ -1403,24 +1399,24 @@ export default function App() {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                   <div>
                     <p className="text-red-500 font-bold uppercase tracking-widest text-[10px] mb-1.5">Board of Directors</p>
-                    <ul className="space-y-1 text-slate-300">
-                      <li><strong>Willie Hunter, Jr.</strong> – President</li>
-                      <li><strong>Larry Wilson</strong> – Vice President</li>
-                      <li><strong>Stacy Newbill</strong> – Secretary</li>
-                      <li><strong>Gary Hicks</strong> – Treasurer</li>
-                      <li><strong>Constance Collins</strong> – Board Member</li>
-                      <li><strong>Mona H. Gibbs</strong> – Board Member</li>
+                    <ul className="space-y-1 text-neutral-300">
+                      <li><strong>Willie Hunter, Jr.</strong> â€“ President</li>
+                      <li><strong>Larry Wilson</strong> â€“ Vice President</li>
+                      <li><strong>Stacy Newbill</strong> â€“ Secretary</li>
+                      <li><strong>Gary Hicks</strong> â€“ Treasurer</li>
+                      <li><strong>Constance Collins</strong> â€“ Board Member</li>
+                      <li><strong>Mona H. Gibbs</strong> â€“ Board Member</li>
                     </ul>
                   </div>
                   <div className="mt-4 sm:mt-0">
                     <p className="text-red-500 font-bold uppercase tracking-widest text-[10px] mb-1.5">Administrative Staff</p>
-                    <ul className="space-y-1 text-slate-300">
-                      <li><strong>Carrie Simon</strong> – Executive Director</li>
-                      <li><strong>Irma Allen</strong> – Assistant Executive Director</li>
-                      <li><strong>Brenda Johnson</strong> – Financial Consultant</li>
+                    <ul className="space-y-1 text-neutral-300">
+                      <li><strong>Carrie Simon</strong> â€“ Executive Director</li>
+                      <li><strong>Irma Allen</strong> â€“ Assistant Executive Director</li>
+                      <li><strong>Brenda Johnson</strong> â€“ Financial Consultant</li>
                     </ul>
                     <p className="text-red-500 font-bold uppercase tracking-widest text-[10px] mt-3 mb-1">Key Community Partners</p>
-                    <p className="text-slate-300 text-[11px]">S.C.O.R.E. Senior Center & BK Mentoring Boxing Academy</p>
+                    <p className="text-neutral-300 text-[11px]">S.C.O.R.E. Senior Center & BK Mentoring Boxing Academy</p>
                   </div>
                 </div>
               </div>
@@ -1433,7 +1429,7 @@ export default function App() {
       </section>
 
       {/* --- PROGRAMS DEEP DIVE SECTION --- */}
-      <section id="programs" className="py-24 bg-slate-50/70 border-t border-b border-slate-200/80">
+      <section id="programs" className="py-24 bg-neutral-50/70 border-t border-b border-neutral-200/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="reveal text-center max-w-3xl mx-auto mb-16 space-y-3">
@@ -1441,10 +1437,10 @@ export default function App() {
               <Award className="w-3.5 h-3.5" />
               Community Empowerment Programs
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight font-display">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-neutral-950 tracking-tight font-display">
               Actionable Initiatives Built For Sustained Impact
             </h2>
-            <p className="text-slate-600 text-sm sm:text-base font-normal max-w-2xl mx-auto">
+            <p className="text-neutral-600 text-sm sm:text-base font-normal max-w-2xl mx-auto">
               HAMPCO provides structured, year-round pathways toward academic achievement, youth life readiness, physical health, and generational wealth building.
             </p>
           </div>
@@ -1452,117 +1448,117 @@ export default function App() {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
 
             {/* Program 1 */}
-            <div className="reveal-scale delay-100 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
-              <div className="h-48 relative overflow-hidden bg-slate-950">
+            <div className="reveal-scale delay-100 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-neutral-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+              <div className="h-48 relative overflow-hidden bg-neutral-950">
                 <img 
                   src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&q=80&w=600" 
                   alt="Summer Youth Art Classes"
                   className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/60 via-transparent to-transparent"></div>
                 <div className="absolute top-3.5 right-3.5 bg-red-600/90 backdrop-blur-sm text-white font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                   Arts & Youth
                 </div>
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <h3 className="text-lg font-bold text-slate-950 font-display group-hover:text-red-600 transition-colors">
+                  <h3 className="text-lg font-bold text-neutral-950 font-display group-hover:text-red-600 transition-colors">
                     Summer Youth Art Classes
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <p className="text-xs text-neutral-600 leading-relaxed">
                     Nurturing creative minds across Monroe. Self-expression boosts clinical self-esteem, provides constructive stress outlets, and expands horizons in the creative economy.
                   </p>
                 </div>
-                <div className="pt-3 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
-                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> Annual Summer Series</span>
+                <div className="pt-3 border-t border-neutral-100 flex justify-between items-center text-xs text-neutral-500">
+                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-neutral-400" /> Annual Summer Series</span>
                   <span className="font-extrabold text-red-600 bg-red-50 px-2 py-0.5 rounded-full text-[11px]">Ages 8-15</span>
                 </div>
               </div>
             </div>
 
             {/* Program 2 */}
-            <div className="reveal-scale delay-200 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
-              <div className="h-48 relative overflow-hidden bg-slate-950">
+            <div className="reveal-scale delay-200 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-neutral-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+              <div className="h-48 relative overflow-hidden bg-neutral-950">
                 <img 
                   src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=600" 
                   alt="Nutrition & Cooking"
                   className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/60 via-transparent to-transparent"></div>
                 <div className="absolute top-3.5 right-3.5 bg-emerald-700/90 backdrop-blur-sm text-white font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                   Health & Wellness
                 </div>
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <h3 className="text-lg font-bold text-slate-950 font-display group-hover:text-red-600 transition-colors">
+                  <h3 className="text-lg font-bold text-neutral-950 font-display group-hover:text-red-600 transition-colors">
                     5 Steps to a Healthier You
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <p className="text-xs text-neutral-600 leading-relaxed">
                     Interactive community wellness workshops led by nutritional instructors. Learn budget-friendly meal preparation, diabetes mitigation, and heart-healthy lifestyle routines.
                   </p>
                 </div>
-                <div className="pt-3 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
-                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> Ongoing Clinics</span>
+                <div className="pt-3 border-t border-neutral-100 flex justify-between items-center text-xs text-neutral-500">
+                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-neutral-400" /> Ongoing Clinics</span>
                   <span className="font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full text-[11px]">Free Workshops</span>
                 </div>
               </div>
             </div>
 
             {/* Program 3 */}
-            <div className="reveal-scale delay-300 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
-              <div className="h-48 relative overflow-hidden bg-slate-950">
+            <div className="reveal-scale delay-300 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-neutral-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+              <div className="h-48 relative overflow-hidden bg-neutral-950">
                 <img 
                   src="https://hampcoinc.org/assets/images/diamonds-cooking-1.jpg-1151x1535.jpeg" 
                   alt="Diamonds in the Rough program participants"
                   className="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/60 via-transparent to-transparent"></div>
                 <div className="absolute top-3.5 right-3.5 bg-rose-600/90 backdrop-blur-sm text-white font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                   Youth Leadership
                 </div>
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <h3 className="text-lg font-bold text-slate-950 font-display group-hover:text-red-600 transition-colors">
+                  <h3 className="text-lg font-bold text-neutral-950 font-display group-hover:text-red-600 transition-colors">
                     Diamonds in the Rough
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <p className="text-xs text-neutral-600 leading-relaxed">
                     Mentoring boys and girls in essential social graces. Curriculum covers formal table etiquette, public speaking confidence, cursive writing, and peer support.
                   </p>
                 </div>
-                <div className="pt-3 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
-                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> Cohort Based</span>
+                <div className="pt-3 border-t border-neutral-100 flex justify-between items-center text-xs text-neutral-500">
+                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-neutral-400" /> Cohort Based</span>
                   <span className="font-extrabold text-rose-700 bg-rose-50 px-2 py-0.5 rounded-full text-[11px]">Youth & Teens</span>
                 </div>
               </div>
             </div>
 
             {/* Program 4 */}
-            <div className="reveal-scale delay-400 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
-              <div className="h-48 relative overflow-hidden bg-slate-950">
+            <div className="reveal-scale delay-400 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-neutral-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+              <div className="h-48 relative overflow-hidden bg-neutral-950">
                 <img 
                   src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&q=80&w=600" 
                   alt="Financial literacy teaching"
                   className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
-                <div className="absolute top-3.5 right-3.5 bg-blue-700/90 backdrop-blur-sm text-white font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/60 via-transparent to-transparent"></div>
+                <div className="absolute top-3.5 right-3.5 bg-neutral-950/90 border border-white/15 backdrop-blur-sm text-white font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                   Financial Literacy
                 </div>
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <h3 className="text-lg font-bold text-slate-950 font-display group-hover:text-red-600 transition-colors">
+                  <h3 className="text-lg font-bold text-neutral-950 font-display group-hover:text-red-600 transition-colors">
                     Financial Literacy Courses
                   </h3>
-                  <p className="text-xs text-slate-600 leading-relaxed">
+                  <p className="text-xs text-neutral-600 leading-relaxed">
                     Demystifying personal banking. Students are taught to construct monthly household budgets, master checking & savings, understand credit reports, and navigate mortgage readiness.
                   </p>
                 </div>
-                <div className="pt-3 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
-                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> 8-Week Series</span>
-                  <span className="font-extrabold text-blue-700 bg-blue-50 px-2 py-0.5 rounded-full text-[11px]">Free Materials</span>
+                <div className="pt-3 border-t border-neutral-100 flex justify-between items-center text-xs text-neutral-500">
+                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-neutral-400" /> 8-Week Series</span>
+                  <span className="font-extrabold text-neutral-900 bg-neutral-100 px-2 py-0.5 rounded-full text-[11px]">Free Materials</span>
                 </div>
               </div>
             </div>
@@ -1570,29 +1566,29 @@ export default function App() {
           </div>
 
           {/* Program 5 - Flagship Scholarships Spotlight Card */}
-          <div id="scholarships" className="reveal-scale delay-500 bg-gradient-to-br from-slate-950 via-slate-900 to-red-950 text-white rounded-3xl shadow-2xl shadow-slate-950/20 border border-white/10 overflow-hidden hover:border-red-500/40 transition-all duration-300">
+          <div id="scholarships" className="reveal-scale delay-500 bg-gradient-to-br from-black via-neutral-950 to-red-950 text-white rounded-3xl shadow-2xl shadow-black/20 border border-white/10 overflow-hidden hover:border-red-500/40 transition-all duration-300">
             <div className="grid grid-cols-1 lg:grid-cols-12">
               
               {/* Image & Award Callout */}
-              <div className="lg:col-span-5 relative bg-slate-950 min-h-[300px] lg:min-h-full">
+              <div className="lg:col-span-5 relative bg-neutral-950 min-h-[300px] lg:min-h-full">
                 <img
                   src="https://hampcoinc.org/assets/images/3076924166095057197.jpg-1080x1440.jpeg"
                   alt="HAMPCO Scholarship Ceremony"
                   className="w-full h-full object-cover object-top"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-slate-950/90 via-slate-950/40 to-transparent"></div>
+                <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-neutral-950/90 via-neutral-950/40 to-transparent"></div>
                 <div className="absolute top-5 left-5 bg-red-600 text-white font-black text-[10px] uppercase tracking-widest px-3.5 py-1.5 rounded-full shadow-lg">
                   Flagship Endowment
                 </div>
                 
                 {/* Metric pill overlay */}
-                <div className="absolute bottom-5 left-5 right-5 bg-slate-900/90 backdrop-blur-md p-4 rounded-2xl border border-white/10 flex items-center justify-between">
+                <div className="absolute bottom-5 left-5 right-5 bg-neutral-950/90 backdrop-blur-md p-4 rounded-2xl border border-white/10 flex items-center justify-between">
                   <div>
                     <span className="text-[10px] uppercase font-bold text-red-400 tracking-wider">Annual Allocation</span>
-                    <h4 className="text-2xl font-black text-white font-display">10 × $1,500</h4>
+                    <h4 className="text-2xl font-black text-white font-display">10 Ã— $1,500</h4>
                   </div>
                   <div className="text-right">
-                    <span className="text-[10px] uppercase font-bold text-slate-400 tracking-wider">Total Fund</span>
+                    <span className="text-[10px] uppercase font-bold text-neutral-400 tracking-wider">Total Fund</span>
                     <h4 className="text-2xl font-black text-amber-400 font-display">$15,000</h4>
                   </div>
                 </div>
@@ -1610,7 +1606,7 @@ export default function App() {
                     {siteContent.scholarshipTitle || "High School Senior Scholarship Program"}
                   </h3>
                   
-                  <p className="text-sm text-slate-300 leading-relaxed font-normal">
+                  <p className="text-sm text-neutral-300 leading-relaxed font-normal">
                     {siteContent.scholarshipDesc || "Ten $1,500.00 scholarships are awarded annually to graduating high school seniors across Louisiana Senate District 34 to support university and vocational college enrollment."}
                   </p>
                   
@@ -1623,7 +1619,7 @@ export default function App() {
                       </h4>
                       <span className="text-[10px] text-red-400 font-bold uppercase">Due March 31</span>
                     </div>
-                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-300">
+                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-neutral-300">
                       {siteContent.scholarshipReqsText.split('\n').filter(line => line.trim() !== '').map((req, i) => (
                         <li key={i} className="flex items-start gap-2">
                           <span className="w-1.5 h-1.5 rounded-full bg-red-500 shrink-0 mt-1.5"></span>
@@ -1636,9 +1632,9 @@ export default function App() {
 
                 {/* Footer and Call to Actions */}
                 <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row justify-between sm:items-center gap-4">
-                  <div className="text-xs text-slate-400">
-                    <span className="block font-medium text-slate-300">Physical Office Submission:</span>
-                    <span>1116 Jackson St, Monroe • {siteContent.officeDays}, {siteContent.officeHours}</span>
+                  <div className="text-xs text-neutral-400">
+                    <span className="block font-medium text-neutral-300">Physical Office Submission:</span>
+                    <span>1116 Jackson St, Monroe â€¢ {siteContent.officeDays}, {siteContent.officeHours}</span>
                   </div>
                   <button 
                     onClick={() => scrollToSection("contact")}
@@ -1656,7 +1652,7 @@ export default function App() {
       </section>
 
       {/* --- COMMUNITY PARTNERS & SPONSORS --- */}
-      <section id="partners" className="py-16 bg-white border-t border-slate-200">
+      <section id="partners" className="py-16 bg-white border-t border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
           <div className="reveal text-center mb-10 space-y-3">
@@ -1664,10 +1660,10 @@ export default function App() {
               <Handshake className="w-4 h-4" />
               Community Partners
             </span>
-            <h3 className="text-2xl sm:text-3xl font-black text-slate-900 tracking-tight">
+            <h3 className="text-2xl sm:text-3xl font-black text-neutral-950 tracking-tight">
               Organizations We Serve & Support
             </h3>
-            <p className="text-slate-500 text-sm font-light max-w-2xl mx-auto">
+            <p className="text-neutral-500 text-sm font-light max-w-2xl mx-auto">
               HAMPCO proudly collaborates with these organizations to deliver community impact across Northeast Louisiana.
             </p>
           </div>
@@ -1676,20 +1672,20 @@ export default function App() {
             {[
               { name: "Academic Heritage Quiz Bowl", desc: "Annual academic competition for District 34 schools celebrating heritage and scholarship excellence.", category: "Education" },
               { name: "NELA Sickle Cell Anemia Foundation", desc: "Northeast Louisiana chapter supporting sickle cell disease awareness and patient resources.", category: "Health" },
-              { name: "Wanda's Abounding Grace", desc: "Walk Around the Block for Autism — 5K fun run and community festival held each spring.", category: "Community" },
+              { name: "Wanda's Abounding Grace", desc: "Walk Around the Block for Autism â€” 5K fun run and community festival held each spring.", category: "Community" },
               { name: "Town of Richwood Juneteenth Celebration", desc: "Annual Juneteenth event honoring freedom and Black culture across the region.", category: "Culture" },
               { name: "Renaissance Movement Committee", desc: "Hosts the annual Black History Parade honoring legacy and achievements of the Black community.", category: "Culture" },
               { name: "United Minds of Joint Action Association", desc: "Juneteenth coalition bringing together community organizations for shared celebration and action.", category: "Community" },
             ].map((partner, i) => (
-              <div key={i} className={`reveal-scale bg-slate-50 border border-slate-200 rounded-xl p-5 hover:border-red-200 hover:shadow-md hover:-translate-y-1 transition-all duration-300 delay-${Math.min(i * 100, 500)}`}>
+              <div key={i} className={`reveal-scale bg-neutral-50 border border-neutral-200 rounded-xl p-5 hover:border-red-200 hover:shadow-md hover:-translate-y-1 transition-all duration-300 delay-${Math.min(i * 100, 500)}`}>
                 <div className="flex items-start space-x-3">
                   <div className="w-8 h-8 rounded bg-red-600 flex items-center justify-center shrink-0 mt-0.5">
                     <Handshake className="w-4 h-4 text-white" />
                   </div>
                   <div>
                     <span className="text-[10px] text-red-600 font-bold uppercase tracking-wider">{partner.category}</span>
-                    <h4 className="text-sm font-bold text-slate-900 mt-0.5 leading-snug">{partner.name}</h4>
-                    <p className="text-xs text-slate-500 mt-1 leading-relaxed">{partner.desc}</p>
+                    <h4 className="text-sm font-bold text-neutral-950 mt-0.5 leading-snug">{partner.name}</h4>
+                    <p className="text-xs text-neutral-500 mt-1 leading-relaxed">{partner.desc}</p>
                   </div>
                 </div>
               </div>
@@ -1700,7 +1696,7 @@ export default function App() {
           <div className="bg-gradient-to-r from-neutral-900 to-black rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-4 border border-neutral-800">
             <div className="text-center sm:text-left">
               <h4 className="text-white font-bold text-lg">Support HAMPCO's Community Work</h4>
-              <p className="text-slate-400 text-xs mt-1">Your donation directly funds scholarships, youth programs, and vital outreach initiatives.</p>
+              <p className="text-neutral-400 text-xs mt-1">Your donation directly funds scholarships, youth programs, and vital outreach initiatives.</p>
             </div>
             <a
               href="https://www.paypal.com/donate/?hosted_button_id=263KFG6V9F8HC"
@@ -1717,7 +1713,7 @@ export default function App() {
       </section>
 
       {/* --- UPCOMING EVENTS DYNAMIC SECTION --- */}
-      <section id="events" className="py-24 bg-gradient-to-b from-white via-slate-50/60 to-white relative border-t border-slate-200/60">
+      <section id="events" className="py-24 bg-gradient-to-b from-white via-neutral-50/60 to-white relative border-t border-neutral-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           {(() => {
@@ -1738,17 +1734,17 @@ export default function App() {
             const getCategoryStyle = (cat: string) => {
               switch (cat) {
                 case "Education & Skills":
-                  return "bg-blue-50 text-blue-700 border-blue-200/80";
+                  return "bg-neutral-950 text-white border-neutral-950";
                 case "Health & Nutrition":
                   return "bg-emerald-50 text-emerald-700 border-emerald-200/80";
                 case "Arts & Culture":
-                  return "bg-purple-50 text-purple-700 border-purple-200/80";
+                  return "bg-red-50 text-red-700 border-red-200/80";
                 case "Scholarship":
                   return "bg-amber-50 text-amber-800 border-amber-200/80";
                 case "Leadership":
                   return "bg-rose-50 text-rose-700 border-rose-200/80";
                 default:
-                  return "bg-slate-100 text-slate-700 border-slate-200";
+                  return "bg-neutral-100 text-neutral-700 border-neutral-200";
               }
             };
 
@@ -1761,23 +1757,23 @@ export default function App() {
                       <Calendar className="w-3.5 h-3.5" />
                       Community Calendar & Events
                     </span>
-                    <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight font-display">
+                    <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-neutral-950 tracking-tight font-display">
                       {publicEventFilter === "upcoming" ? "Upcoming Programs & Events" : "All Community Events"}
                     </h2>
-                    <p className="text-slate-500 text-sm max-w-xl font-normal leading-relaxed">
+                    <p className="text-neutral-500 text-sm max-w-xl font-normal leading-relaxed">
                       Explore HAMPCO's schedule of youth mentorship circles, financial workshops, health wellness walks, and academic competitions.
                     </p>
                   </div>
 
                   {/* Segmented Control Toggle: Upcoming vs All */}
-                  <div className="flex items-center bg-slate-200/70 p-1.5 rounded-full border border-slate-250 self-start md:self-auto shrink-0 shadow-inner">
+                  <div className="flex items-center bg-neutral-200/70 p-1.5 rounded-full border border-neutral-200 self-start md:self-auto shrink-0 shadow-inner">
                     <button
                       type="button"
                       onClick={() => setPublicEventFilter("upcoming")}
                       className={`px-4 py-2 rounded-full text-xs font-extrabold tracking-wide transition-all duration-200 ${
                         publicEventFilter === "upcoming"
-                          ? "bg-white text-slate-950 shadow-sm"
-                          : "text-slate-600 hover:text-slate-950"
+                          ? "bg-white text-neutral-950 shadow-sm"
+                          : "text-neutral-600 hover:text-neutral-950"
                       }`}
                     >
                       Upcoming ({upcomingList.length})
@@ -1787,8 +1783,8 @@ export default function App() {
                       onClick={() => setPublicEventFilter("all")}
                       className={`px-4 py-2 rounded-full text-xs font-extrabold tracking-wide transition-all duration-200 ${
                         publicEventFilter === "all"
-                          ? "bg-white text-slate-950 shadow-sm"
-                          : "text-slate-600 hover:text-slate-950"
+                          ? "bg-white text-neutral-950 shadow-sm"
+                          : "text-neutral-600 hover:text-neutral-950"
                       }`}
                     >
                       All Events ({events.length})
@@ -1805,8 +1801,8 @@ export default function App() {
                       onClick={() => setPublicCategoryFilter(cat)}
                       className={`px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition-all duration-200 ${
                         publicCategoryFilter === cat
-                          ? "bg-slate-950 text-white shadow-sm"
-                          : "bg-white text-slate-600 border border-slate-200 hover:border-slate-300 hover:bg-slate-50"
+                          ? "bg-neutral-950 text-white shadow-sm"
+                          : "bg-white text-neutral-600 border border-neutral-200 hover:border-neutral-300 hover:bg-neutral-50"
                       }`}
                     >
                       {cat}
@@ -1817,14 +1813,14 @@ export default function App() {
                 {/* Events Cards Grid / List */}
                 <div className="space-y-4">
                   {displayedEvents.length === 0 ? (
-                    <div className="bg-white rounded-3xl p-12 text-center border-2 border-dashed border-slate-200 shadow-sm max-w-2xl mx-auto">
+                    <div className="bg-white rounded-3xl p-12 text-center border-2 border-dashed border-neutral-200 shadow-sm max-w-2xl mx-auto">
                       <div className="w-16 h-16 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-red-100">
                         <Calendar className="w-8 h-8" />
                       </div>
-                      <h4 className="text-xl font-bold text-slate-900 font-display">No Events Found</h4>
+                      <h4 className="text-xl font-bold text-neutral-950 font-display">No Events Found</h4>
                       {publicCategoryFilter !== "All" ? (
                         <div className="mt-2 space-y-3">
-                          <p className="text-xs text-slate-500">
+                          <p className="text-xs text-neutral-500">
                             No events currently match category "{publicCategoryFilter}".
                           </p>
                           <button
@@ -1837,19 +1833,19 @@ export default function App() {
                         </div>
                       ) : events.length > 0 && publicEventFilter === "upcoming" ? (
                         <div className="mt-2 space-y-3">
-                          <p className="text-xs text-slate-500">
+                          <p className="text-xs text-neutral-500">
                             There are currently no upcoming events on the calendar, but {events.length} community events are on file.
                           </p>
                           <button
                             type="button"
                             onClick={() => setPublicEventFilter("all")}
-                            className="inline-flex items-center text-xs font-bold text-white bg-slate-950 hover:bg-red-600 px-5 py-2.5 rounded-full shadow-sm transition-all"
+                            className="inline-flex items-center text-xs font-bold text-white bg-neutral-950 hover:bg-red-600 px-5 py-2.5 rounded-full shadow-sm transition-all"
                           >
                             View All Events ({events.length})
                           </button>
                         </div>
                       ) : (
-                        <p className="text-xs text-slate-500 mt-1">Check back later or log in as admin to publish new community classes.</p>
+                        <p className="text-xs text-neutral-500 mt-1">Check back later or log in as admin to publish new community classes.</p>
                       )}
                     </div>
                   ) : (
@@ -1861,25 +1857,26 @@ export default function App() {
 
                       return (
                         <div
-                          key={evt.id}
-                          id={`event-${evt.id}`}
-                          className={`reveal bg-white hover:bg-slate-50/50 border rounded-2xl p-6 sm:p-7 transition-all duration-200 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_20px_rgba(0,0,0,0.06)] delay-${Math.min(idx * 100, 500)} ${
+                          key={evt.id || idx}
+                          id={`event-${evt.id || idx}`}
+                          style={{ animationDelay: `${Math.min(idx * 45, 350)}ms` }}
+                          className={`event-card-enter bg-white hover:bg-neutral-50/70 border rounded-2xl p-6 sm:p-7 transition-all duration-200 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_20px_rgba(0,0,0,0.06)] ${
                             highlightEventId === evt.id 
                               ? "border-red-500 ring-4 ring-red-100" 
-                              : "border-slate-200 hover:border-slate-300"
+                              : "border-neutral-200 hover:border-neutral-300"
                           }`}
                         >
                           <div className="flex items-start space-x-5 lg:col-span-8 min-w-0">
                             {/* Modern Tear-off Calendar Badge */}
-                            <div className="w-16 rounded-xl overflow-hidden shadow-sm shrink-0 border border-slate-200 text-center bg-white">
+                            <div className="w-16 rounded-xl overflow-hidden shadow-sm shrink-0 border border-neutral-200 text-center bg-white">
                               <div className="bg-red-600 text-white text-[10px] font-black uppercase tracking-wider py-1 leading-none">
                                 {monthStr}
                               </div>
                               <div className="py-2 px-1">
-                                <span className="text-2xl font-black text-slate-950 font-display leading-none block">
+                                <span className="text-2xl font-black text-neutral-950 font-display leading-none block">
                                   {dayStr}
                                 </span>
-                                <span className="text-[9px] text-slate-400 font-bold block mt-0.5">
+                                <span className="text-[9px] text-neutral-400 font-bold block mt-0.5">
                                   {yearStr}
                                 </span>
                               </div>
@@ -1893,26 +1890,26 @@ export default function App() {
                                 </span>
 
                                 {evt.endDate && evt.endDate !== evt.date && (
-                                  <span className="bg-slate-100 text-slate-700 text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-slate-200 uppercase">
+                                  <span className="bg-neutral-100 text-neutral-700 text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-neutral-200 uppercase">
                                     Through {parseLocalDate(evt.endDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
                                   </span>
                                 )}
 
-                                <span className="text-xs text-slate-500 flex items-center font-medium">
-                                  <Clock className="w-3.5 h-3.5 mr-1 text-slate-400 shrink-0" />
+                                <span className="text-xs text-neutral-500 flex items-center font-medium">
+                                  <Clock className="w-3.5 h-3.5 mr-1 text-neutral-400 shrink-0" />
                                   <span>{evt.time || "Time TBA"}</span>
                                 </span>
                               </div>
 
-                              <h3 className="text-xl font-bold text-slate-950 font-display leading-snug">
+                              <h3 className="text-xl font-bold text-neutral-950 font-display leading-snug">
                                 {evt.title}
                               </h3>
 
-                              <p className="text-xs sm:text-sm text-slate-600 max-w-3xl leading-relaxed">
+                              <p className="text-xs sm:text-sm text-neutral-600 max-w-3xl leading-relaxed">
                                 {evt.description}
                               </p>
                               
-                              <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-500 pt-1">
+                              <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-neutral-500 pt-1">
                                 <span className="flex items-center font-medium">
                                   <MapPin className="w-3.5 h-3.5 mr-1 text-red-600 shrink-0" />
                                   <span>{evt.location || "Monroe, LA"}</span>
@@ -1922,10 +1919,10 @@ export default function App() {
                           </div>
 
                           {/* Action Buttons */}
-                          <div className="flex items-center space-x-2 w-full lg:w-auto shrink-0 pt-4 lg:pt-0 border-t lg:border-t-0 border-slate-200/80">
+                          <div className="flex items-center space-x-2 w-full lg:w-auto shrink-0 pt-4 lg:pt-0 border-t lg:border-t-0 border-neutral-200/80">
                             <button 
                               onClick={() => scrollToSection("contact")}
-                              className="flex-1 lg:flex-none text-center bg-slate-950 hover:bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider px-6 py-3 rounded-full transition-all duration-200 shadow-sm hover:shadow-md"
+                              className="flex-1 lg:flex-none text-center bg-neutral-950 hover:bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider px-6 py-3 rounded-full transition-all duration-200 shadow-sm hover:shadow-md"
                             >
                               Register / Inquire
                             </button>
@@ -1934,7 +1931,7 @@ export default function App() {
                                 <button 
                                   onClick={() => handleEditEventClick(evt)}
                                   title="Edit Event"
-                                  className="p-2.5 bg-slate-100 hover:bg-slate-200 text-amber-600 rounded-xl border border-slate-200 transition-all"
+                                  className="p-2.5 bg-neutral-100 hover:bg-neutral-200 text-amber-600 rounded-xl border border-neutral-200 transition-all"
                                 >
                                   <Edit className="w-4 h-4" />
                                 </button>
@@ -1961,7 +1958,7 @@ export default function App() {
       </section>
 
       {/* --- MULTIPLE GALLERIES INTERACTIVE SECTION --- */}
-      <section id="gallery" className="py-24 bg-gradient-to-b from-slate-50/70 via-slate-100/50 to-slate-50/70 border-t border-b border-slate-200/80">
+      <section id="gallery" className="py-24 bg-gradient-to-b from-neutral-50/70 via-neutral-100/50 to-neutral-50/70 border-t border-b border-neutral-200/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="reveal text-center max-w-3xl mx-auto mb-14 space-y-3">
@@ -1969,10 +1966,10 @@ export default function App() {
               <Camera className="w-3.5 h-3.5" />
               Community Archives & Portfolios
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight font-display">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-neutral-950 tracking-tight font-display">
               Our Shared Journey In Pictures
             </h2>
-            <p className="text-slate-600 text-sm sm:text-base font-normal max-w-2xl mx-auto">
+            <p className="text-neutral-600 text-sm sm:text-base font-normal max-w-2xl mx-auto">
               Visual proof of the real-world classes, nutritional wellness clinics, and leadership ceremonies organized across Northeast Louisiana.
             </p>
           </div>
@@ -1983,8 +1980,8 @@ export default function App() {
               onClick={() => setSelectedGalleryId("all")}
               className={`px-5 py-2.5 rounded-full text-xs font-bold transition-all duration-200 border ${
                 selectedGalleryId === "all" 
-                  ? "bg-slate-950 text-white border-slate-950 shadow-md" 
-                  : "bg-white text-slate-700 hover:bg-slate-50 border-slate-200 shadow-sm"
+                  ? "bg-neutral-950 text-white border-neutral-950 shadow-md" 
+                  : "bg-white text-neutral-700 hover:bg-neutral-50 border-neutral-200 shadow-sm"
               }`}
             >
               All Galleries ({galleries.length})
@@ -1996,11 +1993,11 @@ export default function App() {
                 className={`px-5 py-2.5 rounded-full text-xs font-bold transition-all duration-200 flex items-center space-x-2 border ${
                   selectedGalleryId === gal.id 
                     ? "bg-red-600 text-white border-red-600 shadow-md shadow-red-600/20" 
-                    : "bg-white text-slate-700 hover:bg-slate-50 border-slate-200 shadow-sm"
+                    : "bg-white text-neutral-700 hover:bg-neutral-50 border-neutral-200 shadow-sm"
                 }`}
               >
                 <span>{gal.title}</span>
-                <span className={`text-[10px] px-2 py-0.5 rounded-full font-extrabold ${selectedGalleryId === gal.id ? 'bg-red-800 text-white' : 'bg-slate-100 text-slate-600'}`}>
+                <span className={`text-[10px] px-2 py-0.5 rounded-full font-extrabold ${selectedGalleryId === gal.id ? 'bg-red-800 text-white' : 'bg-neutral-100 text-neutral-600'}`}>
                   {gal.images?.length || 0}
                 </span>
               </button>
@@ -2012,16 +2009,16 @@ export default function App() {
             {galleries
               .filter(gal => selectedGalleryId === "all" || selectedGalleryId === gal.id)
               .map((gal) => (
-                <div key={gal.id} className="bg-white rounded-3xl p-7 sm:p-10 shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-slate-200/90 space-y-6 animate-fadeIn">
+                <div key={gal.id} className="bg-white rounded-3xl p-7 sm:p-10 shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-neutral-200/90 space-y-6 animate-fadeIn">
                   
                   {/* Gallery Info Header */}
-                  <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-4 pb-5 border-b border-slate-100">
+                  <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-4 pb-5 border-b border-neutral-100">
                     <div>
-                      <h3 className="text-2xl font-bold text-slate-950 font-display flex items-center">
+                      <h3 className="text-2xl font-bold text-neutral-950 font-display flex items-center">
                         <Layers className="w-5 h-5 mr-2.5 text-red-600 shrink-0" />
                         <span>{gal.title}</span>
                       </h3>
-                      <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-2xl">{gal.description}</p>
+                      <p className="text-xs sm:text-sm text-neutral-500 mt-1 max-w-2xl">{gal.description}</p>
                     </div>
                     {adminAuthenticated && (
                       <button 
@@ -2036,9 +2033,9 @@ export default function App() {
 
                   {/* Image Grid with modern interaction */}
                   {(!gal.images || gal.images.length === 0) ? (
-                    <div className="text-center py-12 bg-slate-50/70 rounded-2xl border-2 border-dashed border-slate-200">
-                      <Camera className="w-10 h-10 text-slate-300 mx-auto mb-2" />
-                      <p className="text-xs font-semibold text-slate-600">No photographs in this collection yet.</p>
+                    <div className="text-center py-12 bg-neutral-50/70 rounded-2xl border-2 border-dashed border-neutral-200">
+                      <Camera className="w-10 h-10 text-neutral-300 mx-auto mb-2" />
+                      <p className="text-xs font-semibold text-neutral-600">No photographs in this collection yet.</p>
                       {adminAuthenticated && (
                         <p className="text-[11px] text-red-600 mt-1 font-medium">Use the Content Customizer below to add photos.</p>
                       )}
@@ -2048,7 +2045,7 @@ export default function App() {
                       {gal.images.map((img, imgIdx: number) => (
                         <div
                           key={img.id}
-                          className="gallery-img-enter relative group rounded-2xl overflow-hidden bg-slate-100 aspect-square shadow-sm border border-slate-200/80 cursor-pointer hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                          className="gallery-img-enter relative group rounded-2xl overflow-hidden bg-neutral-100 aspect-square shadow-sm border border-neutral-200/80 cursor-pointer hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
                           style={{ animationDelay: `${Math.min(imgIdx * 60, 400)}ms` }}
                           onClick={() => setLightboxImage({ url: img.url, title: img.title })}
                         >
@@ -2057,7 +2054,7 @@ export default function App() {
                             alt={img.title}
                             className="w-full h-full object-cover group-hover:scale-108 transition-all duration-500"
                           />
-                          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4 flex flex-col justify-end text-white">
+                          <div className="absolute inset-0 bg-gradient-to-t from-neutral-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4 flex flex-col justify-end text-white">
                             <span className="text-xs font-bold truncate drop-shadow">{img.title}</span>
                             <span className="text-[10px] text-red-400 font-semibold flex items-center gap-1 mt-0.5">
                               <Eye className="w-3 h-3" /> Click to enlarge
@@ -2097,8 +2094,8 @@ export default function App() {
             <div className="reveal-left lg:col-span-5 space-y-8">
               <div className="space-y-2">
                 <span className="text-red-600 font-extrabold text-sm uppercase tracking-wider block">Get In Touch</span>
-                <h3 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">HAMPCO Head Office</h3>
-                <p className="text-slate-500 text-xs sm:text-sm leading-relaxed">
+                <h3 className="text-3xl sm:text-4xl font-black text-neutral-950 tracking-tight">HAMPCO Head Office</h3>
+                <p className="text-neutral-500 text-xs sm:text-sm leading-relaxed">
                   We look forward to collaborating with you. If you are a parent seeking tutoring, a high school senior picking up scholarship guidelines, or a regional organization seeking coordination:
                 </p>
               </div>
@@ -2111,8 +2108,8 @@ export default function App() {
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-extrabold text-slate-900 text-sm">Official Office Hours</h4>
-                    <p className="text-xs text-slate-500 mt-0.5">{siteContent.officeHours}</p>
+                    <h4 className="font-extrabold text-neutral-950 text-sm">Official Office Hours</h4>
+                    <p className="text-xs text-neutral-500 mt-0.5">{siteContent.officeHours}</p>
                     <p className="text-[11px] text-red-600 font-bold uppercase tracking-wider mt-0.5">{siteContent.officeDays}</p>
                   </div>
                 </div>
@@ -2123,9 +2120,9 @@ export default function App() {
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-extrabold text-slate-900 text-sm">Our Physical HQ Address</h4>
-                    <p className="text-xs text-slate-500 mt-0.5">{siteContent.hqAddressLine1}</p>
-                    <p className="text-xs text-slate-500">{siteContent.hqAddressLine2}</p>
+                    <h4 className="font-extrabold text-neutral-950 text-sm">Our Physical HQ Address</h4>
+                    <p className="text-xs text-neutral-500 mt-0.5">{siteContent.hqAddressLine1}</p>
+                    <p className="text-xs text-neutral-500">{siteContent.hqAddressLine2}</p>
                   </div>
                 </div>
 
@@ -2135,9 +2132,9 @@ export default function App() {
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-extrabold text-slate-900 text-sm">Mailing Address</h4>
-                    <p className="text-xs text-slate-500 mt-0.5">{siteContent.mailingAddressLine1}</p>
-                    <p className="text-xs text-slate-500">{siteContent.mailingAddressLine2}</p>
+                    <h4 className="font-extrabold text-neutral-950 text-sm">Mailing Address</h4>
+                    <p className="text-xs text-neutral-500 mt-0.5">{siteContent.mailingAddressLine1}</p>
+                    <p className="text-xs text-neutral-500">{siteContent.mailingAddressLine2}</p>
                   </div>
                 </div>
 
@@ -2147,9 +2144,9 @@ export default function App() {
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-extrabold text-slate-900 text-sm">Phone Assistance</h4>
-                    <p className="text-xs text-slate-700 font-extrabold mt-0.5">{siteContent.phoneMain}</p>
-                    <p className="text-xs text-slate-500">{siteContent.phoneAlt}</p>
+                    <h4 className="font-extrabold text-neutral-950 text-sm">Phone Assistance</h4>
+                    <p className="text-xs text-neutral-700 font-extrabold mt-0.5">{siteContent.phoneMain}</p>
+                    <p className="text-xs text-neutral-500">{siteContent.phoneAlt}</p>
                   </div>
                 </div>
 
@@ -2159,31 +2156,31 @@ export default function App() {
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="font-extrabold text-slate-900 text-sm">Direct Email</h4>
+                    <h4 className="font-extrabold text-neutral-950 text-sm">Direct Email</h4>
                     <a
                       href={`mailto:${siteContent.contactEmail || 'carrie.simon.hampco@gmail.com'}`}
                       className="text-xs text-red-600 font-extrabold mt-0.5 hover:underline block"
                     >
                       {siteContent.contactEmail || 'carrie.simon.hampco@gmail.com'}
                     </a>
-                    <p className="text-xs text-slate-500">All website inquiries routed to Carrie Simon</p>
+                    <p className="text-xs text-neutral-500">All website inquiries routed to Carrie Simon</p>
                   </div>
                 </div>
 
               </div>
 
               {/* Decorative map representation */}
-              <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-1">
+              <div className="p-4 bg-neutral-50 rounded-xl border border-neutral-200 space-y-1">
                 <span className="text-[10px] text-red-600 font-bold uppercase tracking-widest">Northeast Louisiana Region</span>
-                <p className="text-xs text-slate-700 font-medium">Located conveniently near downtown Monroe, LA in District 17 / Ouachita Parish.</p>
+                <p className="text-xs text-neutral-700 font-medium">Located conveniently near downtown Monroe, LA in District 17 / Ouachita Parish.</p>
               </div>
 
             </div>
 
             {/* Form Column */}
-            <div className="reveal-right lg:col-span-7 bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200">
-              <h4 className="text-xl font-bold text-slate-900 mb-2">Send HAMPCO An Email Inquiry</h4>
-              <p className="text-xs text-slate-500 mb-6">Inquiries are sent directly to Carrie Simon at <strong className="text-slate-700">carrie.simon.hampco@gmail.com</strong>.</p>
+            <div className="reveal-right lg:col-span-7 bg-neutral-50 p-6 sm:p-8 rounded-2xl border border-neutral-200">
+              <h4 className="text-xl font-bold text-neutral-950 mb-2">Send HAMPCO An Email Inquiry</h4>
+              <p className="text-xs text-neutral-500 mb-6">Inquiries are sent directly to Carrie Simon at <strong className="text-neutral-700">carrie.simon.hampco@gmail.com</strong>.</p>
               
               {contactSuccess ? (
                 <div className="bg-red-50 text-red-900 p-6 rounded-xl border border-red-200 flex items-start space-x-3 animate-fadeIn">
@@ -2199,49 +2196,49 @@ export default function App() {
                 <form onSubmit={handleContactSubmit} className="space-y-4 text-xs sm:text-sm">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-slate-700 font-bold mb-1">Your Full Name</label>
+                      <label className="block text-neutral-700 font-bold mb-1">Your Full Name</label>
                       <input 
                         type="text" 
                         required
                         value={contactForm.name}
                         onChange={(e) => setContactForm(prev => ({ ...prev, name: e.target.value }))}
                         placeholder="John Doe"
-                        className="w-full px-3.5 py-2.5 rounded border border-slate-300 bg-white focus:outline-none focus:border-red-600"
+                        className="w-full px-3.5 py-2.5 rounded border border-neutral-300 bg-white focus:outline-none focus:border-red-600"
                       />
                     </div>
                     <div>
-                      <label className="block text-slate-700 font-bold mb-1">Email Address</label>
+                      <label className="block text-neutral-700 font-bold mb-1">Email Address</label>
                       <input 
                         type="email" 
                         required
                         value={contactForm.email}
                         onChange={(e) => setContactForm(prev => ({ ...prev, email: e.target.value }))}
                         placeholder="johndoe@example.com"
-                        className="w-full px-3.5 py-2.5 rounded border border-slate-300 bg-white focus:outline-none focus:border-red-600"
+                        className="w-full px-3.5 py-2.5 rounded border border-neutral-300 bg-white focus:outline-none focus:border-red-600"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-slate-700 font-bold mb-1">Telephone Number</label>
+                    <label className="block text-neutral-700 font-bold mb-1">Telephone Number</label>
                     <input 
                       type="tel" 
                       value={contactForm.phone}
                       onChange={(e) => setContactForm(prev => ({ ...prev, phone: e.target.value }))}
                       placeholder="(318) 555-0199"
-                      className="w-full px-3.5 py-2.5 rounded border border-slate-300 bg-white focus:outline-none focus:border-red-600"
+                      className="w-full px-3.5 py-2.5 rounded border border-neutral-300 bg-white focus:outline-none focus:border-red-600"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-slate-700 font-bold mb-1">How can HAMPCO assist you?</label>
+                    <label className="block text-neutral-700 font-bold mb-1">How can HAMPCO assist you?</label>
                     <textarea 
                       required
                       rows={4}
                       value={contactForm.message}
                       onChange={(e) => setContactForm(prev => ({ ...prev, message: e.target.value }))}
                       placeholder="Type details here: pickup a scholarship kit, register a student for cooking class, sponsorship questions, etc."
-                      className="w-full px-3.5 py-2.5 rounded border border-slate-300 bg-white focus:outline-none focus:border-red-600"
+                      className="w-full px-3.5 py-2.5 rounded border border-neutral-300 bg-white focus:outline-none focus:border-red-600"
                     ></textarea>
                   </div>
 
@@ -2262,7 +2259,7 @@ export default function App() {
 
       {/* --- ADMIN PANEL CONTROLLER SECTION (only rendered when isAdminMode=true via #admin URL) --- */}
       {isAdminMode &&
-      <section id="admin-panel" className="py-20 bg-neutral-900 text-slate-100 border-t-8 border-red-600">
+      <section id="admin-panel" className="py-20 bg-neutral-900 text-neutral-100 border-t-8 border-red-600">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-neutral-800 pb-8 mb-10 gap-4">
@@ -2280,19 +2277,19 @@ export default function App() {
               <div className="flex items-center space-x-3">
                 <div className="hidden sm:flex items-center space-x-2 px-3 py-1.5 rounded-lg bg-neutral-900 border border-neutral-800 text-xs">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                  <span className="text-slate-400 font-medium">MySQL:</span>
+                  <span className="text-neutral-400 font-medium">MySQL:</span>
                   <span className="text-emerald-400 font-mono font-bold">hampcoinc_carrie</span>
                 </div>
                 <button 
                   onClick={handleLogout}
-                  className="bg-neutral-800 hover:bg-neutral-700 text-slate-300 border border-neutral-700 px-4 py-2 rounded text-xs font-bold flex items-center space-x-1.5 transition-all"
+                  className="bg-neutral-800 hover:bg-neutral-700 text-neutral-300 border border-neutral-700 px-4 py-2 rounded text-xs font-bold flex items-center space-x-1.5 transition-all"
                 >
                   <LogOut className="w-4 h-4 text-red-500" />
                   <span>Exit Admin Customizer</span>
                 </button>
               </div>
             ) : (
-              <span className="bg-neutral-950 text-slate-400 text-xs px-3 py-1 rounded border border-neutral-800">
+              <span className="bg-neutral-950 text-neutral-400 text-xs px-3 py-1 rounded border border-neutral-800">
                 Secure Live Edits Mode
               </span>
             )}
@@ -2306,12 +2303,12 @@ export default function App() {
                   <Lock className="w-6 h-6" />
                 </div>
                 <h4 className="text-lg font-bold text-white">Unlock Admin System Customizer</h4>
-                <p className="text-xs text-slate-400">Manage galleries, add/edit community programs, and update alert popups live.</p>
+                <p className="text-xs text-neutral-400">Manage galleries, add/edit community programs, and update alert popups live.</p>
               </div>
 
               <form onSubmit={handleAdminLogin} className="space-y-4 text-xs">
                 <div>
-                  <label className="block text-slate-350 font-semibold mb-1.5">Administrative Password</label>
+                  <label className="block text-neutral-300 font-semibold mb-1.5">Administrative Password</label>
                   <input 
                     type="password" 
                     value={adminPassword}
@@ -2348,7 +2345,7 @@ export default function App() {
                         Admin Live
                       </span>
                     </div>
-                    <p className="text-xs text-slate-400 mt-0.5">Manage live website content, community events, galleries, and database settings.</p>
+                    <p className="text-xs text-neutral-400 mt-0.5">Manage live website content, community events, galleries, and database settings.</p>
                   </div>
 
                   <div className="flex items-center space-x-2">
@@ -2372,7 +2369,7 @@ export default function App() {
                     { id: "events", label: "Events Calendar", icon: Calendar, badge: `${events.length}` },
                     { id: "galleries", label: "Photo Galleries", icon: Camera, badge: `${galleries.length}` },
                     { id: "content", label: "Site Content", icon: Edit },
-                    { id: "popup", label: "Alert Popup", icon: Sparkles, badge: popup.enabled ? "Active" : "Off", badgeColor: popup.enabled ? "bg-red-600 text-white" : "bg-neutral-800 text-slate-400" },
+                    { id: "popup", label: "Alert Popup", icon: Sparkles, badge: popup.enabled ? "Active" : "Off", badgeColor: popup.enabled ? "bg-red-600 text-white" : "bg-neutral-800 text-neutral-400" },
                     { id: "contacts", label: "Inquiries", icon: Mail, badge: contactsList.length > 0 ? `${contactsList.length}` : undefined }
                   ].map((t) => {
                     const Icon = t.icon;
@@ -2388,14 +2385,14 @@ export default function App() {
                         className={`flex items-center space-x-2 px-3.5 py-2 rounded-xl text-xs font-bold transition-all border ${
                           isActive
                             ? "bg-red-600 text-white border-red-500 shadow-lg shadow-red-600/20"
-                            : "bg-neutral-900 text-slate-300 border-neutral-800 hover:text-white hover:border-neutral-700 hover:bg-neutral-850"
+                            : "bg-neutral-900 text-neutral-300 border-neutral-800 hover:text-white hover:border-neutral-700 hover:bg-neutral-850"
                         }`}
                       >
                         <Icon className="w-4 h-4 shrink-0" />
                         <span>{t.label}</span>
                         {t.badge && (
                           <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-black ${
-                            isActive ? "bg-black/30 text-white" : t.badgeColor || "bg-neutral-800 text-slate-300"
+                            isActive ? "bg-black/30 text-white" : t.badgeColor || "bg-neutral-800 text-neutral-300"
                           }`}>
                             {t.badge}
                           </span>
@@ -2420,7 +2417,7 @@ export default function App() {
                           <Calendar className="w-5 h-5 mr-2 text-red-500" />
                           Community Events & Classes ({events.length})
                         </h4>
-                        <p className="text-xs text-slate-400 mt-0.5">Manage schedules, education workshops, and graduation ceremonies.</p>
+                        <p className="text-xs text-neutral-400 mt-0.5">Manage schedules, education workshops, and graduation ceremonies.</p>
                       </div>
 
                       <button
@@ -2444,7 +2441,7 @@ export default function App() {
                     {/* Search and Category Filter */}
                     <div className="flex flex-wrap items-center gap-3 pt-3 border-t border-neutral-900">
                       <div className="relative flex-1 min-w-[200px]">
-                        <Search className="w-4 h-4 absolute left-3 top-2.5 text-slate-400" />
+                        <Search className="w-4 h-4 absolute left-3 top-2.5 text-neutral-400" />
                         <input
                           type="text"
                           value={eventSearchQuery}
@@ -2463,7 +2460,7 @@ export default function App() {
                             className={`px-3 py-1.5 rounded-lg text-[11px] font-bold whitespace-nowrap transition-all ${
                               eventCategoryFilter === cat
                                 ? "bg-red-600 text-white"
-                                : "bg-neutral-900 text-slate-400 hover:text-white hover:bg-neutral-800"
+                                : "bg-neutral-900 text-neutral-400 hover:text-white hover:bg-neutral-800"
                             }`}
                           >
                             {cat}
@@ -2482,7 +2479,7 @@ export default function App() {
                             {editingEventId ? <Edit className="w-5 h-5 mr-2 text-amber-400" /> : <Plus className="w-5 h-5 mr-2 text-red-500" />}
                             {editingEventId ? "Edit Event Details" : "Create & Publish New Event"}
                           </h4>
-                          <p className="text-xs text-slate-400 mt-0.5">
+                          <p className="text-xs text-neutral-400 mt-0.5">
                             {editingEventId ? "Modify this event and click Save Changes." : "Fill details below to add this event to the community calendar."}
                           </p>
                         </div>
@@ -2492,7 +2489,7 @@ export default function App() {
                             setIsEventFormOpen(false);
                             setEditingEventId(null);
                           }}
-                          className="p-1.5 rounded-lg bg-neutral-900 text-slate-400 hover:text-white hover:bg-neutral-800"
+                          className="p-1.5 rounded-lg bg-neutral-900 text-neutral-400 hover:text-white hover:bg-neutral-800"
                         >
                           <X className="w-4 h-4" />
                         </button>
@@ -2501,18 +2498,18 @@ export default function App() {
                       <form onSubmit={handleSaveEvent} className="space-y-4 text-xs">
                         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
                           <div className="sm:col-span-2">
-                            <label className="block text-slate-300 font-bold mb-1">Event Name / Title *</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Event Name / Title *</label>
                             <input
                               type="text"
                               required
                               value={newEvent.title}
                               onChange={(e) => setNewEvent(prev => ({ ...prev, title: e.target.value }))}
-                              placeholder="e.g. Financial Literacy – Week 1"
+                              placeholder="e.g. Financial Literacy â€“ Week 1"
                               className="w-full px-3 py-2 rounded-xl bg-neutral-900 border border-neutral-800 text-white focus:outline-none focus:border-red-500 font-semibold"
                             />
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Category *</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Category *</label>
                             <select
                               value={newEvent.category}
                               onChange={(e) => setNewEvent(prev => ({ ...prev, category: e.target.value }))}
@@ -2527,7 +2524,7 @@ export default function App() {
                             </select>
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Start Date *</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Start Date *</label>
                             <input
                               type="date"
                               required
@@ -2540,7 +2537,7 @@ export default function App() {
 
                         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">End Date (Optional)</label>
+                            <label className="block text-neutral-300 font-bold mb-1">End Date (Optional)</label>
                             <input
                               type="date"
                               value={newEvent.endDate || ""}
@@ -2549,7 +2546,7 @@ export default function App() {
                             />
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Time Range</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Time Range</label>
                             <input
                               type="text"
                               value={newEvent.time}
@@ -2559,7 +2556,7 @@ export default function App() {
                             />
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Location Address</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Location Address</label>
                             <input
                               type="text"
                               value={newEvent.location}
@@ -2571,7 +2568,7 @@ export default function App() {
                         </div>
 
                         <div>
-                          <label className="block text-slate-300 font-bold mb-1">Full Description & Guest Speakers *</label>
+                          <label className="block text-neutral-300 font-bold mb-1">Full Description & Guest Speakers *</label>
                           <textarea
                             rows={3}
                             required
@@ -2589,7 +2586,7 @@ export default function App() {
                               setIsEventFormOpen(false);
                               setEditingEventId(null);
                             }}
-                            className="bg-neutral-900 hover:bg-neutral-800 text-slate-300 px-5 py-2.5 rounded-xl font-bold border border-neutral-800"
+                            className="bg-neutral-900 hover:bg-neutral-800 text-neutral-300 px-5 py-2.5 rounded-xl font-bold border border-neutral-800"
                           >
                             Cancel
                           </button>
@@ -2606,7 +2603,7 @@ export default function App() {
 
                   {/* Filtered Events List */}
                   <div className="bg-neutral-950 p-6 rounded-2xl border border-neutral-800 space-y-4">
-                    <div className="flex items-center justify-between text-xs text-slate-400">
+                    <div className="flex items-center justify-between text-xs text-neutral-400">
                       <span>Showing {filteredEvents.length} of {events.length} events</span>
                       {eventSearchQuery && (
                         <button
@@ -2620,7 +2617,7 @@ export default function App() {
                     </div>
 
                     {filteredEvents.length === 0 ? (
-                      <div className="text-center py-12 text-slate-500 text-xs bg-neutral-900/50 rounded-2xl border border-neutral-900">
+                      <div className="text-center py-12 text-neutral-500 text-xs bg-neutral-900/50 rounded-2xl border border-neutral-900">
                         No events found matching your search. Try another query or create a new event.
                       </div>
                     ) : (
@@ -2644,33 +2641,33 @@ export default function App() {
                                   <div className="flex flex-wrap items-center gap-2">
                                     <h5 className="text-white text-sm font-bold truncate">{evt.title}</h5>
                                     <span className={`text-[10px] font-black px-2 py-0.5 rounded-full uppercase ${
-                                      evt.category === 'Education & Skills' ? 'bg-blue-900/50 text-blue-300 border border-blue-700/50' :
+                                      evt.category === 'Education & Skills' ? 'bg-neutral-950 text-white border border-neutral-700' :
                                       evt.category === 'Health & Nutrition' ? 'bg-emerald-900/50 text-emerald-300 border border-emerald-700/50' :
                                       evt.category === 'Scholarship' ? 'bg-red-900/50 text-red-300 border border-red-700/50' :
-                                      evt.category === 'Arts & Culture' ? 'bg-purple-900/50 text-purple-300 border border-purple-700/50' :
-                                      'bg-slate-800 text-slate-300 border border-slate-700'
+                                      evt.category === 'Arts & Culture' ? 'bg-red-950/60 text-red-200 border border-red-800/50' :
+                                      'bg-neutral-800 text-neutral-300 border border-neutral-700'
                                     }`}>
                                       {evt.category}
                                     </span>
                                   </div>
 
-                                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-slate-400 text-xs">
+                                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-neutral-400 text-xs">
                                     {evt.time && (
                                       <span className="flex items-center">
-                                        <Clock className="w-3.5 h-3.5 mr-1 text-slate-500" />
+                                        <Clock className="w-3.5 h-3.5 mr-1 text-neutral-500" />
                                         {evt.time}
                                       </span>
                                     )}
                                     {evt.location && (
                                       <span className="flex items-center truncate">
-                                        <MapPin className="w-3.5 h-3.5 mr-1 text-slate-500 shrink-0" />
+                                        <MapPin className="w-3.5 h-3.5 mr-1 text-neutral-500 shrink-0" />
                                         <span className="truncate">{evt.location}</span>
                                       </span>
                                     )}
                                   </div>
 
                                   {evt.description && (
-                                    <p className="text-xs text-slate-400 line-clamp-2 pt-1">{evt.description}</p>
+                                    <p className="text-xs text-neutral-400 line-clamp-2 pt-1">{evt.description}</p>
                                   )}
                                 </div>
                               </div>
@@ -2680,7 +2677,7 @@ export default function App() {
                                 <button
                                   type="button"
                                   onClick={() => handleDuplicateEvent(evt)}
-                                  className="p-2 bg-neutral-800 hover:bg-neutral-700 text-sky-400 rounded-lg border border-neutral-700 transition-all"
+                                  className="p-2 bg-neutral-800 hover:bg-neutral-700 text-neutral-200 hover:text-white rounded-lg border border-neutral-700 transition-all"
                                   title="Duplicate Event"
                                 >
                                   <Copy className="w-3.5 h-3.5" />
@@ -2726,14 +2723,14 @@ export default function App() {
                           <Sparkles className="w-5 h-5 mr-2 text-red-500" />
                           Alert Popup Announcement Controls
                         </h4>
-                        <p className="text-xs text-slate-400 mt-0.5">Control the urgent dialog banner shown to website visitors.</p>
+                        <p className="text-xs text-neutral-400 mt-0.5">Control the urgent dialog banner shown to website visitors.</p>
                       </div>
 
                       {/* Enable Switch Toggle */}
                       <div className="bg-neutral-900 p-4 rounded-xl border border-neutral-800 flex items-center justify-between">
                         <div>
                           <p className="text-white font-bold text-xs">Display Alert Popup to Visitors</p>
-                          <p className="text-slate-400 text-[11px] mt-0.5">When ON, visitors will see the announcement modal upon opening the site.</p>
+                          <p className="text-neutral-400 text-[11px] mt-0.5">When ON, visitors will see the announcement modal upon opening the site.</p>
                         </div>
                         <label className="relative inline-flex items-center cursor-pointer">
                           <input
@@ -2748,13 +2745,12 @@ export default function App() {
 
                       {/* Color Theme Selector */}
                       <div className="bg-neutral-900 p-4 rounded-xl border border-neutral-800 space-y-2">
-                        <label className="block text-slate-300 font-bold text-xs">Modal Color Palette</label>
-                        <div className="grid grid-cols-4 gap-2">
+                        <label className="block text-neutral-300 font-bold text-xs">Modal Color Palette</label>
+                        <div className="grid grid-cols-3 gap-2">
                           {[
                             { id: "red", label: "Crimson Red", bg: "bg-red-600" },
-                            { id: "black", label: "Midnight", bg: "bg-neutral-950" },
-                            { id: "blue", label: "Navy Blue", bg: "bg-blue-700" },
-                            { id: "slate", label: "Slate Gray", bg: "bg-slate-800" }
+                            { id: "black", label: "Jet Black", bg: "bg-black" },
+                            { id: "charcoal", label: "Charcoal", bg: "bg-neutral-800" }
                           ].map(color => (
                             <button
                               key={color.id}
@@ -2763,7 +2759,7 @@ export default function App() {
                               className={`p-2 rounded-xl text-center border transition-all ${
                                 popup.bgColor === color.id
                                   ? "border-red-500 ring-2 ring-red-500/30 bg-neutral-800 text-white"
-                                  : "border-neutral-800 bg-neutral-950 text-slate-400 hover:text-white"
+                                  : "border-neutral-800 bg-neutral-950 text-neutral-400 hover:text-white"
                               }`}
                             >
                               <div className={`w-4 h-4 rounded-full ${color.bg} mx-auto mb-1 border border-white/20`} />
@@ -2776,7 +2772,7 @@ export default function App() {
                       {/* Text inputs */}
                       <div className="space-y-3 text-xs">
                         <div>
-                          <label className="block text-slate-300 font-bold mb-1">Banner Title</label>
+                          <label className="block text-neutral-300 font-bold mb-1">Banner Title</label>
                           <input
                             type="text"
                             value={popup.title}
@@ -2787,7 +2783,7 @@ export default function App() {
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Action Button Text</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Action Button Text</label>
                             <input
                               type="text"
                               value={popup.buttonText}
@@ -2796,7 +2792,7 @@ export default function App() {
                             />
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Button Link Target</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Button Link Target</label>
                             <input
                               type="text"
                               value={popup.buttonLink}
@@ -2808,7 +2804,7 @@ export default function App() {
                         </div>
 
                         <div>
-                          <label className="block text-slate-300 font-bold mb-1">Announcement Message Body</label>
+                          <label className="block text-neutral-300 font-bold mb-1">Announcement Message Body</label>
                           <textarea
                             rows={4}
                             value={popup.message}
@@ -2828,7 +2824,7 @@ export default function App() {
                           <h4 className="text-sm font-bold text-white">Live Visitor Modal Preview</h4>
                         </div>
                         <span className={`text-[10px] font-black px-2 py-0.5 rounded-full uppercase ${
-                          popup.enabled ? "bg-emerald-500/20 text-emerald-400 border border-emerald-500/30" : "bg-neutral-800 text-slate-400"
+                          popup.enabled ? "bg-emerald-500/20 text-emerald-400 border border-emerald-500/30" : "bg-neutral-800 text-neutral-400"
                         }`}>
                           {popup.enabled ? "Modal Enabled" : "Modal Hidden"}
                         </span>
@@ -2838,7 +2834,7 @@ export default function App() {
                         {(() => {
                           const previewColors = getPopupColorClasses(popup.bgColor);
                           return (
-                            <div className="bg-white rounded-2xl overflow-hidden max-w-sm w-full shadow-2xl border border-slate-200 transform scale-95 transition-all">
+                            <div className="bg-white rounded-2xl overflow-hidden max-w-sm w-full shadow-2xl border border-neutral-200 transform scale-95 transition-all">
                               {/* Modal Top Bar */}
                               <div className={`${previewColors.bg} p-4 text-white flex justify-between items-center`}>
                                 <div className="flex items-center space-x-2">
@@ -2851,11 +2847,11 @@ export default function App() {
                               </div>
 
                               {/* Modal Body */}
-                              <div className="p-5 text-slate-800 space-y-3">
-                                <h4 className="text-sm font-black text-slate-900 leading-snug">
+                              <div className="p-5 text-neutral-900 space-y-3">
+                                <h4 className="text-sm font-black text-neutral-950 leading-snug">
                                   {popup.title || "Announcement Title"}
                                 </h4>
-                                <p className="text-xs text-slate-600 leading-relaxed">
+                                <p className="text-xs text-neutral-600 leading-relaxed">
                                   {popup.message || "Announcement body text will appear here."}
                                 </p>
                                 <div className="pt-2">
@@ -2888,7 +2884,7 @@ export default function App() {
                           <Camera className="w-5 h-5 mr-2 text-red-500" />
                           Photo Galleries & Albums
                         </h4>
-                        <p className="text-xs text-slate-400 mt-0.5">Select a gallery to view and manage photos, or create a brand new album.</p>
+                        <p className="text-xs text-neutral-400 mt-0.5">Select a gallery to view and manage photos, or create a brand new album.</p>
                       </div>
 
                       <div className="flex items-center space-x-2">
@@ -2913,7 +2909,7 @@ export default function App() {
                         <form onSubmit={handleCreateGallery} className="space-y-3 text-xs">
                           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
                             <div>
-                              <label className="block text-slate-300 font-bold mb-1">Gallery Title *</label>
+                              <label className="block text-neutral-300 font-bold mb-1">Gallery Title *</label>
                               <input
                                 type="text"
                                 required
@@ -2924,7 +2920,7 @@ export default function App() {
                               />
                             </div>
                             <div>
-                              <label className="block text-slate-300 font-bold mb-1">Description *</label>
+                              <label className="block text-neutral-300 font-bold mb-1">Description *</label>
                               <input
                                 type="text"
                                 required
@@ -2935,7 +2931,7 @@ export default function App() {
                               />
                             </div>
                             <div>
-                              <label className="block text-slate-300 font-bold mb-1">Cover Image (Optional)</label>
+                              <label className="block text-neutral-300 font-bold mb-1">Cover Image (Optional)</label>
                               <input
                                 type="file"
                                 accept="image/*"
@@ -2948,7 +2944,7 @@ export default function App() {
                                 className="w-full px-2 py-1.5 rounded-lg bg-neutral-800 border border-neutral-700 text-white text-xs file:mr-2 file:py-1 file:px-2 file:rounded file:border-0 file:text-xs file:font-bold file:bg-red-600 file:text-white cursor-pointer"
                               />
                               {newGallery.coverImage && (
-                                <p className="text-emerald-400 text-[10px] mt-1">✓ Cover image attached</p>
+                                <p className="text-emerald-400 text-[10px] mt-1">âœ“ Cover image attached</p>
                               )}
                             </div>
                           </div>
@@ -2956,7 +2952,7 @@ export default function App() {
                             <button
                               type="button"
                               onClick={() => setIsNewGalleryModalOpen(false)}
-                              className="px-4 py-2 bg-neutral-800 hover:bg-neutral-700 text-slate-300 rounded-lg font-bold"
+                              className="px-4 py-2 bg-neutral-800 hover:bg-neutral-700 text-neutral-300 rounded-lg font-bold"
                             >
                               Cancel
                             </button>
@@ -2996,7 +2992,7 @@ export default function App() {
                             />
                             <div className="min-w-0 flex-1">
                               <h5 className="text-white text-xs font-bold truncate">{gal.title}</h5>
-                              <p className="text-slate-400 text-[11px] mt-0.5">{gal.images?.length || 0} Photos</p>
+                              <p className="text-neutral-400 text-[11px] mt-0.5">{gal.images?.length || 0} Photos</p>
                             </div>
                             {isSelected && (
                               <Check className="w-4 h-4 text-red-500 shrink-0" />
@@ -3014,11 +3010,11 @@ export default function App() {
                         <div>
                           <div className="flex items-center space-x-2">
                             <span className="text-red-500 font-black text-xs uppercase tracking-wider">Active Album</span>
-                            <span className="text-slate-600">·</span>
-                            <span className="text-slate-400 text-xs">{currentAdminGallery.images?.length || 0} photos uploaded</span>
+                            <span className="text-neutral-600">Â·</span>
+                            <span className="text-neutral-400 text-xs">{currentAdminGallery.images?.length || 0} photos uploaded</span>
                           </div>
                           <h4 className="text-lg font-bold text-white mt-0.5">{currentAdminGallery.title}</h4>
-                          <p className="text-xs text-slate-400 mt-0.5">{currentAdminGallery.description}</p>
+                          <p className="text-xs text-neutral-400 mt-0.5">{currentAdminGallery.description}</p>
                         </div>
 
                         <div className="flex items-center space-x-2">
@@ -3034,7 +3030,7 @@ export default function App() {
                             <button
                               type="button"
                               onClick={() => handleDeleteGallery(currentAdminGallery.id)}
-                              className="bg-neutral-900 hover:bg-red-650 text-slate-400 hover:text-white font-bold p-2 rounded-xl text-xs border border-neutral-800 transition-all"
+                              className="bg-neutral-900 hover:bg-red-650 text-neutral-400 hover:text-white font-bold p-2 rounded-xl text-xs border border-neutral-800 transition-all"
                               title="Delete Gallery Folder"
                             >
                               <Trash2 className="w-4 h-4" />
@@ -3060,7 +3056,7 @@ export default function App() {
                           >
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                               <div>
-                                <label className="block text-slate-300 font-bold mb-1">Choose Photo *</label>
+                                <label className="block text-neutral-300 font-bold mb-1">Choose Photo *</label>
                                 <input
                                   type="file"
                                   accept="image/*"
@@ -3073,10 +3069,10 @@ export default function App() {
                                   className="w-full px-2.5 py-2 rounded-lg bg-neutral-800 border border-neutral-700 text-white text-xs file:mr-2 file:py-1 file:px-2 file:rounded file:border-0 file:text-xs file:font-bold file:bg-red-600 file:text-white cursor-pointer"
                                 />
                                 {uploadingImage && <p className="text-amber-400 text-[10px] mt-1">Uploading image to server...</p>}
-                                {newImage.url && !uploadingImage && <p className="text-emerald-400 text-[10px] mt-1">✓ Ready to attach</p>}
+                                {newImage.url && !uploadingImage && <p className="text-emerald-400 text-[10px] mt-1">âœ“ Ready to attach</p>}
                               </div>
                               <div>
-                                <label className="block text-slate-300 font-bold mb-1">Caption / Description *</label>
+                                <label className="block text-neutral-300 font-bold mb-1">Caption / Description *</label>
                                 <input
                                   type="text"
                                   required
@@ -3091,7 +3087,7 @@ export default function App() {
                               <button
                                 type="button"
                                 onClick={() => setIsAddingPhoto(false)}
-                                className="px-4 py-2 bg-neutral-800 hover:bg-neutral-700 text-slate-300 rounded-lg font-bold"
+                                className="px-4 py-2 bg-neutral-800 hover:bg-neutral-700 text-neutral-300 rounded-lg font-bold"
                               >
                                 Cancel
                               </button>
@@ -3109,8 +3105,8 @@ export default function App() {
 
                       {/* Photo Grid */}
                       {(!currentAdminGallery.images || currentAdminGallery.images.length === 0) ? (
-                        <div className="text-center py-12 text-slate-500 text-xs bg-neutral-900/40 rounded-xl border border-neutral-900 space-y-2">
-                          <Camera className="w-8 h-8 mx-auto text-slate-600" />
+                        <div className="text-center py-12 text-neutral-500 text-xs bg-neutral-900/40 rounded-xl border border-neutral-900 space-y-2">
+                          <Camera className="w-8 h-8 mx-auto text-neutral-600" />
                           <p>No photos in this album yet.</p>
                           <button
                             type="button"
@@ -3138,7 +3134,7 @@ export default function App() {
                                     <button
                                       type="button"
                                       onClick={() => setEditingImage(null)}
-                                      className="px-2 py-1 bg-neutral-800 text-slate-300 rounded text-[10px]"
+                                      className="px-2 py-1 bg-neutral-800 text-neutral-300 rounded text-[10px]"
                                     >
                                       Cancel
                                     </button>
@@ -3179,7 +3175,7 @@ export default function App() {
                                       </button>
                                     </div>
                                   </div>
-                                  <p className="px-2 text-[11px] font-semibold text-slate-300 line-clamp-2 leading-tight" title={img.title}>
+                                  <p className="px-2 text-[11px] font-semibold text-neutral-300 line-clamp-2 leading-tight" title={img.title}>
                                     {img.title}
                                   </p>
                                 </>
@@ -3191,7 +3187,7 @@ export default function App() {
 
                       {/* Reset to defaults helper */}
                       <div className="flex flex-wrap items-center justify-between gap-3 pt-6 border-t border-neutral-900 text-xs">
-                        <div className="text-slate-400 text-[11px]">
+                        <div className="text-neutral-400 text-[11px]">
                           Need to restore default photos? You can reset to the official HAMPCO community archive.
                         </div>
                         <button
@@ -3201,7 +3197,7 @@ export default function App() {
                               setGalleries(DEFAULT_GALLERIES);
                             }
                           }}
-                          className="text-slate-400 hover:text-white text-xs underline"
+                          className="text-neutral-400 hover:text-white text-xs underline"
                         >
                           Reset to Official Photos
                         </button>
@@ -3223,7 +3219,7 @@ export default function App() {
                         <Edit className="w-5 h-5 mr-2 text-red-500" />
                         Website Content Customizer
                       </h4>
-                      <p className="text-xs text-slate-400 mt-0.5">Edit homepage headings, descriptions, and office information with live MySQL sync.</p>
+                      <p className="text-xs text-neutral-400 mt-0.5">Edit homepage headings, descriptions, and office information with live MySQL sync.</p>
                     </div>
 
                     {/* Sub-Navigation Pills */}
@@ -3241,7 +3237,7 @@ export default function App() {
                           className={`px-4 py-2 rounded-xl text-xs font-bold transition-all ${
                             contentSubTab === sub.id
                               ? "bg-red-600 text-white shadow-md shadow-red-600/20"
-                              : "bg-neutral-900 text-slate-400 hover:text-white hover:bg-neutral-800"
+                              : "bg-neutral-900 text-neutral-400 hover:text-white hover:bg-neutral-800"
                           }`}
                         >
                           {sub.label}
@@ -3253,7 +3249,7 @@ export default function App() {
                     {contentSubTab === "hero" && (
                       <div className="space-y-4 animate-fadeIn">
                         <div>
-                          <label className="block text-slate-300 font-bold mb-1">Hero Main Title (Use Enter for newlines)</label>
+                          <label className="block text-neutral-300 font-bold mb-1">Hero Main Title (Use Enter for newlines)</label>
                           <textarea
                             rows={2}
                             value={siteContent.heroTitle}
@@ -3262,7 +3258,7 @@ export default function App() {
                           />
                         </div>
                         <div>
-                          <label className="block text-slate-300 font-bold mb-1">Hero Subtitle Paragraph</label>
+                          <label className="block text-neutral-300 font-bold mb-1">Hero Subtitle Paragraph</label>
                           <textarea
                             rows={3}
                             value={siteContent.heroSubtitle}
@@ -3277,7 +3273,7 @@ export default function App() {
                     {contentSubTab === "about" && (
                       <div className="space-y-4 animate-fadeIn">
                         <div>
-                          <label className="block text-slate-300 font-bold mb-1">About Section Heading</label>
+                          <label className="block text-neutral-300 font-bold mb-1">About Section Heading</label>
                           <input
                             type="text"
                             value={siteContent.aboutTitle}
@@ -3286,7 +3282,7 @@ export default function App() {
                           />
                         </div>
                         <div>
-                          <label className="block text-slate-300 font-bold mb-1">About Description Paragraph 1</label>
+                          <label className="block text-neutral-300 font-bold mb-1">About Description Paragraph 1</label>
                           <textarea
                             rows={3}
                             value={siteContent.aboutDesc1}
@@ -3295,7 +3291,7 @@ export default function App() {
                           />
                         </div>
                         <div>
-                          <label className="block text-slate-300 font-bold mb-1">About Description Paragraph 2</label>
+                          <label className="block text-neutral-300 font-bold mb-1">About Description Paragraph 2</label>
                           <textarea
                             rows={3}
                             value={siteContent.aboutDesc2}
@@ -3311,7 +3307,7 @@ export default function App() {
                       <div className="space-y-4 animate-fadeIn">
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Program Title</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Program Title</label>
                             <input
                               type="text"
                               value={siteContent.scholarshipTitle}
@@ -3320,7 +3316,7 @@ export default function App() {
                             />
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">District / Subtitle Badge</label>
+                            <label className="block text-neutral-300 font-bold mb-1">District / Subtitle Badge</label>
                             <input
                               type="text"
                               value={siteContent.scholarshipSubtitle}
@@ -3330,7 +3326,7 @@ export default function App() {
                           </div>
                         </div>
                         <div>
-                          <label className="block text-slate-300 font-bold mb-1">Scholarship Overview</label>
+                          <label className="block text-neutral-300 font-bold mb-1">Scholarship Overview</label>
                           <textarea
                             rows={3}
                             value={siteContent.scholarshipDesc}
@@ -3339,7 +3335,7 @@ export default function App() {
                           />
                         </div>
                         <div>
-                          <label className="block text-slate-300 font-bold mb-1">Requirements (One bullet point per line)</label>
+                          <label className="block text-neutral-300 font-bold mb-1">Requirements (One bullet point per line)</label>
                           <textarea
                             rows={3}
                             value={siteContent.scholarshipReqsText}
@@ -3355,7 +3351,7 @@ export default function App() {
                       <div className="space-y-4 animate-fadeIn">
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Office Hours</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Office Hours</label>
                             <input
                               type="text"
                               value={siteContent.officeHours}
@@ -3365,7 +3361,7 @@ export default function App() {
                             />
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Operating Days</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Operating Days</label>
                             <input
                               type="text"
                               value={siteContent.officeDays}
@@ -3375,7 +3371,7 @@ export default function App() {
                             />
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Headquarters Address Line 1</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Headquarters Address Line 1</label>
                             <input
                               type="text"
                               value={siteContent.hqAddressLine1}
@@ -3384,7 +3380,7 @@ export default function App() {
                             />
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Headquarters City, State ZIP</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Headquarters City, State ZIP</label>
                             <input
                               type="text"
                               value={siteContent.hqAddressLine2}
@@ -3393,7 +3389,7 @@ export default function App() {
                             />
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Main Phone Number</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Main Phone Number</label>
                             <input
                               type="text"
                               value={siteContent.phoneMain}
@@ -3402,7 +3398,7 @@ export default function App() {
                             />
                           </div>
                           <div>
-                            <label className="block text-slate-300 font-bold mb-1">Alternate Numbers / Contacts</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Alternate Numbers / Contacts</label>
                             <input
                               type="text"
                               value={siteContent.phoneAlt}
@@ -3411,14 +3407,14 @@ export default function App() {
                             />
                           </div>
                           <div className="sm:col-span-2">
-                            <label className="block text-slate-300 font-bold mb-1">Form Destination Email Address</label>
+                            <label className="block text-neutral-300 font-bold mb-1">Form Destination Email Address</label>
                             <input
                               type="email"
                               value={siteContent.contactEmail || "carrie.simon.hampco@gmail.com"}
                               onChange={(e) => setSiteContent(prev => ({ ...prev, contactEmail: e.target.value }))}
                               className="w-full px-3.5 py-2.5 rounded-xl bg-neutral-900 border border-neutral-800 text-white text-xs focus:outline-none focus:border-red-500 font-semibold"
                             />
-                            <p className="text-[11px] text-slate-400 mt-1">All messages submitted via the public contact form are dispatched immediately to this email address.</p>
+                            <p className="text-[11px] text-neutral-400 mt-1">All messages submitted via the public contact form are dispatched immediately to this email address.</p>
                           </div>
                         </div>
                       </div>
@@ -3426,7 +3422,7 @@ export default function App() {
 
                     {/* Reset Button */}
                     <div className="flex items-center justify-between pt-6 border-t border-neutral-900 text-xs">
-                      <span className="text-slate-400 text-[11px]">All text changes are auto-saved to MySQL in real-time.</span>
+                      <span className="text-neutral-400 text-[11px]">All text changes are auto-saved to MySQL in real-time.</span>
                       <button
                         type="button"
                         onClick={() => {
@@ -3434,7 +3430,7 @@ export default function App() {
                             setSiteContent(DEFAULT_SITE_CONTENT);
                           }
                         }}
-                        className="text-slate-400 hover:text-white underline text-xs"
+                        className="text-neutral-400 hover:text-white underline text-xs"
                       >
                         Reset Text to Defaults
                       </button>
@@ -3453,13 +3449,13 @@ export default function App() {
                         <Mail className="w-5 h-5 text-red-500 mr-2" />
                         Visitor Inquiries & Submissions ({contactsList.length})
                       </h4>
-                      <p className="text-xs text-slate-400 mt-1">
-                        Form inquiries are emailed directly to <strong className="text-red-400">carrie.simon.hampco@gmail.com</strong> and archived in MySQL (<code className="text-slate-300">hampco_contacts</code>).
+                      <p className="text-xs text-neutral-400 mt-1">
+                        Form inquiries are emailed directly to <strong className="text-red-400">carrie.simon.hampco@gmail.com</strong> and archived in MySQL (<code className="text-neutral-300">hampco_contacts</code>).
                       </p>
                     </div>
                     <button
                       onClick={loadContacts}
-                      className="bg-neutral-900 hover:bg-neutral-800 text-slate-300 border border-neutral-700 px-3 py-1.5 rounded text-xs font-bold flex items-center space-x-1.5 transition-all"
+                      className="bg-neutral-900 hover:bg-neutral-800 text-neutral-300 border border-neutral-700 px-3 py-1.5 rounded text-xs font-bold flex items-center space-x-1.5 transition-all"
                     >
                       <RefreshCw className={`w-3.5 h-3.5 ${loadingContacts ? 'animate-spin' : ''}`} />
                       <span>Refresh Inquiries</span>
@@ -3467,7 +3463,7 @@ export default function App() {
                   </div>
 
                   {contactsList.length === 0 ? (
-                    <div className="text-center py-12 text-slate-500 text-xs bg-neutral-900/40 rounded-xl border border-neutral-900">
+                    <div className="text-center py-12 text-neutral-500 text-xs bg-neutral-900/40 rounded-xl border border-neutral-900">
                       {loadingContacts ? "Querying MySQL for inquiries..." : "No visitor inquiries recorded yet in MySQL."}
                     </div>
                   ) : (
@@ -3476,13 +3472,13 @@ export default function App() {
                         <div key={contact.id} className="p-4 rounded-xl bg-neutral-900 border border-neutral-800 space-y-2">
                           <div className="flex items-center justify-between text-xs">
                             <span className="text-white font-bold">{contact.name}</span>
-                            <span className="text-slate-500 text-[11px]">{contact.created_at}</span>
+                            <span className="text-neutral-500 text-[11px]">{contact.created_at}</span>
                           </div>
-                          <div className="flex flex-wrap gap-4 text-xs text-slate-400">
-                            <span><strong className="text-slate-300">Email:</strong> {contact.email}</span>
-                            {contact.phone && <span><strong className="text-slate-300">Phone:</strong> {contact.phone}</span>}
+                          <div className="flex flex-wrap gap-4 text-xs text-neutral-400">
+                            <span><strong className="text-neutral-300">Email:</strong> {contact.email}</span>
+                            {contact.phone && <span><strong className="text-neutral-300">Phone:</strong> {contact.phone}</span>}
                           </div>
-                          <p className="text-xs text-slate-300 bg-neutral-950 p-3 rounded-lg border border-neutral-800 whitespace-pre-wrap">
+                          <p className="text-xs text-neutral-300 bg-neutral-950 p-3 rounded-lg border border-neutral-800 whitespace-pre-wrap">
                             {contact.message}
                           </p>
                         </div>
@@ -3500,7 +3496,7 @@ export default function App() {
       }
 
       {/* --- FOOTER --- */}
-      <footer className="bg-neutral-950 text-slate-400 text-xs sm:text-sm mt-auto border-t border-neutral-900">
+      <footer className="bg-neutral-950 text-neutral-400 text-xs sm:text-sm mt-auto border-t border-neutral-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 grid grid-cols-1 md:grid-cols-12 gap-8">
           
           <div className="md:col-span-4 space-y-4">
@@ -3513,10 +3509,10 @@ export default function App() {
               />
               <div>
                 <span className="text-white text-base font-black tracking-wider block">HAMPCO, INC.</span>
-                <span className="text-[10px] text-slate-500 italic block">Building Stronger Communities</span>
+                <span className="text-[10px] text-neutral-500 italic block">Building Stronger Communities</span>
               </div>
             </div>
-            <p className="text-xs text-slate-500 leading-relaxed max-w-sm font-light">
+            <p className="text-xs text-neutral-500 leading-relaxed max-w-sm font-light">
               Helping Assist Multi-Purpose Community Organizations. Established 1992 in Northeast Louisiana. Actively educating, mentoring, and enhancing health skills.
             </p>
             <div className="flex items-center space-x-3 pt-1">
@@ -3524,7 +3520,7 @@ export default function App() {
                 href="https://www.facebook.com/hampcoinc"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center space-x-1.5 text-[11px] text-slate-400 hover:text-white border border-neutral-800 hover:border-neutral-600 bg-neutral-900 px-3 py-1.5 rounded transition-all"
+                className="flex items-center space-x-1.5 text-[11px] text-neutral-400 hover:text-white border border-neutral-800 hover:border-neutral-600 bg-neutral-900 px-3 py-1.5 rounded transition-all"
               >
                 <span className="font-bold">f</span>
                 <span>@hampcoinc</span>
@@ -3538,14 +3534,14 @@ export default function App() {
                 Donate
               </a>
             </div>
-            <p className="text-slate-600 text-[11px]">
+            <p className="text-neutral-600 text-[11px]">
               &copy; 2026 HAMPCO INC. All Rights Reserved.
             </p>
           </div>
 
           <div className="md:col-span-3 space-y-3">
             <h5 className="text-white font-extrabold uppercase tracking-widest text-[11px] text-red-500">Quick Portal Map</h5>
-            <ul className="space-y-1.5 text-xs text-slate-400">
+            <ul className="space-y-1.5 text-xs text-neutral-400">
               <li><button onClick={() => scrollToSection("home")} className="hover:text-white hover:underline">HAMPCO Home</button></li>
               <li><button onClick={() => scrollToSection("about")} className="hover:text-white hover:underline">About & History</button></li>
               <li><button onClick={() => scrollToSection("programs")} className="hover:text-white hover:underline">Community Initiatives</button></li>
@@ -3556,11 +3552,11 @@ export default function App() {
 
           <div className="md:col-span-3 space-y-3">
             <h5 className="text-white font-extrabold uppercase tracking-widest text-[11px] text-red-500">Helpful Links</h5>
-            <ul className="space-y-1.5 text-xs text-slate-400">
+            <ul className="space-y-1.5 text-xs text-neutral-400">
               <li><button onClick={() => scrollToSection("scholarships")} className="hover:text-white hover:underline">2026 Scholarship Guidelines</button></li>
               <li><button onClick={() => scrollToSection("contact")} className="hover:text-white hover:underline">Pick Up Application Packets</button></li>
-              <li><span className="text-slate-600 font-medium">State Senate District 34</span></li>
-              <li><span className="text-slate-600 font-medium">House District 17 Representative</span></li>
+              <li><span className="text-neutral-600 font-medium">State Senate District 34</span></li>
+              <li><span className="text-neutral-600 font-medium">House District 17 Representative</span></li>
             </ul>
           </div>
 
@@ -3579,7 +3575,7 @@ export default function App() {
               href="https://www.facebook.com/hampcoinc"
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full text-center bg-neutral-900 hover:bg-neutral-800 text-slate-300 border border-neutral-800 py-2 rounded font-bold uppercase tracking-wider text-[10px] flex items-center justify-center space-x-1.5 transition-all"
+              className="w-full text-center bg-neutral-900 hover:bg-neutral-800 text-neutral-300 border border-neutral-800 py-2 rounded font-bold uppercase tracking-wider text-[10px] flex items-center justify-center space-x-1.5 transition-all"
             >
               <span>Follow on Facebook</span>
             </a>
@@ -3592,8 +3588,8 @@ export default function App() {
       {showPopup && popup.enabled && (() => {
         const popupColors = getPopupColorClasses(popup.bgColor);
         return (
-          <div className="fixed inset-0 bg-slate-950/85 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-fadeIn">
-            <div className="bg-white rounded-3xl overflow-hidden max-w-lg w-full shadow-2xl border border-slate-200 transform transition-all animate-scaleIn">
+          <div className="fixed inset-0 bg-neutral-950/85 backdrop-blur-sm z-50 flex items-center justify-center p-4 animate-fadeIn">
+            <div className="bg-white rounded-3xl overflow-hidden max-w-lg w-full shadow-2xl border border-neutral-200 transform transition-all animate-scaleIn">
               
               {/* Header background corresponding to colors */}
               <div className={`p-6 text-white relative ${popupColors.bg}`}>
@@ -3613,12 +3609,12 @@ export default function App() {
               </div>
 
               <div className="p-6 sm:p-8 space-y-6 text-xs sm:text-sm">
-                <p className="text-slate-600 leading-relaxed font-medium">
+                <p className="text-neutral-600 leading-relaxed font-medium">
                   {popup.message}
                 </p>
 
-                <div className="bg-slate-50 p-4 rounded-xl border border-slate-150 flex items-center justify-between text-xs">
-                  <span className="text-slate-500 font-bold flex items-center uppercase tracking-wider">
+                <div className="bg-neutral-50 p-4 rounded-xl border border-neutral-100 flex items-center justify-between text-xs">
+                  <span className="text-neutral-500 font-bold flex items-center uppercase tracking-wider">
                     <Calendar className="w-4 h-4 mr-1 text-red-600" />
                     Target Deadline
                   </span>
@@ -3639,7 +3635,7 @@ export default function App() {
                   )}
                   <button 
                     onClick={() => setShowPopup(false)}
-                    className="flex-1 sm:flex-none text-slate-500 hover:text-slate-800 bg-slate-100 hover:bg-slate-200 font-bold uppercase tracking-wider text-xs py-3.5 rounded text-center"
+                    className="flex-1 sm:flex-none text-neutral-500 hover:text-neutral-900 bg-neutral-100 hover:bg-neutral-200 font-bold uppercase tracking-wider text-xs py-3.5 rounded text-center"
                   >
                     Dismiss Announcement
                   </button>
@@ -3654,12 +3650,12 @@ export default function App() {
       {/* --- ELEVATED LIGHTBOX PHOTO VIEWER --- */}
       {lightboxImage && (
         <div 
-          className="fixed inset-0 bg-slate-950/92 backdrop-blur-2xl z-50 flex flex-col items-center justify-center p-4 sm:p-6 animate-fadeIn"
+          className="fixed inset-0 bg-neutral-950/92 backdrop-blur-2xl z-50 flex flex-col items-center justify-center p-4 sm:p-6 animate-fadeIn"
           onClick={() => setLightboxImage(null)}
         >
           {/* Top Bar with Title and Close Button */}
           <div className="absolute top-5 inset-x-5 max-w-5xl mx-auto flex items-center justify-between z-10" onClick={(e) => e.stopPropagation()}>
-            <div className="bg-slate-900/80 backdrop-blur-md border border-white/10 px-4 py-1.5 rounded-full text-white text-xs font-semibold flex items-center gap-2">
+            <div className="bg-neutral-950/80 backdrop-blur-md border border-white/10 px-4 py-1.5 rounded-full text-white text-xs font-semibold flex items-center gap-2">
               <Camera className="w-3.5 h-3.5 text-red-500" />
               <span>HAMPCO Community Archive</span>
             </div>
@@ -3686,11 +3682,11 @@ export default function App() {
 
           {/* Photo Caption Pill */}
           <div 
-            className="mt-3 text-center bg-slate-900/80 backdrop-blur-md border border-white/10 px-6 py-2.5 rounded-2xl max-w-lg mx-auto shadow-xl"
+            className="mt-3 text-center bg-neutral-950/80 backdrop-blur-md border border-white/10 px-6 py-2.5 rounded-2xl max-w-lg mx-auto shadow-xl"
             onClick={(e) => e.stopPropagation()}
           >
             <h4 className="text-white font-bold text-sm font-display">{lightboxImage.title}</h4>
-            <p className="text-[11px] text-slate-400 mt-0.5">Click anywhere outside this photo or press Esc to close</p>
+            <p className="text-[11px] text-neutral-400 mt-0.5">Click anywhere outside this photo or press Esc to close</p>
           </div>
         </div>
       )}
