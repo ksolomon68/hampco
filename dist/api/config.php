@@ -15,18 +15,30 @@ define('DB_USER', 'hampcoinc_keisha');
 define('DB_CHARSET', 'utf8mb4');
 
 $hampcoSecrets = [];
-$hampcoSecretsFile = dirname(__DIR__, 2) . '/hampco-secrets.php';
-if (is_readable($hampcoSecretsFile)) {
-    $loaded = require $hampcoSecretsFile;
-    if (is_array($loaded)) {
-        $hampcoSecrets = $loaded;
+$searchLocations = [
+    dirname(__DIR__, 2) . '/hampco-secrets.php',
+    dirname(__DIR__, 1) . '/hampco-secrets.php',
+    __DIR__ . '/hampco-secrets.php',
+    __DIR__ . '/secrets.php',
+];
+$foundSecretsPath = null;
+foreach ($searchLocations as $loc) {
+    if (is_readable($loc)) {
+        $loaded = require $loc;
+        if (is_array($loaded)) {
+            $hampcoSecrets = $loaded;
+            $foundSecretsPath = $loc;
+            break;
+        }
     }
 }
+
 define('DB_PASS', (string) ($hampcoSecrets['db_pass'] ?? ''));
 define('ADMIN_PASSWORD_HASH', (string) ($hampcoSecrets['admin_hash'] ?? ''));
-unset($hampcoSecrets, $hampcoSecretsFile, $loaded);
+unset($hampcoSecrets, $loaded);
 
 function getDbConnection() {
+    global $foundSecretsPath;
     static $pdo = null;
     if ($pdo === null) {
         $dsn = "mysql:host=" . DB_HOST . ";dbname=" . DB_NAME . ";charset=" . DB_CHARSET;
@@ -41,7 +53,9 @@ function getDbConnection() {
             http_response_code(500);
             echo json_encode([
                 'success' => false,
-                'error' => 'Database connection failed.'
+                'error' => 'Database connection failed: ' . $e->getMessage(),
+                'secrets_found' => !empty($foundSecretsPath),
+                'hint' => empty($foundSecretsPath) ? 'hampco-secrets.php was not found. Please create it in your cPanel home directory.' : 'Check database user permissions and password in hampco-secrets.php.'
             ]);
             exit;
         }

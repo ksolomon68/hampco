@@ -136,22 +136,28 @@ switch ($action) {
         echo json_encode(['success' => true, 'authenticated' => isAdmin()]);
         break;
 
+    case 'health':
     case 'test':
-        requireAdmin();
         try {
             $stmt = $pdo->query("SELECT DATABASE() as db, VERSION() as version");
             $info = $stmt->fetch();
+            $stmt2 = $pdo->prepare("SELECT `updated_at`, LENGTH(`content`) as len FROM `hampco_site_data` WHERE `section_key` = 'events'");
+            $stmt2->execute();
+            $eventRow = $stmt2->fetch();
+
             echo json_encode([
                 'success' => true,
-                'message' => 'MySQL connection established successfully!',
-                'database' => $info['db'],
-                'version' => $info['version']
+                'status' => 'MySQL connection established successfully!',
+                'database' => $info['db'] ?? DB_NAME,
+                'events_in_db' => $eventRow ? true : false,
+                'events_last_updated' => $eventRow ? $eventRow['updated_at'] : null,
+                'events_data_bytes' => $eventRow ? (int)$eventRow['len'] : 0,
             ]);
         } catch (Exception $e) {
             http_response_code(500);
             echo json_encode([
                 'success' => false,
-                'error' => $e->getMessage()
+                'error' => 'Database query failed: ' . $e->getMessage()
             ]);
         }
         break;

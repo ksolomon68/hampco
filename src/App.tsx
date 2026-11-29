@@ -53,14 +53,23 @@ const supabase = createClient(
 
 const parseLocalDate = (dateStr: string) => {
   if (!dateStr) return new Date();
-  const parts = dateStr.split('-');
+  const clean = String(dateStr).trim().replace(/\//g, '-');
+  const parts = clean.split('-');
   if (parts.length === 3) {
-    const y = parseInt(parts[0], 10);
-    const m = parseInt(parts[1], 10) - 1;
-    const d = parseInt(parts[2], 10);
-    return new Date(y, m, d);
+    if (parts[0].length === 4) {
+      const y = parseInt(parts[0], 10);
+      const m = parseInt(parts[1], 10) - 1;
+      const d = parseInt(parts[2], 10);
+      if (!isNaN(y) && !isNaN(m) && !isNaN(d)) return new Date(y, m, d);
+    } else if (parts[2].length === 4) {
+      const m = parseInt(parts[0], 10) - 1;
+      const d = parseInt(parts[1], 10);
+      const y = parseInt(parts[2], 10);
+      if (!isNaN(y) && !isNaN(m) && !isNaN(d)) return new Date(y, m, d);
+    }
   }
-  return new Date(dateStr);
+  const d = new Date(dateStr);
+  return isNaN(d.getTime()) ? new Date() : d;
 };
 
 const DEFAULT_POPUP = {
@@ -335,6 +344,7 @@ export default function App() {
     return saved ? JSON.parse(saved) : DEFAULT_GALLERIES;
   });
 
+  const [publicEventFilter, setPublicEventFilter] = useState<"upcoming" | "all">("upcoming");
   const [showPopup, setShowPopup] = useState(false);
   const [isAdminMode, setIsAdminMode] = useState(false);
   const [adminPassword, setAdminPassword] = useState("");
@@ -387,6 +397,7 @@ export default function App() {
   const saveTimeoutRef = useRef<{ [key: string]: any }>({});
 
   const saveSectionToDb = (section: string, data: any) => {
+    if (!adminAuthenticated) return;
     if (saveTimeoutRef.current[section]) {
       clearTimeout(saveTimeoutRef.current[section]);
     }
@@ -395,6 +406,7 @@ export default function App() {
       try {
         const res = await fetch('/api/api.php?action=save_section', {
           method: 'POST',
+          credentials: 'same-origin',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ section, data })
         });
@@ -405,8 +417,12 @@ export default function App() {
           setAdminAuthenticated(false);
           setSaveStatus("Session expired. Please log in again.");
           setTimeout(() => setSaveStatus(""), 4000);
+        } else {
+          setSaveStatus("Database save error (" + res.status + ")");
+          setTimeout(() => setSaveStatus(""), 4000);
         }
-      } catch {
+      } catch (err) {
+        console.error("Save error:", err);
         setSaveStatus("Saved locally");
         setTimeout(() => setSaveStatus(""), 2500);
       }
@@ -416,7 +432,7 @@ export default function App() {
   const loadContacts = async () => {
     setLoadingContacts(true);
     try {
-      const res = await fetch('/api/api.php?action=get_contacts');
+      const res = await fetch('/api/api.php?action=get_contacts', { credentials: 'same-origin' });
       if (res.ok) {
         const json = await res.json();
         if (json.success) {
@@ -431,26 +447,31 @@ export default function App() {
   };
 
   const syncAllToDatabase = async () => {
+    if (!adminAuthenticated) return;
     setSaveStatus("Syncing all content to MySQL...");
     try {
       await Promise.all([
         fetch('/api/api.php?action=save_section', {
           method: 'POST',
+          credentials: 'same-origin',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ section: 'popup', data: popup })
         }),
         fetch('/api/api.php?action=save_section', {
           method: 'POST',
+          credentials: 'same-origin',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ section: 'events', data: events })
         }),
         fetch('/api/api.php?action=save_section', {
           method: 'POST',
+          credentials: 'same-origin',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ section: 'galleries', data: galleries })
         }),
         fetch('/api/api.php?action=save_section', {
           method: 'POST',
+          credentials: 'same-origin',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ section: 'site_content', data: siteContent })
         })
@@ -473,30 +494,44 @@ export default function App() {
           if (json.success && json.data) {
             let hasExistingData = false;
             if (json.data.popup) {
-              setPopup(json.data.popup);
+              const p = typeof json.data.popup === 'string' ? JSON.parse(json.data.popup) : json.data.popup;
+              setPopup(p);
+              localStorage.setItem('hampco_popup', JSON.stringify(p));
               hasExistingData = true;
             }
             if (json.data.events) {
-              setEvents(json.data.events);
-              hasExistingData = true;
+              const ev = typeof json.data.events === 'string' ? JSON.parse(json.data.events) : json.data.events;
+              if (Array.isArray(ev)) {
+                setEvents(ev);
+                localStorage.setItem('hampco_events', JSON.stringify(ev));
+                hasExistingData = true;
+              }
             }
             if (json.data.galleries) {
-              setGalleries(json.data.galleries);
-              hasExistingData = true;
+              const g = typeof json.data.galleries === 'string' ? JSON.parse(json.data.galleries) : json.data.galleries;
+              if (Array.isArray(g)) {
+                setGalleries(g);
+                localStorage.setItem('hampco_galleries', JSON.stringify(g));
+                hasExistingData = true;
+              }
             }
             if (json.data.site_content) {
-              setSiteContent(json.data.site_content);
+              const sc = typeof json.data.site_content === 'string' ? JSON.parse(json.data.site_content) : json.data.site_content;
+              setSiteContent(sc);
+              localStorage.setItem('hampco_site_content', JSON.stringify(sc));
               hasExistingData = true;
             }
 
-            if (!hasExistingData) {
+            if (!hasExistingData && adminAuthenticated) {
               // First-time database initialization: seed with default data
               syncAllToDatabase();
             }
           }
         } else {
+          console.warn("Failed to load content from MySQL API: HTTP", res.status);
         }
-      } catch {
+      } catch (err) {
+        console.warn("Failed to reach MySQL API:", err);
       } finally {
         isInitialLoadDoneRef.current = true;
       }
@@ -508,31 +543,31 @@ export default function App() {
   // --- PERSISTENCE EFFECT ---
   useEffect(() => {
     localStorage.setItem('hampco_popup', JSON.stringify(popup));
-    if (isInitialLoadDoneRef.current) {
+    if (isInitialLoadDoneRef.current && adminAuthenticated) {
       saveSectionToDb('popup', popup);
     }
-  }, [popup]);
+  }, [popup, adminAuthenticated]);
 
   useEffect(() => {
     localStorage.setItem('hampco_events', JSON.stringify(events));
-    if (isInitialLoadDoneRef.current) {
+    if (isInitialLoadDoneRef.current && adminAuthenticated) {
       saveSectionToDb('events', events);
     }
-  }, [events]);
+  }, [events, adminAuthenticated]);
 
   useEffect(() => {
     localStorage.setItem('hampco_galleries', JSON.stringify(galleries));
-    if (isInitialLoadDoneRef.current) {
+    if (isInitialLoadDoneRef.current && adminAuthenticated) {
       saveSectionToDb('galleries', galleries);
     }
-  }, [galleries]);
+  }, [galleries, adminAuthenticated]);
 
   useEffect(() => {
     localStorage.setItem('hampco_site_content', JSON.stringify(siteContent));
-    if (isInitialLoadDoneRef.current) {
+    if (isInitialLoadDoneRef.current && adminAuthenticated) {
       saveSectionToDb('site_content', siteContent);
     }
-  }, [siteContent]);
+  }, [siteContent, adminAuthenticated]);
 
   // Trigger popup modal on load if enabled
   useEffect(() => {
@@ -1582,105 +1617,159 @@ export default function App() {
       <section id="events" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="reveal flex flex-col md:flex-row md:items-end justify-between mb-12">
-            <div>
-              <span className="text-red-600 font-extrabold text-sm uppercase tracking-wider flex items-center">
-                <Calendar className="w-4 h-4 mr-1.5" />
-                Community Calendar
-              </span>
-              <h3 className="text-3xl sm:text-4xl font-black text-slate-950 tracking-tight mt-1">
-                Upcoming Community Events
-              </h3>
-            </div>
-            <p className="text-slate-500 text-sm max-w-md mt-2 md:mt-0 italic">
-              "Building Stronger Communities" through real-world opportunities and transparent state outreach events.
-            </p>
-          </div>
+          {(() => {
+            const upcomingList = [...events]
+              .filter((evt: any) => parseLocalDate(evt.endDate || evt.date).setHours(23,59,59,999) >= Date.now())
+              .sort((a: any, b: any) => parseLocalDate(a.date).getTime() - parseLocalDate(b.date).getTime());
 
-          <div className="space-y-6">
-            {events.filter((evt: any) => parseLocalDate(evt.endDate || evt.date).setHours(23,59,59,999) >= Date.now()).length === 0 ? (
-              <div className="bg-slate-50 rounded-2xl p-12 text-center border-2 border-dashed border-slate-200">
-                <Calendar className="w-12 h-12 text-slate-300 mx-auto mb-4" />
-                <h4 className="text-lg font-bold text-slate-700">No Scheduled Events</h4>
-                <p className="text-xs text-slate-500 mt-1">Check back later or log in as admin to add fresh programmatic classes!</p>
-              </div>
-            ) : (
-              [...events]
-                .filter((evt: any) => parseLocalDate(evt.endDate || evt.date).setHours(23,59,59,999) >= Date.now())
-                .sort((a: any, b: any) => parseLocalDate(a.date).getTime() - parseLocalDate(b.date).getTime())
-                .map((evt: any, idx: number) => (
-                <div
-                  key={evt.id}
-                  id={`event-${evt.id}`}
-                  className={`reveal bg-slate-50 hover:bg-red-50/10 border rounded-2xl p-6 sm:p-8 transition-all flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 delay-${Math.min(idx * 100, 500)} ${highlightEventId === evt.id ? "border-red-500 ring-4 ring-red-200" : "border-slate-200 hover:border-red-200"}`}
-                >
-                  <div className="flex items-start space-x-5 lg:col-span-8">
-                    {/* Date badge matching branding */}
-                    <div className="w-16 h-16 bg-neutral-950 text-white rounded-xl flex flex-col items-center justify-center text-center shrink-0 shadow-sm border-b-4 border-red-600">
-                      <span className="text-[10px] uppercase font-bold tracking-widest text-red-500 leading-none">
-                        {parseLocalDate(evt.date).toLocaleDateString('en-US', { month: 'short' })}
-                      </span>
-                      <span className="text-2xl font-black leading-tight mt-0.5">
-                        {parseLocalDate(evt.date).toLocaleDateString('en-US', { day: 'numeric' })}
-                      </span>
-                    </div>
+            const allList = [...events]
+              .sort((a: any, b: any) => parseLocalDate(b.date).getTime() - parseLocalDate(a.date).getTime());
 
-                    <div className="space-y-2">
-                      <div className="flex flex-wrap gap-2 items-center">
-                        <span className="bg-red-50 text-red-700 text-[10px] font-bold px-2.5 py-0.5 rounded uppercase">
-                          {evt.category || "General"}
-                        </span>
-                        {evt.endDate && evt.endDate !== evt.date && (
-                          <span className="bg-slate-100 text-slate-700 text-[10px] font-bold px-2.5 py-0.5 rounded uppercase">
-                            Until {parseLocalDate(evt.endDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-                          </span>
-                        )}
-                        <span className="text-xs text-slate-500 flex items-center font-medium">
-                          <Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> {evt.time}
-                        </span>
-                      </div>
-                      <h4 className="text-xl font-bold text-slate-900">{evt.title}</h4>
-                      <p className="text-xs text-slate-600 max-w-3xl leading-relaxed">{evt.description}</p>
-                      
-                      <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-500 pt-1">
-                        <span className="flex items-center">
-                          <MapPin className="w-3.5 h-3.5 mr-1 text-red-600" />
-                          {evt.location}
-                        </span>
-                      </div>
-                    </div>
+            const displayedEvents = publicEventFilter === "upcoming" ? upcomingList : allList;
+
+            return (
+              <>
+                <div className="reveal flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                  <div>
+                    <span className="text-red-600 font-extrabold text-sm uppercase tracking-wider flex items-center">
+                      <Calendar className="w-4 h-4 mr-1.5" />
+                      Community Calendar
+                    </span>
+                    <h3 className="text-3xl sm:text-4xl font-black text-slate-950 tracking-tight mt-1">
+                      {publicEventFilter === "upcoming" ? "Upcoming Community Events" : "All Community Events"}
+                    </h3>
                   </div>
 
-                  <div className="flex items-center space-x-2 w-full lg:w-auto shrink-0 pt-4 lg:pt-0 border-t lg:border-t-0 border-slate-200/80">
-                    <button 
-                      onClick={() => scrollToSection("contact")}
-                      className="flex-1 lg:flex-none text-center bg-neutral-950 hover:bg-neutral-900 text-white text-xs font-bold uppercase tracking-wider px-5 py-3 rounded transition-all"
-                    >
-                      Register / Contact
-                    </button>
-                    {adminAuthenticated && (
-                      <div className="flex space-x-1 shrink-0">
-                        <button 
-                          onClick={() => handleEditEventClick(evt)}
-                          title="Edit Event"
-                          className="p-2.5 bg-neutral-900 hover:bg-slate-800 text-amber-500 rounded border border-neutral-700 transition-all"
-                        >
-                          <Edit className="w-4 h-4" />
-                        </button>
-                        <button 
-                          onClick={() => handleDeleteEvent(evt.id)}
-                          title="Delete Event"
-                          className="p-2.5 bg-red-600 hover:bg-red-700 text-white rounded transition-all"
-                        >
-                          <Trash2 className="w-4 h-4" />
-                        </button>
-                      </div>
-                    )}
+                  <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+                    <p className="text-slate-500 text-xs sm:text-sm max-w-sm italic hidden lg:block">
+                      "Building Stronger Communities" through real-world opportunities and transparent state outreach events.
+                    </p>
+                    <div className="flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200 self-start sm:self-auto shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => setPublicEventFilter("upcoming")}
+                        className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
+                          publicEventFilter === "upcoming"
+                            ? "bg-white text-slate-950 shadow-sm border border-slate-200/80"
+                            : "text-slate-500 hover:text-slate-900"
+                        }`}
+                      >
+                        Upcoming ({upcomingList.length})
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setPublicEventFilter("all")}
+                        className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
+                          publicEventFilter === "all"
+                            ? "bg-white text-slate-950 shadow-sm border border-slate-200/80"
+                            : "text-slate-500 hover:text-slate-900"
+                        }`}
+                      >
+                        All Events ({events.length})
+                      </button>
+                    </div>
                   </div>
                 </div>
-              ))
-            )}
-          </div>
+
+                <div className="space-y-6">
+                  {displayedEvents.length === 0 ? (
+                    <div className="bg-slate-50 rounded-2xl p-12 text-center border-2 border-dashed border-slate-200">
+                      <Calendar className="w-12 h-12 text-slate-300 mx-auto mb-4" />
+                      <h4 className="text-lg font-bold text-slate-700">No Scheduled Events</h4>
+                      {events.length > 0 && publicEventFilter === "upcoming" ? (
+                        <div className="mt-2 space-y-3">
+                          <p className="text-xs text-slate-500">
+                            There are currently no upcoming events on the calendar, but {events.length} past events are recorded.
+                          </p>
+                          <button
+                            type="button"
+                            onClick={() => setPublicEventFilter("all")}
+                            className="inline-flex items-center text-xs font-bold text-red-600 hover:text-red-700 bg-red-50 hover:bg-red-100 px-4 py-2 rounded-lg transition-all"
+                          >
+                            View All Events ({events.length})
+                          </button>
+                        </div>
+                      ) : (
+                        <p className="text-xs text-slate-500 mt-1">Check back later or log in as admin to add fresh programmatic classes!</p>
+                      )}
+                    </div>
+                  ) : (
+                    displayedEvents.map((evt: any, idx: number) => (
+                      <div
+                        key={evt.id}
+                        id={`event-${evt.id}`}
+                        className={`reveal bg-slate-50 hover:bg-red-50/10 border rounded-2xl p-6 sm:p-8 transition-all flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 delay-${Math.min(idx * 100, 500)} ${highlightEventId === evt.id ? "border-red-500 ring-4 ring-red-200" : "border-slate-200 hover:border-red-200"}`}
+                      >
+                        <div className="flex items-start space-x-5 lg:col-span-8">
+                          {/* Date badge matching branding */}
+                          <div className="w-16 h-16 bg-neutral-950 text-white rounded-xl flex flex-col items-center justify-center text-center shrink-0 shadow-sm border-b-4 border-red-600">
+                            <span className="text-[10px] uppercase font-bold tracking-widest text-red-500 leading-none">
+                              {parseLocalDate(evt.date).toLocaleDateString('en-US', { month: 'short' })}
+                            </span>
+                            <span className="text-2xl font-black leading-tight mt-0.5">
+                              {parseLocalDate(evt.date).toLocaleDateString('en-US', { day: 'numeric' })}
+                            </span>
+                          </div>
+
+                          <div className="space-y-2">
+                            <div className="flex flex-wrap gap-2 items-center">
+                              <span className="bg-red-50 text-red-700 text-[10px] font-bold px-2.5 py-0.5 rounded uppercase">
+                                {evt.category || "General"}
+                              </span>
+                              {evt.endDate && evt.endDate !== evt.date && (
+                                <span className="bg-slate-100 text-slate-700 text-[10px] font-bold px-2.5 py-0.5 rounded uppercase">
+                                  Until {parseLocalDate(evt.endDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+                                </span>
+                              )}
+                              <span className="text-xs text-slate-500 flex items-center font-medium">
+                                <Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> {evt.time}
+                              </span>
+                            </div>
+                            <h4 className="text-xl font-bold text-slate-900">{evt.title}</h4>
+                            <p className="text-xs text-slate-600 max-w-3xl leading-relaxed">{evt.description}</p>
+                            
+                            <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-500 pt-1">
+                              <span className="flex items-center">
+                                <MapPin className="w-3.5 h-3.5 mr-1 text-red-600" />
+                                {evt.location}
+                              </span>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div className="flex items-center space-x-2 w-full lg:w-auto shrink-0 pt-4 lg:pt-0 border-t lg:border-t-0 border-slate-200/80">
+                          <button 
+                            onClick={() => scrollToSection("contact")}
+                            className="flex-1 lg:flex-none text-center bg-neutral-950 hover:bg-neutral-900 text-white text-xs font-bold uppercase tracking-wider px-5 py-3 rounded transition-all"
+                          >
+                            Register / Contact
+                          </button>
+                          {adminAuthenticated && (
+                            <div className="flex space-x-1 shrink-0">
+                              <button 
+                                onClick={() => handleEditEventClick(evt)}
+                                title="Edit Event"
+                                className="p-2.5 bg-neutral-900 hover:bg-slate-800 text-amber-500 rounded border border-neutral-700 transition-all"
+                              >
+                                <Edit className="w-4 h-4" />
+                              </button>
+                              <button 
+                                onClick={() => handleDeleteEvent(evt.id)}
+                                title="Delete Event"
+                                className="p-2.5 bg-red-600 hover:bg-red-700 text-white rounded transition-all"
+                              >
+                                <Trash2 className="w-4 h-4" />
+                              </button>
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    ))
+                  )}
+                </div>
+              </>
+            );
+          })()}
 
         </div>
       </section>
