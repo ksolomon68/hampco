@@ -345,6 +345,7 @@ export default function App() {
   });
 
   const [publicEventFilter, setPublicEventFilter] = useState<"upcoming" | "all">("upcoming");
+  const [publicCategoryFilter, setPublicCategoryFilter] = useState<string>("All");
   const [showPopup, setShowPopup] = useState(false);
   const [isAdminMode, setIsAdminMode] = useState(false);
   const [adminPassword, setAdminPassword] = useState("");
@@ -578,6 +579,15 @@ export default function App() {
       return () => clearTimeout(timer);
     }
   }, [popup.enabled]);
+
+  // Close lightbox on Escape key
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setLightboxImage(null);
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
 
   // Reveal admin panel only when URL hash is #admin
   useEffect(() => {
@@ -946,36 +956,53 @@ export default function App() {
     <div className="min-h-screen bg-slate-50 text-slate-800 font-sans flex flex-col selection:bg-red-600 selection:text-white">
       
       {/* --- TOP ANNOUNCEMENT BAR --- */}
-      <div className="bg-neutral-950 text-slate-200 text-xs py-2.5 px-4 flex justify-between items-center z-40 border-b border-neutral-800">
-        <div className="flex items-center space-x-2 overflow-hidden text-ellipsis whitespace-nowrap">
-          <span className="bg-red-600 text-white text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-wider">Alert</span>
-          <span className="truncate text-slate-300">
-            {popup.enabled ? `${popup.title}: ${popup.message.substring(0, 80)}...` : "Welcome to the new official portal of HAMPCO, Inc."}
-          </span>
-        </div>
-        <div className="flex items-center space-x-4 ml-4 shrink-0">
-          {popup.enabled && (
-            <button 
-              onClick={() => setShowPopup(true)} 
-              className="underline text-red-400 hover:text-red-300 font-semibold whitespace-nowrap"
-            >
-              View Full Announcement
-            </button>
-          )}
+      <div className="bg-slate-950 text-slate-300 text-xs py-2 px-4 flex justify-between items-center z-40 border-b border-slate-850">
+        <div className="max-w-7xl mx-auto w-full flex justify-between items-center">
+          <div className="flex items-center space-x-3 overflow-hidden text-ellipsis whitespace-nowrap">
+            <span className="inline-flex items-center gap-1.5 bg-red-600/90 text-white text-[10px] font-black px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-sm">
+              <span className="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
+              Notice
+            </span>
+            <span className="truncate text-slate-300 font-medium">
+              {popup.enabled ? `${popup.title}: ${popup.message.substring(0, 95)}...` : "Official Portal of HAMPCO, Inc. • Helping Assist Multi-Purpose Community Organizations"}
+            </span>
+          </div>
+          <div className="flex items-center space-x-4 ml-4 shrink-0 text-[11px]">
+            <span className="hidden md:inline-flex items-center text-slate-400 font-medium">
+              <Phone className="w-3 h-3 mr-1.5 text-red-400" />
+              (318) 361-2050
+            </span>
+            <span className="hidden sm:inline text-slate-700">•</span>
+            {popup.enabled ? (
+              <button 
+                onClick={() => setShowPopup(true)} 
+                className="text-red-400 hover:text-red-300 font-bold whitespace-nowrap hover:underline transition-colors"
+              >
+                Read Announcement &rarr;
+              </button>
+            ) : (
+              <button
+                onClick={() => scrollToSection("scholarships")}
+                className="text-red-400 hover:text-red-300 font-bold whitespace-nowrap hover:underline transition-colors"
+              >
+                2026 Scholarships Open &rarr;
+              </button>
+            )}
+          </div>
         </div>
       </div>
 
       {/* --- HEADER --- */}
-      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-250 transition-all">
+      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md shadow-[0_1px_3px_0_rgba(0,0,0,0.05),0_1px_2px_0_rgba(0,0,0,0.02)] border-b border-slate-200/80 transition-all">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
           
-          {/* Logo Brand using uploaded asset with styled CSS fallback */}
-          <div className="flex items-center space-x-3 cursor-pointer" onClick={() => scrollToSection("home")}>
-            <div className="relative group">
+          {/* Logo Brand with enhanced styling */}
+          <div className="flex items-center space-x-3 cursor-pointer group" onClick={() => scrollToSection("home")}>
+            <div className="relative">
               <img 
                 src="hampco-logo.png" 
                 alt="HAMPCO, Inc. - Building Stronger Communities" 
-                className="h-12 sm:h-14 md:h-16 w-auto object-contain transition-transform group-hover:scale-102"
+                className="h-12 sm:h-14 md:h-15 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
                 onError={(e) => {
                   (e.target as HTMLImageElement).style.display = 'none';
                   const fallbackEl = document.getElementById('brand-fallback');
@@ -984,14 +1011,14 @@ export default function App() {
               />
               {/* Fallback component rendering when logo image is missing/not loaded */}
               <div id="brand-fallback" style={{ display: 'none' }} className="items-center space-x-3">
-                <div className="w-11 h-11 bg-neutral-950 rounded-xl flex items-center justify-center text-white border-b-4 border-red-600">
+                <div className="w-11 h-11 bg-slate-950 rounded-xl flex items-center justify-center text-white border-b-4 border-red-600 shadow-md">
                   <span className="font-extrabold text-lg text-white">H</span>
                 </div>
                 <div>
-                  <h1 className="text-xl font-black text-neutral-950 tracking-tight leading-none">
+                  <h1 className="text-xl font-black text-slate-950 tracking-tight leading-none font-display">
                     HAMPCO <span className="text-red-600">Inc.</span>
                   </h1>
-                  <p className="text-[9px] text-slate-500 uppercase tracking-widest font-semibold mt-0.5">
+                  <p className="text-[10px] text-slate-500 uppercase tracking-widest font-bold mt-0.5">
                     Building Stronger Communities
                   </p>
                 </div>
@@ -999,8 +1026,8 @@ export default function App() {
             </div>
           </div>
 
-          {/* Desktop Nav */}
-          <nav className="hidden lg:flex space-x-1">
+          {/* Desktop Nav - Modern Corporate Pill Design */}
+          <nav className="hidden lg:flex items-center space-x-1 bg-slate-100/70 p-1.5 rounded-full border border-slate-200/70">
             {[
               { id: "home", label: "Home" },
               { id: "about", label: "About" },
@@ -1008,15 +1035,15 @@ export default function App() {
               { id: "partners", label: "Partners" },
               { id: "events", label: "Events" },
               { id: "gallery", label: "Galleries" },
-              { id: "contact", label: "Contact Us" }
+              { id: "contact", label: "Contact" }
             ].map((tab) => (
               <button
                 key={tab.id}
                 onClick={() => scrollToSection(tab.id)}
-                className={`px-4 py-2 rounded-lg text-sm font-extrabold tracking-wide transition-all ${
+                className={`px-3.5 py-1.5 rounded-full text-xs font-bold tracking-wide transition-all duration-200 ${
                   activeTab === tab.id 
-                    ? "bg-red-50 text-red-700 border-b-2 border-red-600 rounded-b-none" 
-                    : "text-neutral-700 hover:text-red-600 hover:bg-slate-50"
+                    ? "bg-slate-950 text-white shadow-sm" 
+                    : "text-slate-600 hover:text-slate-950 hover:bg-white/80"
                 }`}
               >
                 {tab.label}
@@ -1024,11 +1051,11 @@ export default function App() {
             ))}
           </nav>
 
-          {/* Call to Action Button */}
+          {/* Call to Action Buttons */}
           <div className="hidden sm:flex items-center space-x-3">
             <button 
               onClick={() => scrollToSection("scholarships")}
-              className="bg-red-600 hover:bg-red-700 text-white px-4 py-2.5 rounded-lg text-xs font-black uppercase tracking-wider shadow-sm transition-all transform hover:-translate-y-0.5 border-b-2 border-red-800"
+              className="bg-red-600 hover:bg-red-700 text-white px-5 py-2.5 rounded-full text-xs font-extrabold uppercase tracking-wider shadow-md shadow-red-600/20 hover:shadow-lg hover:shadow-red-600/30 transition-all duration-200 transform hover:-translate-y-0.5"
             >
               Scholarships
             </button>
@@ -1037,7 +1064,8 @@ export default function App() {
           {/* Mobile Menu Icon */}
           <button 
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 text-slate-700 hover:text-neutral-950 focus:outline-none"
+            className="lg:hidden p-2 rounded-xl text-slate-700 hover:text-slate-950 hover:bg-slate-100 transition-colors focus:outline-none"
+            aria-label="Toggle navigation menu"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -1045,7 +1073,7 @@ export default function App() {
 
         {/* Mobile Dropdown Nav */}
         {mobileMenuOpen && (
-          <div className="lg:hidden border-t border-slate-200 bg-white shadow-xl px-4 py-6 space-y-2 absolute w-full left-0 animate-fadeIn">
+          <div className="lg:hidden border-t border-slate-200 bg-white/98 backdrop-blur-lg shadow-xl px-5 py-6 space-y-2 absolute w-full left-0 animate-fadeIn">
             {[
               { id: "home", label: "Home" },
               { id: "about", label: "About HAMPCO" },
@@ -1058,9 +1086,9 @@ export default function App() {
               <button
                 key={tab.id}
                 onClick={() => scrollToSection(tab.id)}
-                className={`block w-full text-left px-4 py-3 rounded-lg text-base font-bold ${
+                className={`block w-full text-left px-4 py-3 rounded-xl text-sm font-bold transition-all ${
                   activeTab === tab.id 
-                    ? "bg-red-600 text-white" 
+                    ? "bg-slate-950 text-white shadow-sm" 
                     : "text-slate-700 hover:bg-slate-100"
                 }`}
               >
@@ -1070,9 +1098,9 @@ export default function App() {
             <div className="pt-4 border-t border-slate-200 flex flex-col space-y-2">
               <button 
                 onClick={() => scrollToSection("scholarships")}
-                className="w-full text-center bg-red-600 hover:bg-red-700 text-white py-3 rounded-lg font-bold text-sm uppercase tracking-wider"
+                className="w-full text-center bg-red-600 hover:bg-red-700 text-white py-3 rounded-xl font-bold text-xs uppercase tracking-wider shadow-md shadow-red-600/20"
               >
-                Apply for Scholarship
+                Apply for 2026 Scholarship
               </button>
             </div>
           </div>
@@ -1080,33 +1108,32 @@ export default function App() {
       </header>
 
       {/* --- HERO SECTION --- */}
-      <section id="home" className="relative bg-gradient-to-br from-neutral-900 via-neutral-950 to-black text-white overflow-hidden py-16 sm:py-24">
-        {/* Animated dot-grid */}
-        <div className="absolute inset-0 opacity-[0.07] bg-[radial-gradient(#ef4444_1px,transparent_1px)] [background-size:20px_20px]"></div>
+      <section id="home" className="relative bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-white overflow-hidden py-20 sm:py-28">
+        {/* Subtle mesh background grid */}
+        <div className="absolute inset-0 opacity-[0.06] bg-[radial-gradient(#ef4444_1px,transparent_1px)] [background-size:24px_24px]"></div>
 
-        {/* Large animated orbs */}
-        <div className="animate-orb-a absolute right-0 bottom-0 w-[520px] h-[520px] bg-red-600 rounded-full blur-[100px] opacity-[0.18] translate-x-1/3 translate-y-1/3 pointer-events-none"></div>
-        <div className="animate-orb-b absolute left-0 top-1/4 w-[420px] h-[420px] bg-slate-700 rounded-full blur-[90px] opacity-[0.22] -translate-x-1/3 pointer-events-none"></div>
-        <div className="animate-orb-c absolute left-1/2 top-0 w-[300px] h-[300px] bg-red-900 rounded-full blur-[80px] opacity-[0.14] -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+        {/* Ambient atmospheric lighting orbs */}
+        <div className="animate-orb-a absolute right-0 top-1/4 w-[600px] h-[600px] bg-red-600 rounded-full blur-[140px] opacity-[0.16] translate-x-1/4 pointer-events-none"></div>
+        <div className="animate-orb-b absolute left-0 bottom-0 w-[500px] h-[500px] bg-blue-600 rounded-full blur-[130px] opacity-[0.10] -translate-x-1/4 pointer-events-none"></div>
+        <div className="animate-orb-c absolute left-1/2 top-0 w-[400px] h-[400px] bg-red-800 rounded-full blur-[120px] opacity-[0.12] -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
 
-        {/* Slow-spinning decorative ring */}
-        <div className="animate-spin-slow absolute right-12 top-12 w-48 h-48 border border-red-500/10 rounded-full pointer-events-none"></div>
-        <div className="animate-spin-slow absolute right-12 top-12 w-72 h-72 border border-red-500/5 rounded-full pointer-events-none" style={{ animationDirection: 'reverse', animationDuration: '30s' }}></div>
+        {/* Decorative architectural circle rings */}
+        <div className="animate-spin-slow absolute right-16 top-16 w-64 h-64 border border-white/[0.04] rounded-full pointer-events-none"></div>
+        <div className="animate-spin-slow absolute right-16 top-16 w-96 h-96 border border-red-500/[0.05] rounded-full pointer-events-none" style={{ animationDirection: 'reverse', animationDuration: '36s' }}></div>
 
-        {/* Rising particles */}
+        {/* Subtle rising particles */}
         {[
           { size: 3, left: '8%',  delay: '0s',   dur: '9s',  px: '12px'  },
-          { size: 2, left: '18%', delay: '1.5s', dur: '11s', px: '-8px'  },
-          { size: 4, left: '32%', delay: '3s',   dur: '8s',  px: '20px'  },
-          { size: 2, left: '50%', delay: '0.8s', dur: '13s', px: '-15px' },
-          { size: 3, left: '65%', delay: '2.2s', dur: '10s', px: '10px'  },
-          { size: 2, left: '78%', delay: '4s',   dur: '12s', px: '-20px' },
-          { size: 4, left: '88%', delay: '1s',   dur: '7s',  px: '5px'   },
-          { size: 2, left: '42%', delay: '5s',   dur: '14s', px: '18px'  },
+          { size: 2, left: '22%', delay: '1.5s', dur: '11s', px: '-8px'  },
+          { size: 4, left: '38%', delay: '3s',   dur: '8s',  px: '20px'  },
+          { size: 2, left: '55%', delay: '0.8s', dur: '13s', px: '-15px' },
+          { size: 3, left: '70%', delay: '2.2s', dur: '10s', px: '10px'  },
+          { size: 2, left: '84%', delay: '4s',   dur: '12s', px: '-20px' },
+          { size: 3, left: '92%', delay: '1s',   dur: '7s',  px: '5px'   },
         ].map((p, i) => (
           <div
             key={i}
-            className="absolute bottom-0 rounded-full bg-red-500/40 pointer-events-none"
+            className="absolute bottom-0 rounded-full bg-red-500/30 pointer-events-none"
             style={{
               width: p.size, height: p.size,
               left: p.left,
@@ -1116,20 +1143,24 @@ export default function App() {
           />
         ))}
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           
-          <div className="lg:col-span-7 space-y-6">
-            <div className="hero-fade-1 inline-flex items-center space-x-2 bg-neutral-900/80 border border-red-500/30 px-4 py-2 rounded-full text-red-400 text-xs font-bold uppercase tracking-wider">
-              <Sparkles className="w-3.5 h-3.5 text-red-500" />
-              <span>Est. 1992 | Monroe, Northeast Louisiana</span>
+          <div className="lg:col-span-7 space-y-7">
+            {/* Mission Pill Badge */}
+            <div className="hero-fade-1 inline-flex items-center space-x-2.5 bg-white/[0.06] border border-white/10 backdrop-blur-md px-4 py-2 rounded-full text-red-400 text-xs font-bold tracking-wide">
+              <span className="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
+              <span className="text-white font-semibold">501(c)(3) Non-Profit</span>
+              <span className="text-slate-500">•</span>
+              <span className="text-red-400 font-extrabold uppercase tracking-wider text-[11px]">Est. 1992 • Monroe, Louisiana</span>
             </div>
 
-            <h2 className="hero-fade-2 text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight">
+            {/* Main Headline */}
+            <h1 className="hero-fade-2 text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.1] font-display text-white">
               {siteContent.heroTitle.split('\n').map((line, i) => (
                 <React.Fragment key={i}>
                   {i > 0 && <br className="hidden sm:inline" />}
                   {i === 1 ? (
-                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-red-400 to-white">
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-rose-400 to-amber-200">
                       {line}
                     </span>
                   ) : (
@@ -1137,105 +1168,125 @@ export default function App() {
                   )}
                 </React.Fragment>
               ))}
-            </h2>
+            </h1>
 
-            <p className="hero-fade-3 text-base sm:text-lg text-slate-300 max-w-2xl font-light leading-relaxed">
+            {/* Subtitle description */}
+            <p className="hero-fade-3 text-base sm:text-lg text-slate-300 max-w-2xl font-normal leading-relaxed">
               {siteContent.heroSubtitle}
             </p>
 
-            <div className="hero-fade-4 flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 pt-4">
+            {/* CTA Action Buttons */}
+            <div className="hero-fade-4 flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 pt-2">
               <button
                 onClick={() => scrollToSection("programs")}
-                className="bg-red-600 hover:bg-red-700 text-white font-extrabold px-8 py-4 rounded-xl shadow-lg shadow-red-600/10 hover:shadow-red-600/20 hover:scale-[1.03] transition-all flex items-center justify-center space-x-2"
+                className="bg-red-600 hover:bg-red-700 text-white font-extrabold px-8 py-4 rounded-xl shadow-lg shadow-red-600/25 hover:shadow-red-600/40 hover:-translate-y-0.5 transition-all duration-200 flex items-center justify-center space-x-2.5 text-sm"
               >
-                <span>Explore Our Programs</span>
+                <span>Explore Community Programs</span>
                 <ChevronRight className="w-4 h-4" />
               </button>
               <button
                 onClick={() => scrollToSection("about")}
-                className="bg-white/5 hover:bg-white/15 text-white border border-white/20 font-bold px-8 py-4 rounded-xl hover:scale-[1.03] transition-all flex items-center justify-center"
+                className="bg-white/[0.06] hover:bg-white/[0.12] text-white border border-white/15 font-bold px-7 py-4 rounded-xl hover:-translate-y-0.5 transition-all duration-200 flex items-center justify-center text-sm backdrop-blur-sm"
               >
-                Learn Our History
+                Our 30-Year History
               </button>
             </div>
 
-            {/* Quick Metrics Badge aligned with official colorways */}
-            <div className="hero-fade-5 grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 border-t border-neutral-800">
-              <div>
-                <h4 className="text-3xl font-black text-red-500">400K+</h4>
-                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-widest mt-0.5">Citizens Served</p>
+            {/* Modern Corporate Metric Cards */}
+            <div className="hero-fade-5 grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-white/10">
+              <div className="bg-white/[0.03] border border-white/[0.08] rounded-xl p-3.5 backdrop-blur-sm hover:border-red-500/30 transition-colors">
+                <h4 className="text-2xl sm:text-3xl font-black text-white font-display">400K<span className="text-red-500">+</span></h4>
+                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-wider mt-0.5">Citizens Served</p>
               </div>
-              <div>
-                <h4 className="text-3xl font-black text-red-500">30+</h4>
-                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-widest mt-0.5">Years of Service</p>
+              <div className="bg-white/[0.03] border border-white/[0.08] rounded-xl p-3.5 backdrop-blur-sm hover:border-red-500/30 transition-colors">
+                <h4 className="text-2xl sm:text-3xl font-black text-white font-display">30<span className="text-red-500">+</span></h4>
+                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-wider mt-0.5">Years Active</p>
               </div>
-              <div>
-                <h4 className="text-3xl font-black text-red-500">35+</h4>
-                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-widest mt-0.5">Programs Run</p>
+              <div className="bg-white/[0.03] border border-white/[0.08] rounded-xl p-3.5 backdrop-blur-sm hover:border-red-500/30 transition-colors">
+                <h4 className="text-2xl sm:text-3xl font-black text-white font-display">35<span className="text-red-500">+</span></h4>
+                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-wider mt-0.5">Programs Run</p>
               </div>
-              <div>
-                <h4 className="text-3xl font-black text-red-500">60+</h4>
-                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-widest mt-0.5">Careers Created</p>
+              <div className="bg-white/[0.03] border border-white/[0.08] rounded-xl p-3.5 backdrop-blur-sm hover:border-red-500/30 transition-colors">
+                <h4 className="text-2xl sm:text-3xl font-black text-white font-display">60<span className="text-red-500">+</span></h4>
+                <p className="text-[10px] text-slate-400 uppercase font-bold tracking-wider mt-0.5">Careers Built</p>
               </div>
             </div>
           </div>
 
-          {/* Right Hero Card Panel utilizing heart favicon */}
+          {/* Right Hero Card Panel - Corporate Glass Card */}
           <div className="hero-right lg:col-span-5 relative">
             <div className="relative mx-auto max-w-md lg:max-w-none">
-              <div className="absolute -inset-4 bg-gradient-to-tr from-red-600 to-neutral-900 rounded-3xl opacity-20 blur-lg"></div>
+              {/* Outer soft glow */}
+              <div className="absolute -inset-2 bg-gradient-to-tr from-red-600/30 via-slate-800/20 to-transparent rounded-3xl blur-xl"></div>
               
-              <div className="relative bg-neutral-950 border border-neutral-800 rounded-2xl overflow-hidden p-6 shadow-2xl space-y-6">
+              <div className="relative bg-slate-900/90 backdrop-blur-xl border border-white/10 rounded-3xl overflow-hidden p-6 shadow-2xl shadow-black/60 space-y-5">
                 
-                <div className="relative h-48 rounded-xl overflow-hidden bg-neutral-900 flex items-center justify-center">
+                {/* Visual Header with Brand Symbol */}
+                <div className="relative h-44 rounded-2xl overflow-hidden bg-gradient-to-br from-slate-950 via-slate-900 to-red-950/40 flex items-center justify-center border border-white/5">
                   <img 
                     src="hampco-icon.png" 
                     alt="HAMPCO heart and hands icon"
-                    className="w-32 h-32 object-contain invert drop-shadow-lg"
+                    className="w-28 h-28 object-contain invert drop-shadow-[0_10px_20px_rgba(220,38,38,0.25)] transition-transform duration-500 hover:scale-105"
                     onError={(e) => {
                       (e.target as HTMLImageElement).src = "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=600";
                     }}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-neutral-950 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-3 left-3 bg-red-600 text-white text-[10px] font-black px-2.5 py-1 rounded uppercase tracking-wider">
-                    Our Motto
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent"></div>
+                  <div className="absolute top-3 right-3 bg-white/[0.08] backdrop-blur-md border border-white/10 text-white text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
+                    Community Focus
+                  </div>
+                  <div className="absolute bottom-3 left-3 bg-red-600 text-white text-[10px] font-black px-2.5 py-1 rounded-md uppercase tracking-wider shadow-sm">
+                    Guiding Motto
                   </div>
                 </div>
 
+                {/* Mission Statement */}
                 <div className="space-y-2">
-                  <h3 className="text-lg font-bold text-white flex items-center">
+                  <h3 className="text-xl font-bold text-white flex items-center font-display">
                     <Heart className="animate-heartbeat w-5 h-5 text-red-500 mr-2 shrink-0 fill-red-500" />
                     Building Stronger Communities
                   </h3>
-                  <p className="text-xs text-slate-300 leading-relaxed font-light">
-                    HAMPCO channels vital resources and customized curriculum directly to the grassroots level, focusing on anti-poverty support, life-readiness tools, and complete socio-economic independence.
+                  <p className="text-xs text-slate-300 leading-relaxed font-normal">
+                    HAMPCO channels vital resources directly to the grassroots level — offering scholarship funds, adolescent etiquette circles, youth art classes, and generational financial independence.
                   </p>
                 </div>
 
+                {/* Featured Event Live Card */}
                 {featuredEvent ? (
-                  <div className="bg-neutral-900 p-4 rounded-xl border border-neutral-800 flex items-center justify-between gap-3">
-                    <div className="flex items-center space-x-3 min-w-0">
-                      <div className="w-2.5 h-2.5 rounded-full bg-red-500 animate-pulse shrink-0"></div>
-                      <div className="min-w-0">
-                        <p className="text-[10px] text-slate-400 uppercase tracking-widest font-bold">Featured Event</p>
-                        <p className="text-sm text-white font-bold leading-snug line-clamp-2">
-                          {featuredEvent.title}
-                        </p>
-                        <p className="text-[11px] text-slate-400 mt-0.5">
-                          {parseLocalDate(featuredEvent.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
-                          {featuredEvent.time && featuredEvent.time !== "TBA" ? ` \u00B7 ${featuredEvent.time}` : ""}
-                        </p>
+                  <div className="bg-slate-950/70 p-4 rounded-2xl border border-white/10 hover:border-red-500/40 transition-all space-y-3">
+                    <div className="flex items-center justify-between">
+                      <div className="flex items-center space-x-2">
+                        <span className="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+                        <span className="text-[10px] text-red-400 uppercase tracking-widest font-black">Featured Upcoming Event</span>
                       </div>
+                      <span className="text-[10px] bg-red-600/20 text-red-300 border border-red-500/30 px-2 py-0.5 rounded-full font-bold">
+                        {featuredEvent.category || "Community"}
+                      </span>
                     </div>
+
+                    <div>
+                      <h4 className="text-sm text-white font-bold leading-snug line-clamp-2">
+                        {featuredEvent.title}
+                      </h4>
+                      <p className="text-[11px] text-slate-400 mt-1 flex items-center gap-1.5">
+                        <Calendar className="w-3 h-3 text-red-400" />
+                        <span>
+                          {parseLocalDate(featuredEvent.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+                          {featuredEvent.time && featuredEvent.time !== "TBA" ? ` • ${featuredEvent.time}` : ""}
+                        </span>
+                      </p>
+                    </div>
+
                     <button
                       onClick={() => goToEvent(featuredEvent.id)}
-                      className="text-red-400 text-xs font-bold hover:underline shrink-0 py-2 pl-2"
+                      className="w-full text-center bg-white/10 hover:bg-red-600 text-white text-xs font-bold py-2.5 rounded-xl border border-white/10 hover:border-red-600 transition-all duration-200 flex items-center justify-center space-x-1.5"
                     >
-                      View Event &rarr;
+                      <span>View Event Details & RSVP</span>
+                      <ChevronRight className="w-3.5 h-3.5" />
                     </button>
                   </div>
                 ) : popup.enabled ? (
-                  <div className="bg-neutral-900 p-4 rounded-xl border border-neutral-800 flex items-center justify-between">
+                  <div className="bg-slate-950/70 p-4 rounded-2xl border border-white/10 hover:border-red-500/40 transition-all flex items-center justify-between">
                     <div className="flex items-center space-x-3">
                       <div className="w-2.5 h-2.5 rounded-full bg-red-500 animate-pulse"></div>
                       <div>
@@ -1382,171 +1433,223 @@ export default function App() {
       </section>
 
       {/* --- PROGRAMS DEEP DIVE SECTION --- */}
-      <section id="programs" className="py-20 bg-slate-100 border-t border-b border-slate-200">
+      <section id="programs" className="py-24 bg-slate-50/70 border-t border-b border-slate-200/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="reveal text-center max-w-3xl mx-auto mb-16 space-y-4">
-            <span className="text-red-600 font-extrabold text-xs uppercase tracking-widest bg-red-100/80 px-3.5 py-1.5 rounded-full inline-block">
-              Empowerment Programs
+          <div className="reveal text-center max-w-3xl mx-auto mb-16 space-y-3">
+            <span className="inline-flex items-center gap-1.5 text-red-600 font-extrabold text-xs uppercase tracking-wider bg-red-50 border border-red-200/60 px-3.5 py-1.5 rounded-full">
+              <Award className="w-3.5 h-3.5" />
+              Community Empowerment Programs
             </span>
-            <h3 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight font-display">
               Actionable Initiatives Built For Sustained Impact
-            </h3>
-            <p className="text-slate-600 text-sm sm:text-base font-light italic">
-              "Building Stronger Communities" through educational opportunity, wellness outreach, and youth nourishment.
+            </h2>
+            <p className="text-slate-600 text-sm sm:text-base font-normal max-w-2xl mx-auto">
+              HAMPCO provides structured, year-round pathways toward academic achievement, youth life readiness, physical health, and generational wealth building.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
 
             {/* Program 1 */}
-            <div className="reveal-scale delay-100 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
-              <div className="h-48 relative overflow-hidden bg-neutral-900">
+            <div className="reveal-scale delay-100 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+              <div className="h-48 relative overflow-hidden bg-slate-950">
                 <img 
                   src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&q=80&w=600" 
                   alt="Summer Youth Art Classes"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-all duration-300"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500"
                 />
-                <div className="absolute top-3 right-3 bg-red-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded">
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+                <div className="absolute top-3.5 right-3.5 bg-red-600/90 backdrop-blur-sm text-white font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                   Arts & Youth
                 </div>
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <h4 className="text-xl font-bold text-slate-950">Summer Youth Art Classes</h4>
+                  <h3 className="text-lg font-bold text-slate-950 font-display group-hover:text-red-600 transition-colors">
+                    Summer Youth Art Classes
+                  </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Nurturing the creative minds of young adults and teenagers across Monroe. We believe self-expression boosts clinical and psychological self-esteem, provides stress outlets, and expands occupational horizons in the creative economy.
+                    Nurturing creative minds across Monroe. Self-expression boosts clinical self-esteem, provides constructive stress outlets, and expands horizons in the creative economy.
                   </p>
                 </div>
-                <div className="pt-2 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
-                  <span className="flex items-center"><Clock className="w-3.5 h-3.5 mr-1" /> Annual Program</span>
-                  <span className="font-semibold text-red-600">Ages 8-15</span>
+                <div className="pt-3 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
+                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> Annual Summer Series</span>
+                  <span className="font-extrabold text-red-600 bg-red-50 px-2 py-0.5 rounded-full text-[11px]">Ages 8-15</span>
                 </div>
               </div>
             </div>
 
             {/* Program 2 */}
-            <div className="reveal-scale delay-200 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
-              <div className="h-48 relative overflow-hidden bg-neutral-900">
+            <div className="reveal-scale delay-200 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+              <div className="h-48 relative overflow-hidden bg-slate-950">
                 <img 
                   src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=600" 
                   alt="Nutrition & Cooking"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-all duration-300"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500"
                 />
-                <div className="absolute top-3 right-3 bg-neutral-950 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded border border-neutral-700">
-                  Health & Nutrition
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+                <div className="absolute top-3.5 right-3.5 bg-emerald-700/90 backdrop-blur-sm text-white font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                  Health & Wellness
                 </div>
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <h4 className="text-xl font-bold text-slate-950">5 Steps to a Healthier You</h4>
+                  <h3 className="text-lg font-bold text-slate-950 font-display group-hover:text-red-600 transition-colors">
+                    5 Steps to a Healthier You
+                  </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Various times and locations - See schedule
+                    Interactive community wellness workshops led by nutritional instructors. Learn budget-friendly meal preparation, diabetes mitigation, and heart-healthy lifestyle routines.
                   </p>
                 </div>
-                <div className="pt-2 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
-                  <span className="flex items-center"><Clock className="w-3.5 h-3.5 mr-1" /> Ongoing</span>
-                  <span className="font-semibold text-neutral-900">All Ages Welcome</span>
+                <div className="pt-3 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
+                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> Ongoing Clinics</span>
+                  <span className="font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full text-[11px]">Free Workshops</span>
                 </div>
               </div>
             </div>
 
             {/* Program 3 */}
-            <div className="reveal-scale delay-300 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
-              <div className="h-48 relative overflow-hidden bg-neutral-900">
-                <img
-                  src="https://hampcoinc.org/assets/images/diamonds-cooking-1.jpg-1151x1535.jpeg"
+            <div className="reveal-scale delay-300 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+              <div className="h-48 relative overflow-hidden bg-slate-950">
+                <img 
+                  src="https://hampcoinc.org/assets/images/diamonds-cooking-1.jpg-1151x1535.jpeg" 
                   alt="Diamonds in the Rough program participants"
-                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-300"
+                  className="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-500"
                 />
-                <div className="absolute top-3 right-3 bg-red-600 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded">
-                  Social Etiquette
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+                <div className="absolute top-3.5 right-3.5 bg-rose-600/90 backdrop-blur-sm text-white font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
+                  Youth Leadership
                 </div>
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <h4 className="text-xl font-bold text-slate-950">Diamonds in the Rough</h4>
+                  <h3 className="text-lg font-bold text-slate-950 font-display group-hover:text-red-600 transition-colors">
+                    Diamonds in the Rough
+                  </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Mentoring boys & girls on social grace. Curriculum covers classic table etiquette, confident speaking, money math, basic cooking, writing skills, and overcoming school-yard bullying. Made possible by Senator Katrina Jackson-Andrews.
+                    Mentoring boys and girls in essential social graces. Curriculum covers formal table etiquette, public speaking confidence, cursive writing, and peer support.
                   </p>
                 </div>
-                <div className="pt-2 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
-                  <span className="flex items-center"><Clock className="w-3.5 h-3.5 mr-1" /> Cohorts</span>
-                  <span className="font-semibold text-red-600">Youth & Teens</span>
+                <div className="pt-3 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
+                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> Cohort Based</span>
+                  <span className="font-extrabold text-rose-700 bg-rose-50 px-2 py-0.5 rounded-full text-[11px]">Youth & Teens</span>
                 </div>
               </div>
             </div>
 
             {/* Program 4 */}
-            <div className="reveal-scale delay-400 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group">
-              <div className="h-48 relative overflow-hidden bg-neutral-900">
+            <div className="reveal-scale delay-400 bg-white rounded-3xl shadow-[0_2px_12px_rgba(0,0,0,0.04)] border border-slate-200/80 overflow-hidden hover:shadow-[0_16px_32px_rgba(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
+              <div className="h-48 relative overflow-hidden bg-slate-950">
                 <img 
                   src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&q=80&w=600" 
                   alt="Financial literacy teaching"
-                  className="w-full h-full object-cover group-hover:scale-105 transition-all duration-300"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500"
                 />
-                <div className="absolute top-3 right-3 bg-neutral-950 text-white font-bold text-[10px] uppercase tracking-wider px-2.5 py-1 rounded border border-neutral-700">
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent"></div>
+                <div className="absolute top-3.5 right-3.5 bg-blue-700/90 backdrop-blur-sm text-white font-black text-[10px] uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">
                   Financial Literacy
                 </div>
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between space-y-4">
                 <div className="space-y-2">
-                  <h4 className="text-xl font-bold text-slate-950">Adult & Teen Finances</h4>
+                  <h3 className="text-lg font-bold text-slate-950 font-display group-hover:text-red-600 transition-colors">
+                    Financial Literacy Courses
+                  </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    We demystify modern personal banking. Students are taught exactly how to construct and monitor a monthly spending budget, calculate compound interests, balance real checkbooks, and understand local tax obligations.
+                    Demystifying personal banking. Students are taught to construct monthly household budgets, master checking & savings, understand credit reports, and navigate mortgage readiness.
                   </p>
                 </div>
-                <div className="pt-2 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
-                  <span className="flex items-center"><Clock className="w-3.5 h-3.5 mr-1" /> Workshops</span>
-                  <span className="font-semibold text-neutral-800">Free Materials</span>
+                <div className="pt-3 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500">
+                  <span className="flex items-center font-medium"><Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> 8-Week Series</span>
+                  <span className="font-extrabold text-blue-700 bg-blue-50 px-2 py-0.5 rounded-full text-[11px]">Free Materials</span>
                 </div>
               </div>
             </div>
 
-            {/* Program 5 - Scholarships */}
-            <div id="scholarships" className="reveal-scale delay-500 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col group lg:col-span-2">
-              <div className="grid grid-cols-1 md:grid-cols-12 h-full">
-                <div className="h-48 md:h-auto md:col-span-5 relative bg-neutral-950">
-                  <img
-                    src="https://hampcoinc.org/assets/images/3076924166095057197.jpg-1080x1440.jpeg"
-                    alt="HAMPCO Scholarship Ceremony"
-                    className="w-full h-full object-cover object-top group-hover:scale-105 transition-all duration-300"
-                  />
-                  <div className="absolute top-3 left-3 bg-neutral-950 text-white font-black text-[10px] uppercase tracking-widest px-3 py-1 rounded border border-red-500/40">
-                    Annual Funding
-                  </div>
+          </div>
+
+          {/* Program 5 - Flagship Scholarships Spotlight Card */}
+          <div id="scholarships" className="reveal-scale delay-500 bg-gradient-to-br from-slate-950 via-slate-900 to-red-950 text-white rounded-3xl shadow-2xl shadow-slate-950/20 border border-white/10 overflow-hidden hover:border-red-500/40 transition-all duration-300">
+            <div className="grid grid-cols-1 lg:grid-cols-12">
+              
+              {/* Image & Award Callout */}
+              <div className="lg:col-span-5 relative bg-slate-950 min-h-[300px] lg:min-h-full">
+                <img
+                  src="https://hampcoinc.org/assets/images/3076924166095057197.jpg-1080x1440.jpeg"
+                  alt="HAMPCO Scholarship Ceremony"
+                  className="w-full h-full object-cover object-top"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-slate-950/90 via-slate-950/40 to-transparent"></div>
+                <div className="absolute top-5 left-5 bg-red-600 text-white font-black text-[10px] uppercase tracking-widest px-3.5 py-1.5 rounded-full shadow-lg">
+                  Flagship Endowment
                 </div>
-                <div className="p-6 md:p-8 md:col-span-7 flex flex-col justify-between space-y-4">
-                  <div className="space-y-2.5">
-                    <span className="text-[10px] text-red-600 font-extrabold uppercase tracking-widest">{siteContent.scholarshipSubtitle}</span>
-                    <h4 className="text-2xl font-black text-slate-950 leading-tight">{siteContent.scholarshipTitle}</h4>
-                    <p className="text-xs text-slate-600 leading-relaxed">
-                      {siteContent.scholarshipDesc}
-                    </p>
-                    <div className="bg-slate-50 p-3 rounded-lg text-xs border border-slate-150">
-                      <p className="font-semibold text-slate-800">Requirements & Details:</p>
-                      <ul className="list-disc list-inside text-slate-500 mt-1 space-y-0.5">
-                        {siteContent.scholarshipReqsText.split('\n').filter(line => line.trim() !== '').map((req, i) => (
-                          <li key={i}>{req}</li>
-                        ))}
-                      </ul>
-                    </div>
+                
+                {/* Metric pill overlay */}
+                <div className="absolute bottom-5 left-5 right-5 bg-slate-900/90 backdrop-blur-md p-4 rounded-2xl border border-white/10 flex items-center justify-between">
+                  <div>
+                    <span className="text-[10px] uppercase font-bold text-red-400 tracking-wider">Annual Allocation</span>
+                    <h4 className="text-2xl font-black text-white font-display">10 × $1,500</h4>
                   </div>
-                  <div className="pt-2 border-t border-slate-100 flex flex-col sm:flex-row justify-between sm:items-center gap-3">
-                    <div className="text-xs text-slate-500">
-                      <strong>Office Hours:</strong> {siteContent.officeDays}, {siteContent.officeHours}
-                    </div>
-                    <button 
-                      onClick={() => scrollToSection("contact")}
-                      className="bg-red-600 hover:bg-red-700 text-white font-bold text-xs uppercase px-4 py-2.5 rounded tracking-wider text-center"
-                    >
-                      Inquire / Contact Us
-                    </button>
+                  <div className="text-right">
+                    <span className="text-[10px] uppercase font-bold text-slate-400 tracking-wider">Total Fund</span>
+                    <h4 className="text-2xl font-black text-amber-400 font-display">$15,000</h4>
                   </div>
                 </div>
               </div>
-            </div>
 
+              {/* Scholarship Details & Requirements */}
+              <div className="p-8 sm:p-10 lg:col-span-7 flex flex-col justify-between space-y-6">
+                <div className="space-y-4">
+                  <div className="inline-flex items-center space-x-2 text-[11px] text-amber-300 font-extrabold uppercase tracking-widest bg-amber-500/10 border border-amber-500/20 px-3.5 py-1 rounded-full">
+                    <Award className="w-3.5 h-3.5 text-amber-400" />
+                    <span>{siteContent.scholarshipSubtitle || "Louisiana Senate District 34 Educational Grants"}</span>
+                  </div>
+                  
+                  <h3 className="text-3xl sm:text-4xl font-black text-white font-display leading-tight">
+                    {siteContent.scholarshipTitle || "High School Senior Scholarship Program"}
+                  </h3>
+                  
+                  <p className="text-sm text-slate-300 leading-relaxed font-normal">
+                    {siteContent.scholarshipDesc || "Ten $1,500.00 scholarships are awarded annually to graduating high school seniors across Louisiana Senate District 34 to support university and vocational college enrollment."}
+                  </p>
+                  
+                  {/* Styled Requirements Container */}
+                  <div className="bg-white/[0.05] border border-white/10 backdrop-blur-md p-5 rounded-2xl space-y-3">
+                    <div className="flex items-center justify-between pb-2 border-b border-white/10">
+                      <h4 className="text-xs font-bold uppercase tracking-wider text-white flex items-center gap-2">
+                        <Sparkles className="w-3.5 h-3.5 text-red-400" />
+                        Application Guidelines & Eligibility:
+                      </h4>
+                      <span className="text-[10px] text-red-400 font-bold uppercase">Due March 31</span>
+                    </div>
+                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-300">
+                      {siteContent.scholarshipReqsText.split('\n').filter(line => line.trim() !== '').map((req, i) => (
+                        <li key={i} className="flex items-start gap-2">
+                          <span className="w-1.5 h-1.5 rounded-full bg-red-500 shrink-0 mt-1.5"></span>
+                          <span>{req}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+
+                {/* Footer and Call to Actions */}
+                <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row justify-between sm:items-center gap-4">
+                  <div className="text-xs text-slate-400">
+                    <span className="block font-medium text-slate-300">Physical Office Submission:</span>
+                    <span>1116 Jackson St, Monroe • {siteContent.officeDays}, {siteContent.officeHours}</span>
+                  </div>
+                  <button 
+                    onClick={() => scrollToSection("contact")}
+                    className="bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs uppercase px-7 py-3.5 rounded-full tracking-wider text-center shadow-lg shadow-red-600/30 hover:shadow-red-600/50 hover:-translate-y-0.5 transition-all duration-200 shrink-0"
+                  >
+                    Request Application Packet &rarr;
+                  </button>
+                </div>
+              </div>
+
+            </div>
           </div>
 
         </div>
@@ -1614,7 +1717,7 @@ export default function App() {
       </section>
 
       {/* --- UPCOMING EVENTS DYNAMIC SECTION --- */}
-      <section id="events" className="py-20 bg-white">
+      <section id="events" className="py-24 bg-gradient-to-b from-white via-slate-50/60 to-white relative border-t border-slate-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           {(() => {
@@ -1625,146 +1728,229 @@ export default function App() {
             const allList = [...events]
               .sort((a: any, b: any) => parseLocalDate(b.date).getTime() - parseLocalDate(a.date).getTime());
 
-            const displayedEvents = publicEventFilter === "upcoming" ? upcomingList : allList;
+            const baseList = publicEventFilter === "upcoming" ? upcomingList : allList;
+            const displayedEvents = publicCategoryFilter === "All" 
+              ? baseList 
+              : baseList.filter((e: any) => e.category === publicCategoryFilter);
+
+            const categories = ["All", "Education & Skills", "Health & Nutrition", "Arts & Culture", "Leadership", "Scholarship"];
+
+            const getCategoryStyle = (cat: string) => {
+              switch (cat) {
+                case "Education & Skills":
+                  return "bg-blue-50 text-blue-700 border-blue-200/80";
+                case "Health & Nutrition":
+                  return "bg-emerald-50 text-emerald-700 border-emerald-200/80";
+                case "Arts & Culture":
+                  return "bg-purple-50 text-purple-700 border-purple-200/80";
+                case "Scholarship":
+                  return "bg-amber-50 text-amber-800 border-amber-200/80";
+                case "Leadership":
+                  return "bg-rose-50 text-rose-700 border-rose-200/80";
+                default:
+                  return "bg-slate-100 text-slate-700 border-slate-200";
+              }
+            };
 
             return (
               <>
-                <div className="reveal flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
-                  <div>
-                    <span className="text-red-600 font-extrabold text-sm uppercase tracking-wider flex items-center">
-                      <Calendar className="w-4 h-4 mr-1.5" />
-                      Community Calendar
+                {/* Header with Eyebrow and Description */}
+                <div className="reveal flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
+                  <div className="space-y-2">
+                    <span className="inline-flex items-center gap-1.5 text-red-600 font-extrabold text-xs uppercase tracking-wider bg-red-50 border border-red-200/60 px-3 py-1 rounded-full">
+                      <Calendar className="w-3.5 h-3.5" />
+                      Community Calendar & Events
                     </span>
-                    <h3 className="text-3xl sm:text-4xl font-black text-slate-950 tracking-tight mt-1">
-                      {publicEventFilter === "upcoming" ? "Upcoming Community Events" : "All Community Events"}
-                    </h3>
+                    <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight font-display">
+                      {publicEventFilter === "upcoming" ? "Upcoming Programs & Events" : "All Community Events"}
+                    </h2>
+                    <p className="text-slate-500 text-sm max-w-xl font-normal leading-relaxed">
+                      Explore HAMPCO's schedule of youth mentorship circles, financial workshops, health wellness walks, and academic competitions.
+                    </p>
                   </div>
 
-                  <div className="flex flex-col sm:flex-row sm:items-center gap-3">
-                    <p className="text-slate-500 text-xs sm:text-sm max-w-sm italic hidden lg:block">
-                      "Building Stronger Communities" through real-world opportunities and transparent state outreach events.
-                    </p>
-                    <div className="flex items-center bg-slate-100 p-1 rounded-xl border border-slate-200 self-start sm:self-auto shrink-0">
-                      <button
-                        type="button"
-                        onClick={() => setPublicEventFilter("upcoming")}
-                        className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
-                          publicEventFilter === "upcoming"
-                            ? "bg-white text-slate-950 shadow-sm border border-slate-200/80"
-                            : "text-slate-500 hover:text-slate-900"
-                        }`}
-                      >
-                        Upcoming ({upcomingList.length})
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => setPublicEventFilter("all")}
-                        className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${
-                          publicEventFilter === "all"
-                            ? "bg-white text-slate-950 shadow-sm border border-slate-200/80"
-                            : "text-slate-500 hover:text-slate-900"
-                        }`}
-                      >
-                        All Events ({events.length})
-                      </button>
-                    </div>
+                  {/* Segmented Control Toggle: Upcoming vs All */}
+                  <div className="flex items-center bg-slate-200/70 p-1.5 rounded-full border border-slate-250 self-start md:self-auto shrink-0 shadow-inner">
+                    <button
+                      type="button"
+                      onClick={() => setPublicEventFilter("upcoming")}
+                      className={`px-4 py-2 rounded-full text-xs font-extrabold tracking-wide transition-all duration-200 ${
+                        publicEventFilter === "upcoming"
+                          ? "bg-white text-slate-950 shadow-sm"
+                          : "text-slate-600 hover:text-slate-950"
+                      }`}
+                    >
+                      Upcoming ({upcomingList.length})
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setPublicEventFilter("all")}
+                      className={`px-4 py-2 rounded-full text-xs font-extrabold tracking-wide transition-all duration-200 ${
+                        publicEventFilter === "all"
+                          ? "bg-white text-slate-950 shadow-sm"
+                          : "text-slate-600 hover:text-slate-950"
+                      }`}
+                    >
+                      All Events ({events.length})
+                    </button>
                   </div>
                 </div>
 
-                <div className="space-y-6">
+                {/* Category Pills Filter */}
+                <div className="reveal flex items-center gap-2 overflow-x-auto pb-4 mb-8 scrollbar-none">
+                  {categories.map((cat) => (
+                    <button
+                      key={cat}
+                      type="button"
+                      onClick={() => setPublicCategoryFilter(cat)}
+                      className={`px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition-all duration-200 ${
+                        publicCategoryFilter === cat
+                          ? "bg-slate-950 text-white shadow-sm"
+                          : "bg-white text-slate-600 border border-slate-200 hover:border-slate-300 hover:bg-slate-50"
+                      }`}
+                    >
+                      {cat}
+                    </button>
+                  ))}
+                </div>
+
+                {/* Events Cards Grid / List */}
+                <div className="space-y-4">
                   {displayedEvents.length === 0 ? (
-                    <div className="bg-slate-50 rounded-2xl p-12 text-center border-2 border-dashed border-slate-200">
-                      <Calendar className="w-12 h-12 text-slate-300 mx-auto mb-4" />
-                      <h4 className="text-lg font-bold text-slate-700">No Scheduled Events</h4>
-                      {events.length > 0 && publicEventFilter === "upcoming" ? (
+                    <div className="bg-white rounded-3xl p-12 text-center border-2 border-dashed border-slate-200 shadow-sm max-w-2xl mx-auto">
+                      <div className="w-16 h-16 bg-red-50 text-red-600 rounded-2xl flex items-center justify-center mx-auto mb-4 border border-red-100">
+                        <Calendar className="w-8 h-8" />
+                      </div>
+                      <h4 className="text-xl font-bold text-slate-900 font-display">No Events Found</h4>
+                      {publicCategoryFilter !== "All" ? (
                         <div className="mt-2 space-y-3">
                           <p className="text-xs text-slate-500">
-                            There are currently no upcoming events on the calendar, but {events.length} past events are recorded.
+                            No events currently match category "{publicCategoryFilter}".
+                          </p>
+                          <button
+                            type="button"
+                            onClick={() => setPublicCategoryFilter("All")}
+                            className="inline-flex items-center text-xs font-bold text-red-600 hover:text-red-700 bg-red-50 px-4 py-2 rounded-full transition-all"
+                          >
+                            Clear Category Filter
+                          </button>
+                        </div>
+                      ) : events.length > 0 && publicEventFilter === "upcoming" ? (
+                        <div className="mt-2 space-y-3">
+                          <p className="text-xs text-slate-500">
+                            There are currently no upcoming events on the calendar, but {events.length} community events are on file.
                           </p>
                           <button
                             type="button"
                             onClick={() => setPublicEventFilter("all")}
-                            className="inline-flex items-center text-xs font-bold text-red-600 hover:text-red-700 bg-red-50 hover:bg-red-100 px-4 py-2 rounded-lg transition-all"
+                            className="inline-flex items-center text-xs font-bold text-white bg-slate-950 hover:bg-red-600 px-5 py-2.5 rounded-full shadow-sm transition-all"
                           >
                             View All Events ({events.length})
                           </button>
                         </div>
                       ) : (
-                        <p className="text-xs text-slate-500 mt-1">Check back later or log in as admin to add fresh programmatic classes!</p>
+                        <p className="text-xs text-slate-500 mt-1">Check back later or log in as admin to publish new community classes.</p>
                       )}
                     </div>
                   ) : (
-                    displayedEvents.map((evt: any, idx: number) => (
-                      <div
-                        key={evt.id}
-                        id={`event-${evt.id}`}
-                        className={`reveal bg-slate-50 hover:bg-red-50/10 border rounded-2xl p-6 sm:p-8 transition-all flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 delay-${Math.min(idx * 100, 500)} ${highlightEventId === evt.id ? "border-red-500 ring-4 ring-red-200" : "border-slate-200 hover:border-red-200"}`}
-                      >
-                        <div className="flex items-start space-x-5 lg:col-span-8">
-                          {/* Date badge matching branding */}
-                          <div className="w-16 h-16 bg-neutral-950 text-white rounded-xl flex flex-col items-center justify-center text-center shrink-0 shadow-sm border-b-4 border-red-600">
-                            <span className="text-[10px] uppercase font-bold tracking-widest text-red-500 leading-none">
-                              {parseLocalDate(evt.date).toLocaleDateString('en-US', { month: 'short' })}
-                            </span>
-                            <span className="text-2xl font-black leading-tight mt-0.5">
-                              {parseLocalDate(evt.date).toLocaleDateString('en-US', { day: 'numeric' })}
-                            </span>
-                          </div>
+                    displayedEvents.map((evt: any, idx: number) => {
+                      const evtDate = parseLocalDate(evt.date);
+                      const monthStr = evtDate.toLocaleDateString('en-US', { month: 'short' }).toUpperCase();
+                      const dayStr = evtDate.toLocaleDateString('en-US', { day: 'numeric' });
+                      const yearStr = evtDate.getFullYear();
 
-                          <div className="space-y-2">
-                            <div className="flex flex-wrap gap-2 items-center">
-                              <span className="bg-red-50 text-red-700 text-[10px] font-bold px-2.5 py-0.5 rounded uppercase">
-                                {evt.category || "General"}
-                              </span>
-                              {evt.endDate && evt.endDate !== evt.date && (
-                                <span className="bg-slate-100 text-slate-700 text-[10px] font-bold px-2.5 py-0.5 rounded uppercase">
-                                  Until {parseLocalDate(evt.endDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+                      return (
+                        <div
+                          key={evt.id}
+                          id={`event-${evt.id}`}
+                          className={`reveal bg-white hover:bg-slate-50/50 border rounded-2xl p-6 sm:p-7 transition-all duration-200 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_20px_rgba(0,0,0,0.06)] delay-${Math.min(idx * 100, 500)} ${
+                            highlightEventId === evt.id 
+                              ? "border-red-500 ring-4 ring-red-100" 
+                              : "border-slate-200 hover:border-slate-300"
+                          }`}
+                        >
+                          <div className="flex items-start space-x-5 lg:col-span-8 min-w-0">
+                            {/* Modern Tear-off Calendar Badge */}
+                            <div className="w-16 rounded-xl overflow-hidden shadow-sm shrink-0 border border-slate-200 text-center bg-white">
+                              <div className="bg-red-600 text-white text-[10px] font-black uppercase tracking-wider py-1 leading-none">
+                                {monthStr}
+                              </div>
+                              <div className="py-2 px-1">
+                                <span className="text-2xl font-black text-slate-950 font-display leading-none block">
+                                  {dayStr}
                                 </span>
-                              )}
-                              <span className="text-xs text-slate-500 flex items-center font-medium">
-                                <Clock className="w-3.5 h-3.5 mr-1 text-slate-400" /> {evt.time}
-                              </span>
+                                <span className="text-[9px] text-slate-400 font-bold block mt-0.5">
+                                  {yearStr}
+                                </span>
+                              </div>
                             </div>
-                            <h4 className="text-xl font-bold text-slate-900">{evt.title}</h4>
-                            <p className="text-xs text-slate-600 max-w-3xl leading-relaxed">{evt.description}</p>
-                            
-                            <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-500 pt-1">
-                              <span className="flex items-center">
-                                <MapPin className="w-3.5 h-3.5 mr-1 text-red-600" />
-                                {evt.location}
-                              </span>
+
+                            {/* Event Content Details */}
+                            <div className="space-y-2 min-w-0">
+                              <div className="flex flex-wrap gap-2 items-center">
+                                <span className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full border uppercase tracking-wide ${getCategoryStyle(evt.category)}`}>
+                                  {evt.category || "General"}
+                                </span>
+
+                                {evt.endDate && evt.endDate !== evt.date && (
+                                  <span className="bg-slate-100 text-slate-700 text-[10px] font-bold px-2.5 py-0.5 rounded-full border border-slate-200 uppercase">
+                                    Through {parseLocalDate(evt.endDate).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}
+                                  </span>
+                                )}
+
+                                <span className="text-xs text-slate-500 flex items-center font-medium">
+                                  <Clock className="w-3.5 h-3.5 mr-1 text-slate-400 shrink-0" />
+                                  <span>{evt.time || "Time TBA"}</span>
+                                </span>
+                              </div>
+
+                              <h3 className="text-xl font-bold text-slate-950 font-display leading-snug">
+                                {evt.title}
+                              </h3>
+
+                              <p className="text-xs sm:text-sm text-slate-600 max-w-3xl leading-relaxed">
+                                {evt.description}
+                              </p>
+                              
+                              <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-500 pt-1">
+                                <span className="flex items-center font-medium">
+                                  <MapPin className="w-3.5 h-3.5 mr-1 text-red-600 shrink-0" />
+                                  <span>{evt.location || "Monroe, LA"}</span>
+                                </span>
+                              </div>
                             </div>
                           </div>
-                        </div>
 
-                        <div className="flex items-center space-x-2 w-full lg:w-auto shrink-0 pt-4 lg:pt-0 border-t lg:border-t-0 border-slate-200/80">
-                          <button 
-                            onClick={() => scrollToSection("contact")}
-                            className="flex-1 lg:flex-none text-center bg-neutral-950 hover:bg-neutral-900 text-white text-xs font-bold uppercase tracking-wider px-5 py-3 rounded transition-all"
-                          >
-                            Register / Contact
-                          </button>
-                          {adminAuthenticated && (
-                            <div className="flex space-x-1 shrink-0">
-                              <button 
-                                onClick={() => handleEditEventClick(evt)}
-                                title="Edit Event"
-                                className="p-2.5 bg-neutral-900 hover:bg-slate-800 text-amber-500 rounded border border-neutral-700 transition-all"
-                              >
-                                <Edit className="w-4 h-4" />
-                              </button>
-                              <button 
-                                onClick={() => handleDeleteEvent(evt.id)}
-                                title="Delete Event"
-                                className="p-2.5 bg-red-600 hover:bg-red-700 text-white rounded transition-all"
-                              >
-                                <Trash2 className="w-4 h-4" />
-                              </button>
-                            </div>
-                          )}
+                          {/* Action Buttons */}
+                          <div className="flex items-center space-x-2 w-full lg:w-auto shrink-0 pt-4 lg:pt-0 border-t lg:border-t-0 border-slate-200/80">
+                            <button 
+                              onClick={() => scrollToSection("contact")}
+                              className="flex-1 lg:flex-none text-center bg-slate-950 hover:bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider px-6 py-3 rounded-full transition-all duration-200 shadow-sm hover:shadow-md"
+                            >
+                              Register / Inquire
+                            </button>
+                            {adminAuthenticated && (
+                              <div className="flex space-x-1 shrink-0">
+                                <button 
+                                  onClick={() => handleEditEventClick(evt)}
+                                  title="Edit Event"
+                                  className="p-2.5 bg-slate-100 hover:bg-slate-200 text-amber-600 rounded-xl border border-slate-200 transition-all"
+                                >
+                                  <Edit className="w-4 h-4" />
+                                </button>
+                                <button 
+                                  onClick={() => handleDeleteEvent(evt.id)}
+                                  title="Delete Event"
+                                  className="p-2.5 bg-red-50 hover:bg-red-600 hover:text-white text-red-600 rounded-xl border border-red-200 transition-all"
+                                >
+                                  <Trash2 className="w-4 h-4" />
+                                </button>
+                              </div>
+                            )}
+                          </div>
                         </div>
-                      </div>
-                    ))
+                      );
+                    })
                   )}
                 </div>
               </>
@@ -1775,30 +1961,30 @@ export default function App() {
       </section>
 
       {/* --- MULTIPLE GALLERIES INTERACTIVE SECTION --- */}
-      <section id="gallery" className="py-20 bg-slate-100 border-t border-b border-slate-200">
+      <section id="gallery" className="py-24 bg-gradient-to-b from-slate-50/70 via-slate-100/50 to-slate-50/70 border-t border-b border-slate-200/80">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
-          <div className="reveal text-center max-w-2xl mx-auto mb-12 space-y-3">
-            <span className="text-red-600 font-extrabold text-sm uppercase tracking-wider flex items-center justify-center">
-              <Camera className="w-4 h-4 mr-1.5" />
-              Community Portfolios
+          <div className="reveal text-center max-w-3xl mx-auto mb-14 space-y-3">
+            <span className="inline-flex items-center gap-1.5 text-red-600 font-extrabold text-xs uppercase tracking-wider bg-red-50 border border-red-200/60 px-3.5 py-1.5 rounded-full">
+              <Camera className="w-3.5 h-3.5" />
+              Community Archives & Portfolios
             </span>
-            <h3 className="text-3xl sm:text-4xl font-black text-slate-950 tracking-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-950 tracking-tight font-display">
               Our Shared Journey In Pictures
-            </h3>
-            <p className="text-slate-600 text-xs sm:text-sm italic">
-              Explore multiple active program galleries. Proof of the programs we organize in Northeast Louisiana.
+            </h2>
+            <p className="text-slate-600 text-sm sm:text-base font-normal max-w-2xl mx-auto">
+              Visual proof of the real-world classes, nutritional wellness clinics, and leadership ceremonies organized across Northeast Louisiana.
             </p>
           </div>
 
-          {/* Gallery Switcher / Filter Tabs conforming to Black & Red Theme */}
-          <div className="flex flex-wrap justify-center gap-2 mb-10">
+          {/* Gallery Switcher / Filter Tabs conforming to Modern Corporate Pill Design */}
+          <div className="flex flex-wrap justify-center gap-2 mb-12">
             <button 
               onClick={() => setSelectedGalleryId("all")}
-              className={`px-5 py-2.5 rounded text-xs font-bold transition-all border ${
+              className={`px-5 py-2.5 rounded-full text-xs font-bold transition-all duration-200 border ${
                 selectedGalleryId === "all" 
-                  ? "bg-neutral-950 text-white border-neutral-950 shadow-md" 
-                  : "bg-white text-slate-700 hover:bg-slate-50 border-slate-200"
+                  ? "bg-slate-950 text-white border-slate-950 shadow-md" 
+                  : "bg-white text-slate-700 hover:bg-slate-50 border-slate-200 shadow-sm"
               }`}
             >
               All Galleries ({galleries.length})
@@ -1807,14 +1993,14 @@ export default function App() {
               <button
                 key={gal.id}
                 onClick={() => setSelectedGalleryId(gal.id)}
-                className={`px-5 py-2.5 rounded text-xs font-bold transition-all flex items-center space-x-1.5 border ${
+                className={`px-5 py-2.5 rounded-full text-xs font-bold transition-all duration-200 flex items-center space-x-2 border ${
                   selectedGalleryId === gal.id 
-                    ? "bg-red-600 text-white border-red-600 shadow-md" 
-                    : "bg-white text-slate-700 hover:bg-slate-50 border-slate-200"
+                    ? "bg-red-600 text-white border-red-600 shadow-md shadow-red-600/20" 
+                    : "bg-white text-slate-700 hover:bg-slate-50 border-slate-200 shadow-sm"
                 }`}
               >
                 <span>{gal.title}</span>
-                <span className={`text-[10px] px-1.5 py-0.5 rounded-full ${selectedGalleryId === gal.id ? 'bg-red-800 text-white' : 'bg-slate-100 text-slate-500'}`}>
+                <span className={`text-[10px] px-2 py-0.5 rounded-full font-extrabold ${selectedGalleryId === gal.id ? 'bg-red-800 text-white' : 'bg-slate-100 text-slate-600'}`}>
                   {gal.images?.length || 0}
                 </span>
               </button>
@@ -1822,72 +2008,71 @@ export default function App() {
           </div>
 
           {/* Rendered Galleries */}
-          <div className="space-y-16">
+          <div className="space-y-12">
             {galleries
               .filter(gal => selectedGalleryId === "all" || selectedGalleryId === gal.id)
               .map((gal) => (
-                <div key={gal.id} className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-250 space-y-6 animate-fadeIn">
+                <div key={gal.id} className="bg-white rounded-3xl p-7 sm:p-10 shadow-[0_4px_20px_rgba(0,0,0,0.03)] border border-slate-200/90 space-y-6 animate-fadeIn">
                   
                   {/* Gallery Info Header */}
-                  <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-4 pb-4 border-b border-slate-150">
+                  <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-4 pb-5 border-b border-slate-100">
                     <div>
-                      <h4 className="text-2xl font-bold text-slate-900 flex items-center">
-                        <Layers className="w-5 h-5 mr-2 text-red-600" />
-                        {gal.title}
-                      </h4>
-                      <p className="text-xs text-slate-500 mt-1 max-w-2xl">{gal.description}</p>
+                      <h3 className="text-2xl font-bold text-slate-950 font-display flex items-center">
+                        <Layers className="w-5 h-5 mr-2.5 text-red-600 shrink-0" />
+                        <span>{gal.title}</span>
+                      </h3>
+                      <p className="text-xs sm:text-sm text-slate-500 mt-1 max-w-2xl">{gal.description}</p>
                     </div>
                     {adminAuthenticated && (
                       <button 
                         onClick={() => handleDeleteGallery(gal.id)}
-                        className="self-start sm:self-center bg-red-50 text-red-600 hover:bg-red-100 border border-red-200 px-3 py-1.5 rounded text-xs font-bold flex items-center space-x-1"
+                        className="self-start sm:self-center bg-red-50 text-red-600 hover:bg-red-100 border border-red-200 px-4 py-2 rounded-full text-xs font-bold flex items-center space-x-1.5 transition-colors"
                       >
                         <Trash2 className="w-3.5 h-3.5" />
-                        <span>Delete Gallery Folder</span>
+                        <span>Delete Gallery</span>
                       </button>
                     )}
                   </div>
 
-                  {/* Image Grid with modern lightbox interaction */}
+                  {/* Image Grid with modern interaction */}
                   {(!gal.images || gal.images.length === 0) ? (
-                    <div className="text-center py-10 bg-slate-50 rounded border border-dashed border-slate-250">
-                      <Camera className="w-8 h-8 text-slate-300 mx-auto mb-2" />
-                      <p className="text-xs text-slate-500">No photos in this gallery yet.</p>
+                    <div className="text-center py-12 bg-slate-50/70 rounded-2xl border-2 border-dashed border-slate-200">
+                      <Camera className="w-10 h-10 text-slate-300 mx-auto mb-2" />
+                      <p className="text-xs font-semibold text-slate-600">No photographs in this collection yet.</p>
                       {adminAuthenticated && (
-                        <p className="text-[11px] text-red-600 mt-1">Use the Content Customizer below to add photos!</p>
+                        <p className="text-[11px] text-red-600 mt-1 font-medium">Use the Content Customizer below to add photos.</p>
                       )}
                     </div>
                   ) : (
-                    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
                       {gal.images.map((img, imgIdx: number) => (
                         <div
                           key={img.id}
-                          className="gallery-img-enter relative group rounded-xl overflow-hidden bg-slate-100 aspect-square shadow-sm border border-slate-200 cursor-pointer hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
+                          className="gallery-img-enter relative group rounded-2xl overflow-hidden bg-slate-100 aspect-square shadow-sm border border-slate-200/80 cursor-pointer hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
                           style={{ animationDelay: `${Math.min(imgIdx * 60, 400)}ms` }}
+                          onClick={() => setLightboxImage({ url: img.url, title: img.title })}
                         >
                           <img 
                             src={img.url} 
                             alt={img.title}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-all duration-300"
-                            onClick={() => setLightboxImage({ url: img.url, title: img.title })}
+                            className="w-full h-full object-cover group-hover:scale-108 transition-all duration-500"
                           />
-                          <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-neutral-950/90 via-slate-950/40 to-transparent p-3 text-white flex justify-between items-end">
-                            <span className="text-[10px] font-medium truncate max-w-[80%]">{img.title}</span>
-                            <button 
-                              onClick={() => setLightboxImage({ url: img.url, title: img.title })}
-                              title="Zoom"
-                              className="bg-white/20 hover:bg-white/40 p-1.5 rounded-full text-white transition-all shrink-0 ml-1"
-                            >
-                              <Eye className="w-3 h-3" />
-                            </button>
+                          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4 flex flex-col justify-end text-white">
+                            <span className="text-xs font-bold truncate drop-shadow">{img.title}</span>
+                            <span className="text-[10px] text-red-400 font-semibold flex items-center gap-1 mt-0.5">
+                              <Eye className="w-3 h-3" /> Click to enlarge
+                            </span>
                           </div>
                           {adminAuthenticated && (
                             <button 
-                              onClick={() => handleDeleteImageFromGallery(gal.id, img.id)}
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                handleDeleteImageFromGallery(gal.id, img.id);
+                              }}
                               title="Delete Photo"
-                              className="absolute top-2 right-2 bg-red-600 hover:bg-red-700 text-white p-1.5 rounded shadow transition-all opacity-0 group-hover:opacity-100"
+                              className="absolute top-2.5 right-2.5 bg-red-600 hover:bg-red-700 text-white p-1.5 rounded-full shadow-lg transition-all opacity-0 group-hover:opacity-100 z-10"
                             >
-                              <X className="w-3 h-3" />
+                              <X className="w-3.5 h-3.5" />
                             </button>
                           )}
                         </div>
@@ -3466,27 +3651,46 @@ export default function App() {
         );
       })()}
 
-      {/* --- LIGHTBOX PHOTO VIEW CAROUSEL --- */}
+      {/* --- ELEVATED LIGHTBOX PHOTO VIEWER --- */}
       {lightboxImage && (
-        <div className="fixed inset-0 bg-slate-950/95 z-50 flex flex-col items-center justify-center p-4">
-          <button 
-            onClick={() => setLightboxImage(null)}
-            className="absolute top-6 right-6 bg-white/10 hover:bg-white/20 text-white p-3 rounded-full transition-all"
-          >
-            <X className="w-6 h-6" />
-          </button>
+        <div 
+          className="fixed inset-0 bg-slate-950/92 backdrop-blur-2xl z-50 flex flex-col items-center justify-center p-4 sm:p-6 animate-fadeIn"
+          onClick={() => setLightboxImage(null)}
+        >
+          {/* Top Bar with Title and Close Button */}
+          <div className="absolute top-5 inset-x-5 max-w-5xl mx-auto flex items-center justify-between z-10" onClick={(e) => e.stopPropagation()}>
+            <div className="bg-slate-900/80 backdrop-blur-md border border-white/10 px-4 py-1.5 rounded-full text-white text-xs font-semibold flex items-center gap-2">
+              <Camera className="w-3.5 h-3.5 text-red-500" />
+              <span>HAMPCO Community Archive</span>
+            </div>
+            <button 
+              onClick={() => setLightboxImage(null)}
+              className="bg-white/10 hover:bg-red-600 text-white p-2.5 rounded-full transition-all duration-200 shadow-lg border border-white/10"
+              aria-label="Close photo preview"
+            >
+              <X className="w-5 h-5" />
+            </button>
+          </div>
           
-          <div className="max-w-4xl w-full max-h-[80vh] flex items-center justify-center relative p-2">
+          {/* Main Photo Frame */}
+          <div 
+            className="max-w-4xl w-full max-h-[78vh] flex items-center justify-center relative p-2"
+            onClick={(e) => e.stopPropagation()}
+          >
             <img 
               src={lightboxImage.url} 
               alt={lightboxImage.title}
-              className="max-w-full max-h-[75vh] object-contain rounded-lg shadow-2xl border border-slate-800"
+              className="max-w-full max-h-[72vh] object-contain rounded-2xl shadow-[0_20px_60px_rgba(0,0,0,0.8)] border border-white/10"
             />
           </div>
 
-          <div className="mt-4 text-center space-y-1 max-w-xl px-4">
-            <h4 className="text-white font-bold text-base">{lightboxImage.title}</h4>
-            <p className="text-xs text-red-500 font-medium tracking-wide">HAMPCO Community Archive</p>
+          {/* Photo Caption Pill */}
+          <div 
+            className="mt-3 text-center bg-slate-900/80 backdrop-blur-md border border-white/10 px-6 py-2.5 rounded-2xl max-w-lg mx-auto shadow-xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <h4 className="text-white font-bold text-sm font-display">{lightboxImage.title}</h4>
+            <p className="text-[11px] text-slate-400 mt-0.5">Click anywhere outside this photo or press Esc to close</p>
           </div>
         </div>
       )}
